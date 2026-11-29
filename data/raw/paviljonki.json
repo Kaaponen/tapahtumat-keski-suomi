@@ -1,62 +1,6 @@
 [
  {
   "source": "paviljonki",
-  "sourceId": "https://www.paviljonki.fi/tapahtuma/john-smith-rock-frozen-k18/",
-  "title": "John Smith Rock Frozen K18",
-  "start": "2026-11-27",
-  "allDay": true,
-  "venue": "Paviljonki – Paviljonki Areena",
-  "address": "Lutakonaukio 12",
-  "city": "Jyväskylä",
-  "url": "https://www.paviljonki.fi/tapahtuma/john-smith-rock-frozen-k18/",
-  "ticketUrl": "https://www.lippu.fi/artist/john-smith/",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/js-frozen-2026-set-2-europe-2-1080x1080-1-640x640.jpg",
-  "description": "John Smith Rock Frozen 27.-28.11.2026 Suomen rockeimmat pikkujoulut ”Alussa minulla oli haave.” Saman ajatuksen, samojen haaveiden perässä matkaamme edelleen. Katkaisemaan talven niskaa, tuomaan tummaa valoa talven synkkyyteen… Tuomaan huvia huolten lomaan, että sielut jaksaisivat kestää ankaraa vaivannäköä. Olemaan soiva vaski ja helisevä symbaali, mikä sekin riittää. Tapahtuman omat sivut: https://johnsmithrockfrozen.fi/",
-  "categories": [
-   "Konsertit",
-   "Muu viihde"
-  ]
- },
- {
-  "source": "paviljonki",
-  "sourceId": "https://www.paviljonki.fi/tapahtuma/jarkko-tamminen-stars-show-2/",
-  "title": "Jarkko Tamminen – Stars Show",
-  "start": "2026-11-28T19:00:00+02:00",
-  "end": "2026-11-28T19:30:00.000Z",
-  "allDay": false,
-  "venue": "Paviljonki – Encore-sali",
-  "address": "Lutakonaukio 12",
-  "city": "Jyväskylä",
-  "url": "https://www.paviljonki.fi/tapahtuma/jarkko-tamminen-stars-show-2/",
-  "ticketUrl": "https://www.lippu.fi/event/name-21372682",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/starsshow_1080x1080-1-640x640.jpg",
-  "description": "Jarkko Tamminen – Stars Show Yleisömenestys Stars Show tekee paluun! Revyymäinen lauluimitaatioshow säihkyy, hämmästyttää, hurmaa, naurattaa ja valloittaa! Show’ssa näyttelijä-imitaattori Jarkko Tamminen imitoi ja parodioi yli 40 tunnettua tähteä: kotimaisia ja ulkomaisia persoonia viihteen, urheilun, politiikan ja musiikin huipulta. Jarkon lisäksi iltaa tähdittää Laura Voutilainen, joka esiintyy Stars Show’ssa myös imitaattorina! Vilkkuvien värivalojen ja kirkkaan jättiscreenin loisteessa nähdään myös Suomen taitavimmista muusikoista koostuva nelihenkinen livebändi sekä eri viihdeohjelmista…",
-  "categories": [
-   "Muu viihde",
-   "Pikkujoulut",
-   "Show&Dinner"
-  ]
- },
- {
-  "source": "paviljonki",
-  "sourceId": "https://www.paviljonki.fi/tapahtuma/jarkko-tamminen-stars-show-3/",
-  "title": "Jarkko Tamminen – Stars Show",
-  "start": "2026-11-28T14:00:00+02:00",
-  "end": "2026-11-28T14:30:00.000Z",
-  "allDay": false,
-  "venue": "Paviljonki – Encore-sali",
-  "address": "Lutakonaukio 12",
-  "city": "Jyväskylä",
-  "url": "https://www.paviljonki.fi/tapahtuma/jarkko-tamminen-stars-show-3/",
-  "ticketUrl": "https://www.lippu.fi/event/name-21372681",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/starsshow_1080x1080-1-640x640.jpg",
-  "description": "Jarkko Tamminen – Stars Show Yleisömenestys Stars Show tekee paluun! Revyymäinen lauluimitaatioshow säihkyy, hämmästyttää, hurmaa, naurattaa ja valloittaa! Show’ssa näyttelijä-imitaattori Jarkko Tamminen imitoi ja parodioi yli 40 tunnettua tähteä: kotimaisia ja ulkomaisia persoonia viihteen, urheilun, politiikan ja musiikin huipulta. Jarkon lisäksi iltaa tähdittää Laura Voutilainen, joka esiintyy Stars Show’ssa myös imitaattorina! Vilkkuvien värivalojen ja kirkkaan jättiscreenin loisteessa nähdään myös Suomen taitavimmista muusikoista koostuva nelihenkinen livebändi sekä eri viihdeohjelmista…",
-  "categories": [
-   "Muu viihde"
-  ]
- },
- {
-  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-tanssia-ja-tarinaa/",
   "title": "Jyväskylä Sinfonia: Tanssia ja tarinaa",
   "start": "2026-12-03T18:00:00+02:00",

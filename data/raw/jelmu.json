@@ -1,22 +1,6 @@
 [
  {
   "source": "jelmu",
-  "sourceId": "happoradio",
-  "title": "Happoradio, Auringon Lapset",
-  "start": "2026-11-28T19:00:00+02:00",
-  "allDay": false,
-  "venue": "Lutakko",
-  "city": "Jyväskylä",
-  "url": "https://www.jelmu.net/event/happoradio",
-  "ticketUrl": "https://www.jelmu.net/event/happoradio",
-  "image": "https://www.jelmu.net/media/happoradio_2026_1_kuvaaja_tero_ahonen-300x300.jpg",
-  "description": "K18 · Ovet 19:00 · Keikka alkaa 21:00 · 30,00€ – 38,00€Hintaluokka: 30,00€ - 38,00€",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "jelmu",
   "sourceId": "anvil-ca-killer-be",
   "title": "Anvil (CA), Killer (BE)",
   "start": "2026-12-02T18:00:00+02:00",
