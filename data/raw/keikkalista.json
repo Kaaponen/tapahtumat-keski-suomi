@@ -78,22 +78,6 @@
  },
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/jyvaskyla-sinfonia-tanssia-ja-tarinaa-paviljonki-jyvaskyla-2026-12-03",
-  "title": "Jyväskylä Sinfonia: Tanssia ja tarinaa",
-  "start": "2026-12-03T18:00:00+03:00",
-  "allDay": false,
-  "venue": "Paviljonki Jyväskylä",
-  "address": "Lutakonaukio 12, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/jyvaskyla-sinfonia-tanssia-ja-tarinaa-paviljonki-jyvaskyla-2026-12-03",
-  "ticketUrl": "https://www.lippu.fi/event/jyvaskyla-sinfonia-tanssia-ja-tarinaa-paviljonki-21618679/",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/3.12.jpg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/turmion-katilot-the-ghoulstars-lutakko-2026-12-03",
   "title": "Turmion Kätilöt + The Ghoulstars",
   "start": "2026-12-03T18:00:00+03:00",
@@ -184,22 +168,6 @@
  },
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/joulun-valopilkku-palokan-koulukeskus-2026-12-04",
-  "title": "Joulun valopilkku",
-  "start": "2026-12-04T19:00:00+03:00",
-  "allDay": false,
-  "venue": "Palokan koulukeskus",
-  "address": "Koivutie 5, 40270 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/joulun-valopilkku-palokan-koulukeskus-2026-12-04",
-  "ticketUrl": "https://www.netticket.fi/joulun-valopilkku",
-  "image": "https://www.netticket.fi/images/webkuvat/VaputJoulu26.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/turmion-katilot-the-ghoulstars-lutakko-2026-12-04",
   "title": "Turmion Kätilöt + The Ghoulstars",
   "start": "2026-12-04T19:00:00+03:00",
@@ -224,6 +192,22 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/musaklubi-ravintola-poppari-2026-12-04",
   "image": "http://ravintolapoppari.fi/wp-content/uploads/Vaaleanpunaiset-bleiserit-ja-iloiset-ilmeet.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/joulun-valopilkku-palokan-koulukeskus-2026-12-04",
+  "title": "Joulun valopilkku",
+  "start": "2026-12-04T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Palokan koulukeskus",
+  "address": "Koivutie 5, 40270 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/joulun-valopilkku-palokan-koulukeskus-2026-12-04",
+  "ticketUrl": "https://www.netticket.fi/joulun-valopilkku",
+  "image": "https://www.netticket.fi/images/webkuvat/VaputJoulu26.png",
   "categories": [
    "keikat"
   ]
@@ -291,38 +275,6 @@
  },
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/jepa-lambert-soulful-christmas-paviljonki-jyvaskyla-2026-12-05",
-  "title": "Jepa Lambert: Soulful Christmas",
-  "start": "2026-12-05T19:00:00+03:00",
-  "allDay": false,
-  "venue": "Paviljonki Jyväskylä",
-  "address": "Lutakonaukio 12, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/jepa-lambert-soulful-christmas-paviljonki-jyvaskyla-2026-12-05",
-  "ticketUrl": "https://www.lippu.fi/event/jepa-lambert-soulful-christmas-paviljonki-21717444/",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/jepa_lambert_sc_2026_jyvaskyla_1080x1080.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/arppa-akustisesti-saleissa-k18-paviljonki-jyvaskyla-2026-12-05",
-  "title": "Arppa – Akustisesti saleissa K18",
-  "start": "2026-12-05T19:00:00+03:00",
-  "allDay": false,
-  "venue": "Paviljonki Jyväskylä",
-  "address": "Lutakonaukio 12, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/arppa-akustisesti-saleissa-k18-paviljonki-jyvaskyla-2026-12-05",
-  "ticketUrl": "https://www.lippu.fi/event/arppa-akustisesti-saleissa-jyvaeskylaen-paviljonki-paviljonki-klubi-21707440/",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/arppa_1080x1080.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/jytaa-ja-iskelmaa-lutakko-2026-12-05",
   "title": "Jytää Ja Iskelmää",
   "start": "2026-12-05T21:00:00+03:00",
@@ -348,6 +300,51 @@
   "url": "https://www.keikkalista.fi/keikat/oliver-ravintola-poppari-2026-12-05",
   "ticketUrl": "https://www.tiketti.fi/oliver-poppari-jyvaskyla-lippuja/121194",
   "image": "http://ravintolapoppari.fi/wp-content/uploads/Oliver_2026_Kuvaaja_Jiri_Halttunen-scaled-1.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/sataman-viilun-itsenaisyyspaivan-juhlalounas-6-12-sataman-viilu-2026-12-06",
+  "title": "Sataman Viilun itsenäisyyspäivän juhlalounas 6.12.",
+  "start": "2026-12-06",
+  "allDay": true,
+  "venue": "Sataman Viilu",
+  "address": "Satamakatu 10, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/sataman-viilun-itsenaisyyspaivan-juhlalounas-6-12-sataman-viilu-2026-12-06",
+  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/FQ5P3FISaaU8RU9cOdJMMx?clientId=5574",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/ghetto-party-pop-up-tapahtuma-alakulttuuritalo-kramsu-2026-12-06",
+  "title": "Ghetto Party Pop Up -tapahtuma",
+  "start": "2026-12-06",
+  "allDay": true,
+  "venue": "Alakulttuuritalo Kramsu",
+  "address": "Kramsunkatu 5, päärakennus, 40600 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/ghetto-party-pop-up-tapahtuma-alakulttuuritalo-kramsu-2026-12-06",
+  "image": "https://www.ylakulttuuri.fi/wp-content/uploads/2026/11/2026-12-6-tapahtuma-popup-768x960.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/synteesipaja-ii-alakulttuuritalo-kramsu-2026-12-07",
+  "title": "Synteesipaja II",
+  "start": "2026-12-07",
+  "allDay": true,
+  "venue": "Alakulttuuritalo Kramsu",
+  "address": "Kramsunkatu 5, päärakennus, 40600 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/synteesipaja-ii-alakulttuuritalo-kramsu-2026-12-07",
+  "image": "https://www.ylakulttuuri.fi/wp-content/uploads/2026/11/Synteesipaja-2-768x512.png",
   "categories": [
    "keikat"
   ]
@@ -384,6 +381,51 @@
  },
  {
   "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/sataman-viilun-joululounas-ke-9-12-sataman-viilu-2026-12-09",
+  "title": "Sataman Viilun joululounas ke 9.12.",
+  "start": "2026-12-09",
+  "allDay": true,
+  "venue": "Sataman Viilu",
+  "address": "Satamakatu 10, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/sataman-viilun-joululounas-ke-9-12-sataman-viilu-2026-12-09",
+  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/8C6VmF9C42I83GN2YDc8iM?clientId=5574",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/jesse-kenjakka-rockneck-jyvaskyla-2026-12-09",
+  "title": "Jesse Kenjakka",
+  "start": "2026-12-09",
+  "allDay": true,
+  "venue": "RockNeck Jyväskylä",
+  "address": "Asemakatu 7 (Forum), 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/jesse-kenjakka-rockneck-jyvaskyla-2026-12-09",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/hyva-jouluboogie-konsertti-taulumaen-kirkko-2026-12-09",
+  "title": "Hyvä jouluboogie! -konsertti",
+  "start": "2026-12-09T18:15:00+03:00",
+  "allDay": false,
+  "venue": "Taulumäen kirkko",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/hyva-jouluboogie-konsertti-taulumaen-kirkko-2026-12-09",
+  "ticketUrl": "https://www.tiketti.fi/hyva-jouluboogie-konsertti-taulumaen-kirkko-jyvaskyla-lippuja/122591",
+  "image": "https://www.tiketti.fi/kuvat/EV122591_7_768x470_jouluboogie_vedokset768x470px.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/varattu-jamk-ravintola-poppari-2026-12-09",
   "title": "Varattu JAMK",
   "start": "2026-12-09T19:00:00+03:00",
@@ -399,60 +441,15 @@
  },
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/tahdoton-weight-of-oceans-rockneck-jyvaskyla-2026-12-10",
-  "title": "Tahdoton / Weight of Oceans",
+  "sourceId": "https://www.keikkalista.fi/keikat/sataman-viilun-joululounas-to-10-12-sataman-viilu-2026-12-10",
+  "title": "Sataman Viilun joululounas to 10.12.",
   "start": "2026-12-10",
   "allDay": true,
-  "venue": "RockNeck Jyväskylä",
-  "address": "Asemakatu 7 (Forum), 40100 Jyväskylä",
+  "venue": "Sataman Viilu",
+  "address": "Satamakatu 10, 40100 Jyväskylä",
   "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/tahdoton-weight-of-oceans-rockneck-jyvaskyla-2026-12-10",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/mental-cruelty-de-ov-sulfur-us-extermination-disme-lutakko-2026-12-10",
-  "title": "Mental Cruelty (DE) Ov Sulfur (US) Extermination Dismemberment (BY) Arcranius (DE)",
-  "start": "2026-12-10T18:00:00+03:00",
-  "allDay": false,
-  "venue": "Tanssisali Lutakko",
-  "address": "Lutakonaukio 3",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/mental-cruelty-de-ov-sulfur-us-extermination-disme-lutakko-2026-12-10",
-  "image": "https://www.jelmu.net/media/feed-mental-cruelty-jkl-300x300.jpg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/amy-winehouse-tribuuttikeikka-ravintola-poppari-2026-12-10",
-  "title": "Amy Winehouse -tribuuttikeikka",
-  "start": "2026-12-10T20:00:00+03:00",
-  "allDay": false,
-  "venue": "Poppari",
-  "address": "Puistokatu 2-4",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/amy-winehouse-tribuuttikeikka-ravintola-poppari-2026-12-10",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/revolution-iholla-julma-henri-steen1-11-12-2026-revolution-2026-12-11",
-  "title": "Revolution Iholla: Julma Henri & Steen1 11.12.2026",
-  "start": "2026-12-11",
-  "allDay": true,
-  "venue": "Revolution",
-  "address": "Kauppakatu 30, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/revolution-iholla-julma-henri-steen1-11-12-2026-revolution-2026-12-11",
-  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/0kPldRq14RCBDSlxf7cUML?clientId=5574",
+  "url": "https://www.keikkalista.fi/keikat/sataman-viilun-joululounas-to-10-12-sataman-viilu-2026-12-10",
+  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/8C6VmF9C42I83GN2YDc8iM?clientId=5574",
   "categories": [
    "keikat"
   ]
