@@ -1,52 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/sauli-heikkila-30-1-vuotta-kurkkulaulua-alakulttuuritalo-kramsu-2026-11-29",
-  "title": "Sauli Heikkilä – 30+1 vuotta kurkkulaulua",
-  "start": "2026-11-29",
-  "allDay": true,
-  "venue": "Alakulttuuritalo Kramsu",
-  "address": "Kramsunkatu 5, päärakennus, 40600 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/sauli-heikkila-30-1-vuotta-kurkkulaulua-alakulttuuritalo-kramsu-2026-11-29",
-  "image": "https://www.ylakulttuuri.fi/wp-content/uploads/2026/10/2026-11-29-tapahtuma-2-768x512.jpg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/ensikasityksia-22-sanoista-saveliksi-siltasali-2026-11-29",
-  "title": "Ensikäsityksiä 22: Sanoista säveliksi",
-  "start": "2026-11-29T16:00:00+03:00",
-  "allDay": false,
-  "venue": "Siltasali",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/ensikasityksia-22-sanoista-saveliksi-siltasali-2026-11-29",
-  "ticketUrl": "https://www.tiketti.fi/ensikasityksia-22-sanoista-saveliksi-siltasali-jyvaskyla-lippuja/121952",
-  "image": "https://www.tiketti.fi/kuvat/EV121952_7_768x470_JBBEKKE22TikettiCover.jpg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/kohtaamisia-alma-solina-hale-heikkila-pk5-2026-11-29",
-  "title": "Kohtaamisia – Alma Solina & Hale Heikkilä",
-  "start": "2026-11-29T17:00:00+03:00",
-  "allDay": false,
-  "venue": "PK5",
-  "address": "Kankaanaukio 3b",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/kohtaamisia-alma-solina-hale-heikkila-pk5-2026-11-29",
-  "ticketUrl": "https://ticketmaster.evyy.net/c/7612088/2038755/23892?u=https%3A%2F%2Fwww.ticketmaster.fi%2Fevent%2Fkohtaamisia--alma-solina--hale-heikkila-lippuja%2F1050905678&utm_medium=affiliate",
-  "image": "https://s1.ticketm.net/dam/a/94c/995d5a2b-4cee-483b-8951-e8ec45c2b94c_RETINA_PORTRAIT_16_9.jpg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/konstan-joulu-2026-taulumaen-kirkko-2026-11-30",
   "title": "Konstan joulu 2026",
   "start": "2026-11-30T19:00:00+03:00",
@@ -454,6 +408,51 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/tahdoton-weight-of-oceans-rockneck-jyvaskyla-2026-12-10",
   "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/mental-cruelty-de-ov-sulfur-us-extermination-disme-lutakko-2026-12-10",
+  "title": "Mental Cruelty (DE) Ov Sulfur (US) Extermination Dismemberment (BY) Arcranius (DE)",
+  "start": "2026-12-10T18:00:00+03:00",
+  "allDay": false,
+  "venue": "Tanssisali Lutakko",
+  "address": "Lutakonaukio 3",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/mental-cruelty-de-ov-sulfur-us-extermination-disme-lutakko-2026-12-10",
+  "image": "https://www.jelmu.net/media/feed-mental-cruelty-jkl-300x300.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/amy-winehouse-tribuuttikeikka-ravintola-poppari-2026-12-10",
+  "title": "Amy Winehouse -tribuuttikeikka",
+  "start": "2026-12-10T20:00:00+03:00",
+  "allDay": false,
+  "venue": "Poppari",
+  "address": "Puistokatu 2-4",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/amy-winehouse-tribuuttikeikka-ravintola-poppari-2026-12-10",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/revolution-iholla-julma-henri-steen1-11-12-2026-revolution-2026-12-11",
+  "title": "Revolution Iholla: Julma Henri & Steen1 11.12.2026",
+  "start": "2026-12-11",
+  "allDay": true,
+  "venue": "Revolution",
+  "address": "Kauppakatu 30, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/revolution-iholla-julma-henri-steen1-11-12-2026-revolution-2026-12-11",
+  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/0kPldRq14RCBDSlxf7cUML?clientId=5574",
   "categories": [
    "keikat"
   ]
