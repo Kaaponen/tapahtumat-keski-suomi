@@ -449,8 +449,24 @@
  },
  {
   "source": "jelmu",
+  "sourceId": "good-boys-veace-tour",
+  "title": "good boys",
+  "start": "2027-02-19T19:00:00+02:00",
+  "allDay": false,
+  "venue": "Lutakko",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/good-boys-veace-tour",
+  "ticketUrl": "https://www.jelmu.net/event/good-boys-veace-tour",
+  "image": "https://www.jelmu.net/media/veacepromonelio-300x300.png",
+  "description": "K18 · Ovet 19:00 · 22,00€ – 28,00€Hintaluokka: 22,00€ - 28,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
   "sourceId": "ruusut",
-  "title": "Ruusut",
+  "title": "Ruusut, Efka Crush",
   "start": "2027-02-20T19:00:00+02:00",
   "allDay": false,
   "venue": "Lutakko",

@@ -84,22 +84,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "22877",
-  "title": "Tanssit: Helena & Duo Sami Soininen",
-  "start": "2026-12-09T20:00:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Ravintola",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/tanssit-helena-duo-sami-soininen/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Helena-vaaka.jpg",
-  "description": "Tanssit ravintolassa klo 20.00 alkaen Pääsolistina Helena Lerkkanen säestäjänään duo Sami Soininen. Vapaa pääsy! Tanssimme tuttujen sävelmien tahtiin: valssia, humppaa, tangoa ja muita suosikkirytmejä. Tanssittamassa meillä on Helena, jonka lämmin ääni ja välitön esiintyminen saavat yleisössä tanssijalat vipattamaan. Helena on nouseva tanssi-iskelmän tulkitsija, joka on hurmannut yleisönsä ympäri Suomen iloisella otteellaan. Helena esittää aitoa perinteistä suomalaista tanssimusiikkia, joka takaa viihtymisen tanssilattialla.",
-  "categories": [
-   "Tanssit"
-  ]
- },
- {
-  "source": "peurunka",
   "sourceId": "23915",
   "title": "Webinaari: Työhyvinvointi ei synny sattumalta – miten rakennetaan vaikuttava työhyvinvointikulttuuri?",
   "start": "2026-12-09T08:30:00+02:00",
@@ -140,6 +124,21 @@
  },
  {
   "source": "peurunka",
+  "sourceId": "22168",
+  "title": "Päiväkaraoke",
+  "start": "2026-12-09T15:00:00+02:00",
+  "end": "2026-12-09T17:00:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Pub",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/paivakaraoke-2/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/04/Apollo-karaoke-e1714463310796.jpg",
+  "description": "Paljon toivottu päiväkaraoke! Tervetuloa Pubiin laulamaan karaokea klo 15.00-17.00. Vapaa pääsy!",
+  "categories": []
+ },
+ {
+  "source": "peurunka",
   "sourceId": "22683",
   "title": "Karaokeillat",
   "start": "2026-12-09",
@@ -155,18 +154,19 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "22168",
-  "title": "Päiväkaraoke",
-  "start": "2026-12-09T15:00:00+02:00",
-  "end": "2026-12-09T17:00:00+02:00",
+  "sourceId": "22877",
+  "title": "Tanssit: Helena & Duo Sami Soininen",
+  "start": "2026-12-09T20:00:00+02:00",
   "allDay": false,
-  "venue": "Peurunka – Pub",
+  "venue": "Peurunka – Ravintola",
   "address": "Peurungantie 85",
   "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/paivakaraoke-2/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/04/Apollo-karaoke-e1714463310796.jpg",
-  "description": "Paljon toivottu päiväkaraoke! Tervetuloa Pubiin laulamaan karaokea klo 15.00-17.00. Vapaa pääsy!",
-  "categories": []
+  "url": "https://peurunka.fi/kaikki-tapahtumat/tanssit-helena-duo-sami-soininen/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Helena-vaaka.jpg",
+  "description": "Tanssit ravintolassa klo 20.00 alkaen Pääsolistina Helena Lerkkanen säestäjänään duo Sami Soininen. Vapaa pääsy! Tanssimme tuttujen sävelmien tahtiin: valssia, humppaa, tangoa ja muita suosikkirytmejä. Tanssittamassa meillä on Helena, jonka lämmin ääni ja välitön esiintyminen saavat yleisössä tanssijalat vipattamaan. Helena on nouseva tanssi-iskelmän tulkitsija, joka on hurmannut yleisönsä ympäri Suomen iloisella otteellaan. Helena esittää aitoa perinteistä suomalaista tanssimusiikkia, joka takaa viihtymisen tanssilattialla.",
+  "categories": [
+   "Tanssit"
+  ]
  },
  {
   "source": "peurunka",
@@ -205,21 +205,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "22685",
-  "title": "Karaokeillat",
-  "start": "2026-12-16",
-  "end": "2026-12-19",
-  "allDay": true,
-  "venue": "Peurunka – Pub",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/karaokeillat-92/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/04/Apollo-karaoke-e1714463310796.jpg",
-  "description": "Karaokeillat Pubissa keskiviikosta lauantaihin, tervetuloa! Karaokea ke-la klo 20.00 alkaen. Pidätämme oikeudet muutoksiin.",
-  "categories": []
- },
- {
-  "source": "peurunka",
   "sourceId": "23433",
   "title": "Sauna + talvipulahdus",
   "start": "2026-12-16T17:00:00+02:00",
@@ -235,6 +220,21 @@
   "categories": [
    "Liikunta"
   ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "22685",
+  "title": "Karaokeillat",
+  "start": "2026-12-16",
+  "end": "2026-12-19",
+  "allDay": true,
+  "venue": "Peurunka – Pub",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/karaokeillat-92/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/04/Apollo-karaoke-e1714463310796.jpg",
+  "description": "Karaokeillat Pubissa keskiviikosta lauantaihin, tervetuloa! Karaokea ke-la klo 20.00 alkaen. Pidätämme oikeudet muutoksiin.",
+  "categories": []
  },
  {
   "source": "peurunka",
@@ -274,20 +274,18 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "17308",
-  "title": "Touhu & Temmellys",
+  "sourceId": "22036",
+  "title": "Lasten karaoke",
   "start": "2026-12-26",
-  "end": "2027-01-06",
+  "end": "2027-01-09",
   "allDay": true,
-  "venue": "Peurunka – Peurunka Areena",
+  "venue": "Peurunka – Pub",
   "address": "Peurungantie 85",
   "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/touhu-temmellys-2/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/01/Lapst-Touhu-ja-temmellys.png",
-  "description": "Suuri leikkitila perheen pienimmille. Perheen pienimmille suunnattu Touhu ja Temmellys avoinna välipäivinä! Avoinna: Touhu&Temmellys avoinna hotellissa majoittuville 26.12.2026-6.1.2027 klo 12.00-18.00. Paikka: Peurunka Areena Pomppulinna Tasapainorata Värityskuvia Heittopiste Keppihevoset Lapset ovat vanhempien vastuulla, emme vastaa tapaturmista! Huomioithan myös pienet touhuajat: isompi väistää pienempää! Lapsia ei saa jättää yksin.",
-  "categories": [
-   "Perheille"
-  ]
+  "url": "https://peurunka.fi/kaikki-tapahtumat/lasten-karaoke-2/",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/07/Lasten-karaoke-peurunka.jpg",
+  "description": "Tervetuloa laulamaan suosikkilaulujasi! Lasten Happy hour klo 18.00-19.00.",
+  "categories": []
  },
  {
   "source": "peurunka",
@@ -309,18 +307,20 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "22036",
-  "title": "Lasten karaoke",
+  "sourceId": "17308",
+  "title": "Touhu & Temmellys",
   "start": "2026-12-26",
-  "end": "2027-01-09",
+  "end": "2027-01-06",
   "allDay": true,
-  "venue": "Peurunka – Pub",
+  "venue": "Peurunka – Peurunka Areena",
   "address": "Peurungantie 85",
   "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/lasten-karaoke-2/",
-  "image": "https://peurunka.fi/wp-content/uploads/2026/07/Lasten-karaoke-peurunka.jpg",
-  "description": "Tervetuloa laulamaan suosikkilaulujasi! Lasten Happy hour klo 18.00-19.00.",
-  "categories": []
+  "url": "https://peurunka.fi/kaikki-tapahtumat/touhu-temmellys-2/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/01/Lapst-Touhu-ja-temmellys.png",
+  "description": "Suuri leikkitila perheen pienimmille. Perheen pienimmille suunnattu Touhu ja Temmellys avoinna välipäivinä! Avoinna: Touhu&Temmellys avoinna hotellissa majoittuville 26.12.2026-6.1.2027 klo 12.00-18.00. Paikka: Peurunka Areena Pomppulinna Tasapainorata Värityskuvia Heittopiste Keppihevoset Lapset ovat vanhempien vastuulla, emme vastaa tapaturmista! Huomioithan myös pienet touhuajat: isompi väistää pienempää! Lapsia ei saa jättää yksin.",
+  "categories": [
+   "Perheille"
+  ]
  },
  {
   "source": "peurunka",
@@ -342,6 +342,19 @@
  },
  {
   "source": "peurunka",
+  "sourceId": "23013",
+  "title": "Uusi vuosi kylpylässä",
+  "start": "2026-12-31",
+  "allDay": true,
+  "venue": "Peurunka",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/uusi-vuosi-kylpylassa-2/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/08/Peurunka-seniorit6.jpg",
+  "categories": []
+ },
+ {
+  "source": "peurunka",
   "sourceId": "22915",
   "title": "Gebardi",
   "start": "2026-12-31T22:00:00+02:00",
@@ -356,15 +369,17 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "23013",
-  "title": "Uusi vuosi kylpylässä",
-  "start": "2026-12-31",
+  "sourceId": "23981",
+  "title": "Niina Laitisen Neuleretriitti",
+  "start": "2027-01-22",
+  "end": "2027-01-24",
   "allDay": true,
   "venue": "Peurunka",
   "address": "Peurungantie 85",
   "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/uusi-vuosi-kylpylassa-2/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/08/Peurunka-seniorit6.jpg",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/niina-laitisen-neuleretriitti/",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/11/Neuleretriitti-NiinaLaitinen-Peurunka4.jpg",
+  "description": "Tapahtumasivuille tästä",
   "categories": []
  },
  {
@@ -457,6 +472,23 @@
   "ticketUrl": "https://events.liveto.io/events/amorphis-1932027",
   "image": "https://peurunka.fi/wp-content/uploads/2026/08/Event.jpg",
   "description": "AMORPHIS BORDERLAND FINLAND 2027 – PEURUNKA AREENALLA 19.3.2027 Nyt on kovan luokan uutisia keväälle! Suomalaisen metallin soihdunkantaja Amorphis palaa tien päälle ympäri Suomen keväällä 2027. Mukana virittämässä tunnelman kattoon saapuvat Arion sekä Wolfram! ”Amorphis jatkaa viimeisimmän, ylistetyn Borderland -albumin kiertuetta uudistetun shown kera. Rundi starttaa 26. helmikuuta Turun Logomosta, päättyy Helsingin Kulttuuritalolle 24. huhtikuuta ja pitää sisällään 12 keikkaa ja kaupunkia.” KEIKKA ON K18. LIPUT MYYNNISSÄ NYT! Osta liput täältä! Bilepaketit myös myynnissä nyt – varaa keikkal…",
+  "categories": [
+   "Keikat"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "23978",
+  "title": "Kuumaa",
+  "start": "2027-04-02T20:00:00+03:00",
+  "allDay": false,
+  "venue": "Peurunka – Peurunka Areena",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/kuumaa/",
+  "ticketUrl": "https://events.liveto.io/events/kuumaa-242027",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/12/Kuumaa4.png",
+  "description": "KUUMAA PEURUNKA AREENALLA PE 2.4.2027! Huippusuosittu bändi Kuumaa saapuu Peurunkaan huhtikuussa! Liput tulevat myyntiin torstaina 3.12.2026! LIPUT MYYNNISSÄ PIAN! ”Vuosikymmenen mittaista uraansa vuoden 2026 ajan juhlinut KUUMAA on systemaattisesti kasvanut yhdeksi maamme suurimmista musiikillisista ilmiöistä. Lukemattomista hiteistään ja koskettavista live-esiintymisistään tunnettu yhtye huipensi juhlavuotensa loppuunmyytyyn Veikkaus Arenaan ja jatkaa keikkailua tulevana vuonna uuden kiertueen myötä. Suomen suosituimmaksi yhtyeeksi ansaitusti tituleerattu KUUMAA julkaisi alkuvuodesta 2026 n…",
   "categories": [
    "Keikat"
   ]
