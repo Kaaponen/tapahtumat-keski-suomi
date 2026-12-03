@@ -1,22 +1,6 @@
 [
  {
   "source": "jelmu",
-  "sourceId": "anvil-ca-killer-be",
-  "title": "Anvil (CA), Killer (BE)",
-  "start": "2026-12-02T18:00:00+02:00",
-  "allDay": false,
-  "venue": "Lutakko",
-  "city": "Jyväskylä",
-  "url": "https://www.jelmu.net/event/anvil-ca-killer-be",
-  "ticketUrl": "https://www.jelmu.net/event/anvil-ca-killer-be",
-  "image": "https://www.jelmu.net/media/square-3-300x300.jpg",
-  "description": "K18 · Ovet 18:00 · Keikka alkaa 20:15 · 25,00€ – 33,00€Hintaluokka: 25,00€ - 33,00€",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "jelmu",
   "sourceId": "turmion-katilot-to-s-k18",
   "title": "Turmion Kätilöt, The Ghoulstars",
   "start": "2026-12-03T18:00:00+02:00",
@@ -346,7 +330,39 @@
   "url": "https://www.jelmu.net/event/kickstart-2027-2pv-pe-la",
   "ticketUrl": "https://www.jelmu.net/event/kickstart-2027-2pv-pe-la",
   "image": "https://www.jelmu.net/media/kickstar27_kattaus_igfeed-300x300.jpg",
-  "description": "K18 · Ovet 19:00 · 29,00€ – 39,00€Hintaluokka: 29,00€ - 39,00€",
+  "description": "K18 · Ovet 19:00 · 29,00€ – 45,00€Hintaluokka: 29,00€ - 45,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
+  "sourceId": "kickstart-2027-1pv-pe",
+  "title": "Kickstart 2027 (1pv pe)",
+  "start": "2027-01-29T19:01:00+02:00",
+  "allDay": false,
+  "venue": "Lutakko",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/kickstart-2027-1pv-pe",
+  "ticketUrl": "https://www.jelmu.net/event/kickstart-2027-1pv-pe",
+  "image": "https://www.jelmu.net/media/kickstart27_paivat_pe_igfeed-300x300.jpg",
+  "description": "K18 · Ovet 19:01 · 20,00€ – 27,00€Hintaluokka: 20,00€ - 27,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
+  "sourceId": "kickstart-2027-1pv-la",
+  "title": "Kickstart 2027 (1pv la)",
+  "start": "2027-01-30T19:01:00+02:00",
+  "allDay": false,
+  "venue": "Lutakko",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/kickstart-2027-1pv-la",
+  "ticketUrl": "https://www.jelmu.net/event/kickstart-2027-1pv-la",
+  "image": "https://www.jelmu.net/media/kickstart27_paivat_la_igfeed-300x300.jpg",
+  "description": "K18 · Ovet 19:01 · 20,00€ – 27,00€Hintaluokka: 20,00€ - 27,00€",
   "categories": [
    "keikat"
   ]
@@ -561,6 +577,22 @@
  },
  {
   "source": "jelmu",
+  "sourceId": "kaunis-kuolematon",
+  "title": "Kaunis Kuolematon, The Man-Eating Tree",
+  "start": "2027-03-12T19:00:00+02:00",
+  "allDay": false,
+  "venue": "Lutakko",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/kaunis-kuolematon",
+  "ticketUrl": "https://www.jelmu.net/event/kaunis-kuolematon",
+  "image": "https://www.jelmu.net/media/1080-x-1350-jyvaskyla-300x300.jpg",
+  "description": "K18 · Ovet 19:00 · Keikka alkaa 21:00 · 18,00€ – 25,00€Hintaluokka: 18,00€ - 25,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
   "sourceId": "vesterinen-yhtyeineen-paluu-lutakkoon-to",
   "title": "Vesterinen Yhtyeineen",
   "start": "2027-03-18T18:00:00+02:00",
@@ -635,6 +667,22 @@
   "ticketUrl": "https://www.jelmu.net/event/antti-autio-3",
   "image": "https://www.jelmu.net/media/antti-autio-9795-kuva-tero-ahonen-01-300x300.jpg",
   "description": "S · Ovet 18:00 · Keikka alkaa 20:00 · 23,00€ – 30,00€Hintaluokka: 23,00€ - 30,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
+  "sourceId": "pariisin-kevat-3",
+  "title": "Pariisin Kevät",
+  "start": "2027-03-26T19:00:00+02:00",
+  "allDay": false,
+  "venue": "Lutakko",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/pariisin-kevat-3",
+  "ticketUrl": "https://www.jelmu.net/event/pariisin-kevat-3",
+  "image": "https://www.jelmu.net/media/pariisin_kevat_72dpi-01-300x300.jpg",
+  "description": "K18 · Ovet 19:00 · Keikka alkaa 21:00 · 27,00€ – 35,00€Hintaluokka: 27,00€ - 35,00€",
   "categories": [
    "keikat"
   ]

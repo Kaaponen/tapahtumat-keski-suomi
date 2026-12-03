@@ -1000,6 +1000,24 @@
  },
  {
   "source": "paviljonki",
+  "sourceId": "https://www.paviljonki.fi/tapahtuma/happoradio-me-tarvitsemme-toisiamme-konserttisalikiertue-2027/",
+  "title": "Happoradio: Me tarvitsemme toisiamme -konserttisalikiertue 2027",
+  "start": "2027-04-24T19:00:00+03:00",
+  "end": "2027-04-24T18:20:00.000Z",
+  "allDay": false,
+  "venue": "Paviljonki – Encore-sali",
+  "address": "Lutakonaukio 12",
+  "city": "Jyväskylä",
+  "url": "https://www.paviljonki.fi/tapahtuma/happoradio-me-tarvitsemme-toisiamme-konserttisalikiertue-2027/",
+  "ticketUrl": "https://www.lippu.fi/event/happoradio-me-tarvitsemme-toisiamme-konserttisalikiertue-2-paviljonki-22478055/ ",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/jyvaskyla_paviljonki_happoradio_kevat_2027_1080x1080-640x640.png",
+  "description": "Happoradio: Me tarvitsemme toisiamme -konserttisalikiertue 2027 2000-luvun tärkeimpiin suomenkielisen rock-musiikin soihdunkantajiin kuuluva Happoradio suuntaa keväällä konserttisalikiertueelle tuoreen Me tarvitsemme toisiamme -albumin tiimoilta. Kiertueella kuullaan uuden albumin kappaleiden lisäksi tuttuja hittejä sekä muita bändille tärkeitä lauluja 25-vuotisen uran varrelta. Konserttisaleja varten lauluista tehdään tavallista hienovaraisempia sovituksia, joissa pienetkin yksityiskohdat pääsevät kuuluviin. Viisihenkistä Happoradiota täydentää kiertueella multi-instrumentalisti Janne Huttun…",
+  "categories": [
+   "Konsertit"
+  ]
+ },
+ {
+  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/frozen-1-2-musiikkishow-jaalla/",
   "title": "FROZEN 1 & 2 – MUSIIKKISHOW JÄÄLLÄ",
   "start": "2027-04-26T17:00:00+03:00",
