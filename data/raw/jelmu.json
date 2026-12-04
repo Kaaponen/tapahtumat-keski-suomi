@@ -1,22 +1,6 @@
 [
  {
   "source": "jelmu",
-  "sourceId": "turmion-katilot-to-s-k18",
-  "title": "Turmion Kätilöt, The Ghoulstars",
-  "start": "2026-12-03T18:00:00+02:00",
-  "allDay": false,
-  "venue": "Lutakko",
-  "city": "Jyväskylä",
-  "url": "https://www.jelmu.net/event/turmion-katilot-to-s-k18",
-  "ticketUrl": "https://www.jelmu.net/event/turmion-katilot-to-s-k18",
-  "image": "https://www.jelmu.net/media/tk_eventplanssi-300x300.png",
-  "description": "S · Ovet 18:00 · Keikka alkaa 20:00 · 29,00€ – 35,00€Hintaluokka: 29,00€ - 35,00€",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "jelmu",
   "sourceId": "turmion-katilot-pe-k18",
   "title": "Turmion Kätilöt, The Ghoulstars",
   "start": "2026-12-04T19:00:00+02:00",
@@ -747,6 +731,22 @@
   "ticketUrl": "https://www.jelmu.net/event/vesta-niin-etta-korvet-soi-2027",
   "image": "https://www.jelmu.net/media/whatsapp-image-2026-11-20-at-10.29.22-300x300.jpeg",
   "description": "S · Ovet 18:00 · Keikka alkaa 20:00 · 24,00€ – 30,00€Hintaluokka: 24,00€ - 30,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
+  "sourceId": "jarkko-martikainen-rakkaus-ja-muita-tarinoita",
+  "title": "Jarkko Martikainen",
+  "start": "2027-04-21T18:00:00+03:00",
+  "allDay": false,
+  "venue": "Lutakko",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/jarkko-martikainen-rakkaus-ja-muita-tarinoita",
+  "ticketUrl": "https://www.jelmu.net/event/jarkko-martikainen-rakkaus-ja-muita-tarinoita",
+  "image": "https://www.jelmu.net/media/jyvaskyla-300x300.png",
+  "description": "K18 · Ovet 18:00 · 25,00€ – 33,00€Hintaluokka: 25,00€ - 33,00€",
   "categories": [
    "keikat"
   ]

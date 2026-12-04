@@ -1,37 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/jsan-talvinaytos-jyvaskylan-monitoimitalo-2026-12-03",
-  "title": "JSAn Talvinäytös",
-  "start": "2026-12-03T17:00:00+03:00",
-  "allDay": false,
-  "venue": "Jyväskylän monitoimitalo",
-  "address": "Kuntoportti 3, 40700 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/jsan-talvinaytos-jyvaskylan-monitoimitalo-2026-12-03",
-  "ticketUrl": "https://events.liveto.io/events/jsan-talvinaytos-1",
-  "image": "https://storage.googleapis.com/liveto-api/uploads/event_images/e734e04c7509fae8682df4f330c86724744d61f9b246cb1e056c6cd8b74e7935.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/turmion-katilot-the-ghoulstars-lutakko-2026-12-03",
-  "title": "Turmion Kätilöt + The Ghoulstars",
-  "start": "2026-12-03T18:00:00+03:00",
-  "allDay": false,
-  "venue": "Tanssisali Lutakko",
-  "address": "Lutakonaukio 3",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/turmion-katilot-the-ghoulstars-lutakko-2026-12-03",
-  "image": "https://www.jelmu.net/media/tk_eventplanssi-300x300.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/back-to-the-90-s-freetime-freetime-2026-12-04",
   "title": "Back to the 90's @ Freetime",
   "start": "2026-12-04",
@@ -450,6 +419,36 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/amy-winehouse-tribuuttikeikka-ravintola-poppari-2026-12-10",
   "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/revolution-iholla-julma-henri-steen1-11-12-2026-revolution-2026-12-11",
+  "title": "Revolution Iholla: Julma Henri & Steen1 11.12.2026",
+  "start": "2026-12-11",
+  "allDay": true,
+  "venue": "Revolution",
+  "address": "Kauppakatu 30, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/revolution-iholla-julma-henri-steen1-11-12-2026-revolution-2026-12-11",
+  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/0kPldRq14RCBDSlxf7cUML?clientId=5574",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/sataman-viilun-joululounas-pe-11-12-sataman-viilu-2026-12-11",
+  "title": "Sataman Viilun joululounas pe 11.12.",
+  "start": "2026-12-11",
+  "allDay": true,
+  "venue": "Sataman Viilu",
+  "address": "Satamakatu 10, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/sataman-viilun-joululounas-pe-11-12-sataman-viilu-2026-12-11",
+  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/8C6VmF9C42I83GN2YDc8iM?clientId=5574",
   "categories": [
    "keikat"
   ]

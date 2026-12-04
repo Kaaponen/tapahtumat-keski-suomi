@@ -1,23 +1,6 @@
 [
  {
   "source": "paviljonki",
-  "sourceId": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-tanssia-ja-tarinaa/",
-  "title": "Jyväskylä Sinfonia: Tanssia ja tarinaa",
-  "start": "2026-12-03T18:00:00+02:00",
-  "allDay": false,
-  "venue": "Paviljonki – Encore-sali",
-  "address": "Lutakonaukio 12",
-  "city": "Jyväskylä",
-  "url": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-tanssia-ja-tarinaa/",
-  "ticketUrl": "https://www.lippu.fi/event/jyvaskyla-sinfonia-tanssia-ja-tarinaa-paviljonki-21618679/",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/3.12-640x640.jpg",
-  "description": "Joonas Pitkänen, kapellimestari Janne Mertanen, piano Béla Bartók: Romanialaisia kansantansseja Frédéric Chopin: Pianokonsertto nro 2 Uuno Klami: Nummisuutarit-alkusoitto Helvi Leiviskä: Orkesterisarja nro 2 Janne Mertanen on jo vuosikymmenet kuulunut universumin ylistetyimpiin ja normeja luovimpiin Chopin-pianisteihin, ja pelkästään hänen nimensä on takuuilmoitus ohittamattomasta konserttitapauksesta. Chopinhan oli ilmiömäinen pianovirtuoosi, mutta ujona ja herkkänä pelkäsi estradeja purkaen sisäisiä tuntojaan ihmeellisen lumoavaan ja briljanttiin pianokudokseen, joka on voimaannuttanut ja t…",
-  "categories": [
-   "Konsertit"
-  ]
- },
- {
-  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/abba-dancing-queen/",
   "title": "ABBA Dancing Queen",
   "start": "2026-12-04T18:30:00+02:00",
