@@ -1,25 +1,6 @@
 [
  {
   "source": "paviljonki",
-  "sourceId": "https://www.paviljonki.fi/tapahtuma/abba-dancing-queen/",
-  "title": "ABBA Dancing Queen",
-  "start": "2026-12-04T18:30:00+02:00",
-  "end": "2026-12-04T18:55:00.000Z",
-  "allDay": false,
-  "venue": "Paviljonki – Encore-sali",
-  "address": "Lutakonaukio 12",
-  "city": "Jyväskylä",
-  "url": "https://www.paviljonki.fi/tapahtuma/abba-dancing-queen/",
-  "ticketUrl": " https://www.lippu.fi/event/name-21501383",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/abba-tickets_579096_4447240_1240x480-640x480.jpg",
-  "description": "ABBAn kultainen kimallus ei ole hiipunut minnekään. Ruotsalainen ABBA on edelleen yksi kaikkien suosituimmista ja myydyimmistä yhtyeistä, jonka ajatonta diskopoppia rakastavat yhä kaikenikäiset kuulijat ympäri maailman. Abba Dancing Queen-show on huikea aikamatka Abban tarinaan ja musiikkiin, joka valloittaa energisyydellään ja elämänilollaan kaikenikäiset! Koe Abban suurimmat hitit Suomen eturivin artistien esittäminä, lisäksi esitystä siivittävät upeat tanssijat ja sirkusnumerot! Säihkettä ja popin tunnelmaa luovat Abba-tyyliset asut. Tässä esityksessä voit laulaa ja tanssia mukana! Upea mu…",
-  "categories": [
-   "Muu viihde",
-   "Teatteri"
-  ]
- },
- {
-  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/arppa-akustisesti-saleissa-k18/",
   "title": "Arppa – Akustisesti saleissa K18",
   "start": "2026-12-05T19:00:00+02:00",

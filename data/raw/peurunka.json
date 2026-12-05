@@ -33,17 +33,17 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "19797",
-  "title": "Elastinen ja Stig",
-  "start": "2026-12-04T20:00:00+02:00",
+  "sourceId": "19863",
+  "title": "Vesterinen Yhtyeineen + Folk Saimaa",
+  "start": "2026-12-05T20:00:00+02:00",
   "allDay": false,
   "venue": "Peurunka – Peurunka Areena",
   "address": "Peurungantie 85",
   "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/elastinen-ja-stig/",
-  "ticketUrl": "https://www.ticketmaster.fi/event/1075747394",
-  "image": "https://peurunka.fi/wp-content/uploads/2026/05/elastinen-ja-stig4.jpg",
-  "description": "ELASTINEN JA STIG PEURUNKA AREENALLA PE 4.12.2026! Bileet pystyyn, fiilikset kattoon ja suupielet ylöspäin! Joulukuun alussa päästään fiilistelemään Elastista ja Stigiä Peurunka Areenalla. Ota liput haltuun! LIPUT MYYNNISSÄ NYT! Liput 35 € Ticketmasterista Osta liput täältä! LET’S GO! Klo 16-02 Pub avoinna Klo 17.30 Narikka aukeaa hotellin aulassa Klo 18-20.30 Pikkujoulubuffet ravintolassa Klo 20.30-02 Etkot ja jatkot Bistrossa Klo 20 Ovet, Peurunka Areena Klo 21 Show time! BILEBUSSI JYVÄSKYLÄSTÄ PEURUNKAAN Bilebussin aikataulu:19:30 Jyväskylä, matkakeskus20:05 Laukaa, linja-autoasema20:15 Pe…",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/vesterinen-yhtyeineen-folk-saimaa/",
+  "ticketUrl": "https://www.ticketmaster.fi/event/1946258556",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/05/vesterinen-yhtyeineen-folk-saimaa4.jpg",
+  "description": "VESTERINEN YHTYEINEEN + FOLK SAIMAA PEURUNKA AREENALLA LA 5.12.2026! Mitä olisi Peurungan pikkujoulukausi ilman kerta toisensa jälkeen Peurunka Areenan loppuun myyvää Vesteristä Yhtyeineen? Tällä kertaa mukana saapuu Folk Saimaa. Nämä liput myydään taatusti loppuun, ole nopea! LIPUT MYYNNISSÄ NYT! Liput 50 € Ticketmasterista Osta liput täältä! LET’S GO! Klo 16-02 Pub avoinna Klo 17.30 Narikka aukeaa hotellin aulassa Klo 18-20.30 Pikkujoulubuffet ravintolassa Klo 20.30-02 Etkot ja jatkot Bistrossa Klo 20 Ovet, Peurunka Areena Klo 21 Show time! BILEBUSSI JYVÄSKYLÄSTÄ PEURUNKAAN Bilebussin aikat…",
   "categories": [
    "Keikat",
    "Pikkujoulut"
@@ -69,24 +69,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "19863",
-  "title": "Vesterinen Yhtyeineen + Folk Saimaa",
-  "start": "2026-12-05T20:00:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Peurunka Areena",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/vesterinen-yhtyeineen-folk-saimaa/",
-  "ticketUrl": "https://www.ticketmaster.fi/event/1946258556",
-  "image": "https://peurunka.fi/wp-content/uploads/2026/05/vesterinen-yhtyeineen-folk-saimaa4.jpg",
-  "description": "VESTERINEN YHTYEINEEN + FOLK SAIMAA PEURUNKA AREENALLA LA 5.12.2026! Mitä olisi Peurungan pikkujoulukausi ilman kerta toisensa jälkeen Peurunka Areenan loppuun myyvää Vesteristä Yhtyeineen? Tällä kertaa mukana saapuu Folk Saimaa. Nämä liput myydään taatusti loppuun, ole nopea! LIPUT MYYNNISSÄ NYT! Liput 50 € Ticketmasterista Osta liput täältä! LET’S GO! Klo 16-02 Pub avoinna Klo 17.30 Narikka aukeaa hotellin aulassa Klo 18-20.30 Pikkujoulubuffet ravintolassa Klo 20.30-02 Etkot ja jatkot Bistrossa Klo 20 Ovet, Peurunka Areena Klo 21 Show time! BILEBUSSI JYVÄSKYLÄSTÄ PEURUNKAAN Bilebussin aikat…",
-  "categories": [
-   "Keikat",
-   "Pikkujoulut"
-  ]
- },
- {
-  "source": "peurunka",
   "sourceId": "22284",
   "title": "Voidaan Hyvin 65+ -loma",
   "start": "2026-12-08",
@@ -97,6 +79,39 @@
   "city": "Laukaa",
   "url": "https://peurunka.fi/kaikki-tapahtumat/voidaan-hyvan-65-loma-3/",
   "image": "https://peurunka.fi/wp-content/uploads/2024/03/Kiminkinen.jpg",
+  "categories": []
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "23431",
+  "title": "Sauna + talvipulahdus",
+  "start": "2026-12-09T17:00:00+02:00",
+  "end": "2026-12-09T20:15:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Rantasauna",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/sauna-talvipulahdus-5/",
+  "ticketUrl": "https://shop.peurunka.fi/courses/category/1654/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/12/Peurunka-talvimaisemat9.jpg",
+  "description": "Sauna & Talvipulahdus – Tervetuloa rentoutumaan! Koe virkistävä sauna- ja avantoelämys ympäri talven. Talviuinnilla on monia hyvinvointivaikutuksia: kylmä vesi aktivoi hermostoa ja immuunijärjestelmää, edistää verenkiertoa ja voi auttaa kehoa sietämään kylmää paremmin. Sauna + talvipulahdus Sisältää rantasaunan käytön & mahdollisuuden pulahtaa järveen virkistäytymään. Varaa vuoro 🕔 keskiviikkoisin ja valittuina lauantaina klo 17–20.15 💶 8 € / kerta (1,5h) – jäsenille -20 % 🧖 Sekasauna, yhteiset pesutilat 💧 Avannon kohdalla matala veden syvyys ⚠️ Turvallisuus ennen kaikkea – avantoon ei yk…",
+  "categories": [
+   "Liikunta"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "22168",
+  "title": "Päiväkaraoke",
+  "start": "2026-12-09T15:00:00+02:00",
+  "end": "2026-12-09T17:00:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Pub",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/paivakaraoke-2/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/04/Apollo-karaoke-e1714463310796.jpg",
+  "description": "Paljon toivottu päiväkaraoke! Tervetuloa Pubiin laulamaan karaokea klo 15.00-17.00. Vapaa pääsy!",
   "categories": []
  },
  {
@@ -139,24 +154,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "23431",
-  "title": "Sauna + talvipulahdus",
-  "start": "2026-12-09T17:00:00+02:00",
-  "end": "2026-12-09T20:15:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Rantasauna",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/sauna-talvipulahdus-5/",
-  "ticketUrl": "https://shop.peurunka.fi/courses/category/1654/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/12/Peurunka-talvimaisemat9.jpg",
-  "description": "Sauna & Talvipulahdus – Tervetuloa rentoutumaan! Koe virkistävä sauna- ja avantoelämys ympäri talven. Talviuinnilla on monia hyvinvointivaikutuksia: kylmä vesi aktivoi hermostoa ja immuunijärjestelmää, edistää verenkiertoa ja voi auttaa kehoa sietämään kylmää paremmin. Sauna + talvipulahdus Sisältää rantasaunan käytön & mahdollisuuden pulahtaa järveen virkistäytymään. Varaa vuoro 🕔 keskiviikkoisin ja valittuina lauantaina klo 17–20.15 💶 8 € / kerta (1,5h) – jäsenille -20 % 🧖 Sekasauna, yhteiset pesutilat 💧 Avannon kohdalla matala veden syvyys ⚠️ Turvallisuus ennen kaikkea – avantoon ei yk…",
-  "categories": [
-   "Liikunta"
-  ]
- },
- {
-  "source": "peurunka",
   "sourceId": "22683",
   "title": "Karaokeillat",
   "start": "2026-12-09",
@@ -168,21 +165,6 @@
   "url": "https://peurunka.fi/kaikki-tapahtumat/karaokeillat-91/",
   "image": "https://peurunka.fi/wp-content/uploads/2024/04/Apollo-karaoke-e1714463310796.jpg",
   "description": "Karaokeillat Pubissa keskiviikosta lauantaihin, tervetuloa! Karaokea ke-la klo 20.00 alkaen. Pidätämme oikeudet muutoksiin.",
-  "categories": []
- },
- {
-  "source": "peurunka",
-  "sourceId": "22168",
-  "title": "Päiväkaraoke",
-  "start": "2026-12-09T15:00:00+02:00",
-  "end": "2026-12-09T17:00:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Pub",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/paivakaraoke-2/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/04/Apollo-karaoke-e1714463310796.jpg",
-  "description": "Paljon toivottu päiväkaraoke! Tervetuloa Pubiin laulamaan karaokea klo 15.00-17.00. Vapaa pääsy!",
   "categories": []
  },
  {
@@ -291,21 +273,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "22036",
-  "title": "Lasten karaoke",
-  "start": "2026-12-26",
-  "end": "2027-01-09",
-  "allDay": true,
-  "venue": "Peurunka – Pub",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/lasten-karaoke-2/",
-  "image": "https://peurunka.fi/wp-content/uploads/2026/07/Lasten-karaoke-peurunka.jpg",
-  "description": "Tervetuloa laulamaan suosikkilaulujasi! Lasten Happy hour klo 18.00-19.00.",
-  "categories": []
- },
- {
-  "source": "peurunka",
   "sourceId": "23458",
   "title": "Savusauna, rantasauna & talvipulahdus",
   "start": "2026-12-26T16:00:00+02:00",
@@ -321,6 +288,21 @@
   "categories": [
    "Liikunta"
   ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "22036",
+  "title": "Lasten karaoke",
+  "start": "2026-12-26",
+  "end": "2027-01-09",
+  "allDay": true,
+  "venue": "Peurunka – Pub",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/lasten-karaoke-2/",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/07/Lasten-karaoke-peurunka.jpg",
+  "description": "Tervetuloa laulamaan suosikkilaulujasi! Lasten Happy hour klo 18.00-19.00.",
+  "categories": []
  },
  {
   "source": "peurunka",
@@ -359,20 +341,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "22915",
-  "title": "Gebardi",
-  "start": "2026-12-31T22:00:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Ravintola",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/gebardi/",
-  "image": "https://peurunka.fi/wp-content/uploads/2026/09/gebardi.jpg",
-  "description": "Uudenvuodenaattona ravintolassa esiintyy bilebändi Gebardi! Showtime klo 22.00 Liput 15 € / majoittujille vapaa pääsy! ”GEBARDI on eläin! Se pyydystää saaliinsa viihdyttämällä ja kiihdyttämällä tämän puolustuskyvyttömään olotilaan, tartuttaakseen tähän sitten täpläkuumeen. Tartunnan oireita ovat tanssijalan vastustamaton vipatus, herkeämätön hymy, useimmiten suoranainen hurmio. Gebardin pyydystyskeinoina ovat mm. discoklassikot, tuoreempi suomipoppirokki, finnhitit, vanha kunnon rock´n´roll-rypistys, herkät hitaat – sekä vastustamaton pilke silmäkulmassa! Gebardi Behmeällä Beellä on BileBändi…",
-  "categories": []
- },
- {
-  "source": "peurunka",
   "sourceId": "23013",
   "title": "Uusi vuosi kylpylässä",
   "start": "2026-12-31",
@@ -386,16 +354,16 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "17601",
-  "title": "Joogaloma – Wellness&Weekend",
-  "start": "2027-01-22",
-  "end": "2027-01-24",
-  "allDay": true,
-  "venue": "Peurunka",
+  "sourceId": "22915",
+  "title": "Gebardi",
+  "start": "2026-12-31T22:00:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Ravintola",
   "address": "Peurungantie 85",
   "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/joogaloma-wellnessweekend/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Joogaviikonloppu-Peurunka.jpg",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/gebardi/",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/09/gebardi.jpg",
+  "description": "Uudenvuodenaattona ravintolassa esiintyy bilebändi Gebardi! Showtime klo 22.00 Liput 15 € / majoittujille vapaa pääsy! ”GEBARDI on eläin! Se pyydystää saaliinsa viihdyttämällä ja kiihdyttämällä tämän puolustuskyvyttömään olotilaan, tartuttaakseen tähän sitten täpläkuumeen. Tartunnan oireita ovat tanssijalan vastustamaton vipatus, herkeämätön hymy, useimmiten suoranainen hurmio. Gebardin pyydystyskeinoina ovat mm. discoklassikot, tuoreempi suomipoppirokki, finnhitit, vanha kunnon rock´n´roll-rypistys, herkät hitaat – sekä vastustamaton pilke silmäkulmassa! Gebardi Behmeällä Beellä on BileBändi…",
   "categories": []
  },
  {
@@ -411,6 +379,20 @@
   "url": "https://peurunka.fi/kaikki-tapahtumat/niina-laitisen-neuleretriitti/",
   "image": "https://peurunka.fi/wp-content/uploads/2026/11/Neuleretriitti-NiinaLaitinen-Peurunka4.jpg",
   "description": "Tapahtumasivuille tästä",
+  "categories": []
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "17601",
+  "title": "Joogaloma – Wellness&Weekend",
+  "start": "2027-01-22",
+  "end": "2027-01-24",
+  "allDay": true,
+  "venue": "Peurunka",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/joogaloma-wellnessweekend/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Joogaviikonloppu-Peurunka.jpg",
   "categories": []
  },
  {
