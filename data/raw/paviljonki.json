@@ -1,43 +1,6 @@
 [
  {
   "source": "paviljonki",
-  "sourceId": "https://www.paviljonki.fi/tapahtuma/arppa-akustisesti-saleissa-k18/",
-  "title": "Arppa – Akustisesti saleissa K18",
-  "start": "2026-12-05T19:00:00+02:00",
-  "end": "2026-12-05T19:00:00.000Z",
-  "allDay": false,
-  "venue": "Paviljonki – Paviljonki Klubi",
-  "address": "Lutakonaukio 12",
-  "city": "Jyväskylä",
-  "url": "https://www.paviljonki.fi/tapahtuma/arppa-akustisesti-saleissa-k18/",
-  "ticketUrl": "https://www.lippu.fi/event/arppa-akustisesti-saleissa-jyvaeskylaen-paviljonki-paviljonki-klubi-21707440/",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/arppa_1080x1080-640x640.png",
-  "description": "Arppa konserttisalikiertueella ennen keikkataukoaan! Energisistä ja vuorovaikutteisista live-esiintymisistään tunnettu Arppa yhtyeineen on noussut yhdeksi Suomen suosituimmista esiintyjistä. Syksyn konserttisalikiertue tarjoaa yleisölle ainutlaatuisen kokonaisuuden, jossa kuullaan artistin tuotantoa kaikilta levyiltä. Konserttien ensimmäisellä puoliajalla lavalle nousee Arpan laajennettu akustinen kokoonpano, kun taas jälkimmäisellä puoliajalla tunnelma sähköistyy täyden bändin voimin. Kiertueella mukana ovat muusikot Aaro Airola, Ville-Veikko Airaniemi, Eero Seppä, Okko Saastamoinen, Päivi H…",
-  "categories": [
-   "Konsertit",
-   "Paviljonki Klubi"
-  ]
- },
- {
-  "source": "paviljonki",
-  "sourceId": "https://www.paviljonki.fi/tapahtuma/jepa-lambert-soulful-christmas/",
-  "title": "Jepa Lambert: Soulful Christmas",
-  "start": "2026-12-05T19:00:00+02:00",
-  "end": "2026-12-05T19:30:00.000Z",
-  "allDay": false,
-  "venue": "Paviljonki – Encore-sali",
-  "address": "Lutakonaukio 12",
-  "city": "Jyväskylä",
-  "url": "https://www.paviljonki.fi/tapahtuma/jepa-lambert-soulful-christmas/",
-  "ticketUrl": "https://www.lippu.fi/event/jepa-lambert-soulful-christmas-paviljonki-21717444/",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/jepa_lambert_sc_2026_jyvaskyla_1080x1080-640x640.png",
-  "description": "Jepa Lambert: Soulful Christmas TV-ohjelmista tuttu soul-laulaja Jepa Lambert tuo Soulful Christmas -joulukiertueensa konserttisaleihin Suomen tunnetuin soul-laulaja Jepa Lambert lähtee loppuvuodesta 2026 jälleen odotetulle Soulful Christmas -joulukonserttikiertueelle. Aiemmin tunnelmallisissa kirkkosaleissa yleisöä liikuttanut konserttikokonaisuus nähdään tänä vuonna Suomen upeimmissa konserttisaleissa yhteensä 14 paikkakunnalla. Kiertue saapuu Jyväskylän Paviljonkiin lauantaina 5. joulukuuta. – Halusin tuoda afroamerikkalaisen joulukirkon tunnelman konserttisaleihin, sen ilon ja voimaantumi…",
-  "categories": [
-   "Konsertit"
-  ]
- },
- {
-  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/itsenaisyyspaivan-juhla/",
   "title": "Itsenäisyyspäivän juhla",
   "start": "2026-12-06T12:00:00+02:00",

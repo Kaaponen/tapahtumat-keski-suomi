@@ -1,98 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/shut-the-funk-up-london-2026-12-05",
-  "title": "Shut the Funk Up",
-  "start": "2026-12-05",
-  "allDay": true,
-  "venue": "London",
-  "address": "Puistokatu 2, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/shut-the-funk-up-london-2026-12-05",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBamdXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--89320bcfc6c8c86f080c346c445c43dfcbbe7a37/logo-jyvaskyla-london.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/jaakko-kulta-aaro630-pihalla-la-musta-kynnys-2026-12-05",
-  "title": "JAAKKO KULTA, AARO630, PIHALLA (la)",
-  "start": "2026-12-05",
-  "allDay": true,
-  "venue": "Musta Kynnys",
-  "address": "Hannikaisenkatu 16, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/jaakko-kulta-aaro630-pihalla-la-musta-kynnys-2026-12-05",
-  "image": "https://i.scdn.co/image/ab6761610000e5ebb9f9c9eb8842d6bc7f2b2881",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/hautajaisyo-trauma-field-kituma-rockneck-jyvaskyla-2026-12-05",
-  "title": "Hautajaisyö / Trauma Field / Kituma",
-  "start": "2026-12-05",
-  "allDay": true,
-  "venue": "RockNeck Jyväskylä",
-  "address": "Asemakatu 7 (Forum), 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/hautajaisyo-trauma-field-kituma-rockneck-jyvaskyla-2026-12-05",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/lastenmusiikkiorkesteri-loiskis-jyvaskylan-studiok-villa-rana-2026-12-05",
-  "title": "Lastenmusiikkiorkesteri Loiskis & Jyväskylän Studiokuoro: Joulukonsertti",
-  "start": "2026-12-05T15:00:00+03:00",
-  "allDay": false,
-  "venue": "Villa Rana",
-  "address": "Seminaarinkatu 13, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/lastenmusiikkiorkesteri-loiskis-jyvaskylan-studiok-villa-rana-2026-12-05",
-  "ticketUrl": "https://events.liveto.io/events/lastenmusiikkiorkesteri-loiskis-jyvaskylan-studiokuoro-joulukonsertti",
-  "image": "https://storage.googleapis.com/liveto-api/uploads/event_images/af5698a959469a900f31987e4808666a920b70b46058ca801201c44f83ec4a5f.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/jytaa-ja-iskelmaa-lutakko-2026-12-05",
-  "title": "Jytää Ja Iskelmää",
-  "start": "2026-12-05T21:00:00+03:00",
-  "allDay": false,
-  "venue": "Tanssisali Lutakko",
-  "address": "Lutakonaukio 3",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/jytaa-ja-iskelmaa-lutakko-2026-12-05",
-  "image": "https://www.jelmu.net/media/lutakko26_jytaajaiskelmaa_ig-300x300.jpg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/oliver-ravintola-poppari-2026-12-05",
-  "title": "Oliver",
-  "start": "2026-12-05T22:30:00+03:00",
-  "allDay": false,
-  "venue": "Poppari",
-  "address": "Puistokatu 2-4",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/oliver-ravintola-poppari-2026-12-05",
-  "ticketUrl": "https://www.tiketti.fi/oliver-poppari-jyvaskyla-lippuja/121194",
-  "image": "http://ravintolapoppari.fi/wp-content/uploads/Oliver_2026_Kuvaaja_Jiri_Halttunen-scaled-1.jpg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/sataman-viilun-itsenaisyyspaivan-juhlalounas-6-12-sataman-viilu-2026-12-06",
   "title": "Sataman Viilun itsenäisyyspäivän juhlalounas 6.12.",
   "start": "2026-12-06",
@@ -450,6 +358,96 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/sataman-viilun-joululounas-la-12-12-sataman-viilu-2026-12-12",
   "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/8C6VmF9C42I83GN2YDc8iM?clientId=5574",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/suomihitit-by-dj-kaasi-london-2026-12-12",
+  "title": "Suomihitit by Dj Kaasi",
+  "start": "2026-12-12",
+  "allDay": true,
+  "venue": "London",
+  "address": "Puistokatu 2, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/suomihitit-by-dj-kaasi-london-2026-12-12",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBamdXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--89320bcfc6c8c86f080c346c445c43dfcbbe7a37/logo-jyvaskyla-london.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/waiski-nmt-rockneck-jyvaskyla-2026-12-12",
+  "title": "Wäiski / NMT",
+  "start": "2026-12-12",
+  "allDay": true,
+  "venue": "RockNeck Jyväskylä",
+  "address": "Asemakatu 7 (Forum), 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/waiski-nmt-rockneck-jyvaskyla-2026-12-12",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/moon-shot-stoned-statues-lutakko-2026-12-12",
+  "title": "Moon Shot + Stoned Statues",
+  "start": "2026-12-12T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Tanssisali Lutakko",
+  "address": "Lutakonaukio 3",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/moon-shot-stoned-statues-lutakko-2026-12-12",
+  "image": "https://www.jelmu.net/media/moon_shot_promo_2026_reaper_by_laureline_tilkin-3-300x300.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/kivesveto-go-go-moyhy-veikot-dj-rame-musta-kynnys-2026-12-12",
+  "title": "KIVESVETO GO GO, MÖYHY-VEIKOT, DJ Räme",
+  "start": "2026-12-12T22:00:00+03:00",
+  "allDay": false,
+  "venue": "Musta Kynnys",
+  "address": "Hannikaisenkatu 16, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/kivesveto-go-go-moyhy-veikot-dj-rame-musta-kynnys-2026-12-12",
+  "image": "https://i.scdn.co/image/ab67616d0000b27358a585c08df49b57793c1c7d",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/rainbow-connection-ravintola-poppari-2026-12-12",
+  "title": "Rainbow Connection",
+  "start": "2026-12-12T22:30:00+03:00",
+  "allDay": false,
+  "venue": "Poppari",
+  "address": "Puistokatu 2-4",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/rainbow-connection-ravintola-poppari-2026-12-12",
+  "image": "http://ravintolapoppari.fi/wp-content/uploads/rainbow.jpeg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/maanantaijamit-ravintola-poppari-2026-12-14",
+  "title": "Maanantaijamit",
+  "start": "2026-12-14T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Poppari",
+  "address": "Puistokatu 2-4",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/maanantaijamit-ravintola-poppari-2026-12-14",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
   "categories": [
    "keikat"
   ]
