@@ -1,51 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/sataman-viilun-itsenaisyyspaivan-juhlalounas-6-12-sataman-viilu-2026-12-06",
-  "title": "Sataman Viilun itsenäisyyspäivän juhlalounas 6.12.",
-  "start": "2026-12-06",
-  "allDay": true,
-  "venue": "Sataman Viilu",
-  "address": "Satamakatu 10, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/sataman-viilun-itsenaisyyspaivan-juhlalounas-6-12-sataman-viilu-2026-12-06",
-  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/FQ5P3FISaaU8RU9cOdJMMx?clientId=5574",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/ghetto-party-pop-up-tapahtuma-alakulttuuritalo-kramsu-2026-12-06",
-  "title": "Ghetto Party Pop Up -tapahtuma",
-  "start": "2026-12-06",
-  "allDay": true,
-  "venue": "Alakulttuuritalo Kramsu",
-  "address": "Kramsunkatu 5, päärakennus, 40600 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/ghetto-party-pop-up-tapahtuma-alakulttuuritalo-kramsu-2026-12-06",
-  "image": "https://www.ylakulttuuri.fi/wp-content/uploads/2026/11/2026-12-6-tapahtuma-popup-768x960.jpg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/synteesipaja-ii-alakulttuuritalo-kramsu-2026-12-07",
-  "title": "Synteesipaja II",
-  "start": "2026-12-07",
-  "allDay": true,
-  "venue": "Alakulttuuritalo Kramsu",
-  "address": "Kramsunkatu 5, päärakennus, 40600 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/synteesipaja-ii-alakulttuuritalo-kramsu-2026-12-07",
-  "image": "https://www.ylakulttuuri.fi/wp-content/uploads/2026/11/Synteesipaja-2-768x512.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/maanantaijamit-ravintola-poppari-2026-12-07",
   "title": "Maanantaijamit",
   "start": "2026-12-07T19:00:00+03:00",
@@ -61,6 +16,21 @@
  },
  {
   "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/timetiistai-freetime-freetime-2026-12-08",
+  "title": "TimeTiistai @Freetime",
+  "start": "2026-12-08",
+  "allDay": true,
+  "venue": "Freetime",
+  "address": "Kauppakatu 30, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/timetiistai-freetime-freetime-2026-12-08",
+  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/6TCM6AwBKdCAwNGpb94z87?clientId=5574",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/varattu-jamk-ravintola-poppari-2026-12-08",
   "title": "Varattu JAMK",
   "start": "2026-12-08T19:00:00+03:00",
@@ -70,21 +40,6 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/varattu-jamk-ravintola-poppari-2026-12-08",
   "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/sataman-viilun-joululounas-ke-9-12-sataman-viilu-2026-12-09",
-  "title": "Sataman Viilun joululounas ke 9.12.",
-  "start": "2026-12-09",
-  "allDay": true,
-  "venue": "Sataman Viilu",
-  "address": "Satamakatu 10, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/sataman-viilun-joululounas-ke-9-12-sataman-viilu-2026-12-09",
-  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/8C6VmF9C42I83GN2YDc8iM?clientId=5574",
   "categories": [
    "keikat"
   ]
@@ -136,15 +91,15 @@
  },
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/sataman-viilun-joululounas-to-10-12-sataman-viilu-2026-12-10",
-  "title": "Sataman Viilun joululounas to 10.12.",
+  "sourceId": "https://www.keikkalista.fi/keikat/disco-poppins-freetime-freetime-2026-12-10",
+  "title": "Disco Poppins @ Freetime",
   "start": "2026-12-10",
   "allDay": true,
-  "venue": "Sataman Viilu",
-  "address": "Satamakatu 10, 40100 Jyväskylä",
+  "venue": "Freetime",
+  "address": "Kauppakatu 30, 40100 Jyväskylä",
   "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/sataman-viilun-joululounas-to-10-12-sataman-viilu-2026-12-10",
-  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/8C6VmF9C42I83GN2YDc8iM?clientId=5574",
+  "url": "https://www.keikkalista.fi/keikat/disco-poppins-freetime-freetime-2026-12-10",
+  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/EqE5yjZWaOd8ac6MUAinfK?clientId=5574",
   "categories": [
    "keikat"
   ]
@@ -181,22 +136,6 @@
  },
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/jba-m-vs-rapy-jyvaskylan-monitoimitalo-2026-12-10",
-  "title": "JBA M vs RaPy",
-  "start": "2026-12-10T18:30:00+03:00",
-  "allDay": false,
-  "venue": "Jyväskylän monitoimitalo",
-  "address": "Kuntoportti 3, 40700 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/jba-m-vs-rapy-jyvaskylan-monitoimitalo-2026-12-10",
-  "ticketUrl": "https://events.liveto.io/events/jba-m-vs-rapy-2",
-  "image": "https://storage.googleapis.com/liveto-api/uploads/event_images/2ef682c94bb7b4bd9b821b1f07a576086d8168e2bae354b87a39b0a4be226699.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/amy-winehouse-tribuuttikeikka-ravintola-poppari-2026-12-10",
   "title": "Amy Winehouse -tribuuttikeikka",
   "start": "2026-12-10T20:00:00+03:00",
@@ -205,7 +144,7 @@
   "address": "Puistokatu 2-4",
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/amy-winehouse-tribuuttikeikka-ravintola-poppari-2026-12-10",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
+  "image": "http://ravintolapoppari.fi/wp-content/uploads/IMG_1634.jpeg",
   "categories": [
    "keikat"
   ]
@@ -221,21 +160,6 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/revolution-iholla-julma-henri-steen1-11-12-2026-revolution-2026-12-11",
   "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/0kPldRq14RCBDSlxf7cUML?clientId=5574",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/sataman-viilun-joululounas-pe-11-12-sataman-viilu-2026-12-11",
-  "title": "Sataman Viilun joululounas pe 11.12.",
-  "start": "2026-12-11",
-  "allDay": true,
-  "venue": "Sataman Viilu",
-  "address": "Satamakatu 10, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/sataman-viilun-joululounas-pe-11-12-sataman-viilu-2026-12-11",
-  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/8C6VmF9C42I83GN2YDc8iM?clientId=5574",
   "categories": [
    "keikat"
   ]
@@ -281,22 +205,6 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/motherhead-rockneck-jyvaskyla-2026-12-11",
   "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/tandem-ajelu-11-12-2026-keski-suomen-ravirata-oy-2026-12-11",
-  "title": "Tandem -ajelu 11.12.2026",
-  "start": "2026-12-11T17:00:00+03:00",
-  "allDay": false,
-  "venue": "Keski-Suomen Ravirata Oy",
-  "address": "Vesangantie 24, 40630 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/tandem-ajelu-11-12-2026-keski-suomen-ravirata-oy-2026-12-11",
-  "ticketUrl": "https://events.liveto.io/events/tandem-ajelu-11122026",
-  "image": "https://storage.googleapis.com/liveto-api/uploads/event_images/9a89c03e307bd0243e4bca24dd3c15eb7d5de83ea1ecd357b0735303fb320066.jpeg",
   "categories": [
    "keikat"
   ]
@@ -349,29 +257,29 @@
  },
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/sataman-viilun-joululounas-la-12-12-sataman-viilu-2026-12-12",
-  "title": "Sataman Viilun joululounas la 12.12.",
-  "start": "2026-12-12",
-  "allDay": true,
-  "venue": "Sataman Viilu",
-  "address": "Satamakatu 10, 40100 Jyväskylä",
+  "sourceId": "https://www.keikkalista.fi/keikat/henry-s-swing-club-harry-s-jyvaskyla-2026-12-11",
+  "title": "Henry’s swing club",
+  "start": "2026-12-11T23:00:00+03:00",
+  "allDay": false,
+  "venue": "Harry's Jyväskylä",
+  "address": "Kauppakatu 41, 40100 Jyväskylä",
   "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/sataman-viilun-joululounas-la-12-12-sataman-viilu-2026-12-12",
-  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/8C6VmF9C42I83GN2YDc8iM?clientId=5574",
+  "url": "https://www.keikkalista.fi/keikat/henry-s-swing-club-harry-s-jyvaskyla-2026-12-11",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa1FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--2b151ee1368eadbdc35bd1fa02a795102840f150/logo-jyvaskyla-harrys.png",
   "categories": [
    "keikat"
   ]
  },
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/suomihitit-by-dj-kaasi-london-2026-12-12",
-  "title": "Suomihitit by Dj Kaasi",
+  "sourceId": "https://www.keikkalista.fi/keikat/club-replay-best-of-00-s-10-s-by-dj-kaasi-london-2026-12-12",
+  "title": "Club Replay best of 00´s & 10´s by Dj Kaasi",
   "start": "2026-12-12",
   "allDay": true,
   "venue": "London",
   "address": "Puistokatu 2, 40100 Jyväskylä",
   "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/suomihitit-by-dj-kaasi-london-2026-12-12",
+  "url": "https://www.keikkalista.fi/keikat/club-replay-best-of-00-s-10-s-by-dj-kaasi-london-2026-12-12",
   "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBamdXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--89320bcfc6c8c86f080c346c445c43dfcbbe7a37/logo-jyvaskyla-london.png",
   "categories": [
    "keikat"
@@ -439,6 +347,51 @@
  },
  {
   "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/henry-s-swing-club-harry-s-jyvaskyla-2026-12-12",
+  "title": "Henry’s swing club",
+  "start": "2026-12-12T23:00:00+03:00",
+  "allDay": false,
+  "venue": "Harry's Jyväskylä",
+  "address": "Kauppakatu 41, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/henry-s-swing-club-harry-s-jyvaskyla-2026-12-12",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa1FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--2b151ee1368eadbdc35bd1fa02a795102840f150/logo-jyvaskyla-harrys.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/timen-pikkujoulut-pretty-little-ditties-plays-rhcp-freetime-2026-12-13",
+  "title": "Timen pikkujoulut: Pretty Little Ditties plays RHCP",
+  "start": "2026-12-13",
+  "allDay": true,
+  "venue": "Freetime",
+  "address": "Kauppakatu 30, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/timen-pikkujoulut-pretty-little-ditties-plays-rhcp-freetime-2026-12-13",
+  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/AdCg_42AKLT8GituPpza9I?clientId=5574",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/ali-jarvela-vakiopaine-2026-12-13",
+  "title": "Ali Järvelä",
+  "start": "2026-12-13T15:00:00+03:00",
+  "allDay": false,
+  "venue": "Vakiopaine",
+  "address": "Kauppakatu 6, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/ali-jarvela-vakiopaine-2026-12-13",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0lXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--0a773a0cd8d5dc387b8db40b2d71bb66f236e68f/logo-jyvaskyla-vakiopaine.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/maanantaijamit-ravintola-poppari-2026-12-14",
   "title": "Maanantaijamit",
   "start": "2026-12-14T19:00:00+03:00",
@@ -448,6 +401,51 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/maanantaijamit-ravintola-poppari-2026-12-14",
   "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/timetiistai-freetime-freetime-2026-12-15",
+  "title": "TimeTiistai @Freetime",
+  "start": "2026-12-15",
+  "allDay": true,
+  "venue": "Freetime",
+  "address": "Kauppakatu 30, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/timetiistai-freetime-freetime-2026-12-15",
+  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/6TCM6AwBKdCAwNGpb94z87?clientId=5574",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/enja-kaari-ensisoitto-mika-leivo-trio-alakulttuuritalo-kramsu-2026-12-16",
+  "title": "Enja – Kaari (Ensisoitto) + Mika Leivo Trio",
+  "start": "2026-12-16",
+  "allDay": true,
+  "venue": "Alakulttuuritalo Kramsu",
+  "address": "Kramsunkatu 5, päärakennus, 40600 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/enja-kaari-ensisoitto-mika-leivo-trio-alakulttuuritalo-kramsu-2026-12-16",
+  "image": "https://www.ylakulttuuri.fi/wp-content/uploads/2026/11/2026-12-16-tapahtuma-2-768x512.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/j-s-bach-jouluoratorio-bwv-248-kantaatit-i-iii-kam-taulumaen-kirkko-2026-12-16",
+  "title": "J.S.BACH Jouluoratorio BWV 248, kantaatit I-III - Kamarikuoro Valo & solistit & Oratorio-orkesteri, kapellimestari Erle Kont-Vilson",
+  "start": "2026-12-16T18:00:00+03:00",
+  "allDay": false,
+  "venue": "Taulumäen kirkko",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/j-s-bach-jouluoratorio-bwv-248-kantaatit-i-iii-kam-taulumaen-kirkko-2026-12-16",
+  "ticketUrl": "https://www.tiketti.fi/j-s-bach-jouluoratorio-bwv-248-kantaatit-i-iii-taulumaen-lippuja/122291",
+  "image": "https://www.tiketti.fi/kuvat/EV122291_7_768x470_JSBACH_Jouluoratoriooikeakoko.jpg",
   "categories": [
    "keikat"
   ]

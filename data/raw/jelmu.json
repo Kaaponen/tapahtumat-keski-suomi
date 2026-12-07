@@ -513,6 +513,22 @@
  },
  {
   "source": "jelmu",
+  "sourceId": "live-is-life-duskfall-se-noumena",
+  "title": "Live is Life: The Duskfall (SE), Noumena",
+  "start": "2027-03-06T21:00:00+02:00",
+  "allDay": false,
+  "venue": "Musta kynnys",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/live-is-life-duskfall-se-noumena",
+  "ticketUrl": "https://www.jelmu.net/event/live-is-life-duskfall-se-noumena",
+  "image": "https://www.jelmu.net/media/lutakko27_mustakynnys_ig_duskfallnoumena-1-300x300.jpg",
+  "description": "K18 · Ovet 21:00 · 15,00€ – 20,00€Hintaluokka: 15,00€ - 20,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
   "sourceId": "kaunis-kuolematon",
   "title": "Kaunis Kuolematon, The Man-Eating Tree",
   "start": "2027-03-12T19:00:00+02:00",
@@ -683,6 +699,22 @@
   "ticketUrl": "https://www.jelmu.net/event/vesta-niin-etta-korvet-soi-2027",
   "image": "https://www.jelmu.net/media/whatsapp-image-2026-11-20-at-10.29.22-300x300.jpeg",
   "description": "S · Ovet 18:00 · Keikka alkaa 20:00 · 24,00€ – 30,00€Hintaluokka: 24,00€ - 30,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
+  "sourceId": "sliki",
+  "title": "Sliki",
+  "start": "2027-04-17T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Lutakko",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/sliki",
+  "ticketUrl": "https://www.jelmu.net/event/sliki",
+  "image": "https://www.jelmu.net/media/sliki-6665_preview-300x300.jpg",
+  "description": "S · Ovet 19:00 · Keikka alkaa 21:00 · 20,00€ – 28,00€Hintaluokka: 20,00€ - 28,00€",
   "categories": [
    "keikat"
   ]

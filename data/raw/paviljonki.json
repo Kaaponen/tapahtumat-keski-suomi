@@ -1,22 +1,6 @@
 [
  {
   "source": "paviljonki",
-  "sourceId": "https://www.paviljonki.fi/tapahtuma/itsenaisyyspaivan-juhla/",
-  "title": "Itsenäisyyspäivän juhla",
-  "start": "2026-12-06T12:00:00+02:00",
-  "allDay": false,
-  "venue": "Paviljonki – Encore-sali",
-  "address": "Lutakonaukio 12",
-  "city": "Jyväskylä",
-  "url": "https://www.paviljonki.fi/tapahtuma/itsenaisyyspaivan-juhla/",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/ip-juhla640x640.png",
-  "description": "ITSENÄISYYSPÄIVÄN 6.12.2026 OHJELMA JYVÄSKYLÄSSÄ Itsenäisyyspäivän juhlatilaisuudet Itsenäisyyspäivää juhlistetaan Jyväskylän kaupungin, Jyväskylän varuskunnan ja Jyväskylän seurakunnan tilaisuuksissa. Itsenäisyyspäivän juhlajumalanpalvelus järjestetään Taulumäen kirkossa klo 10.00 (Lohikoskentie 2). Jumalanpalvelusta voi seurata myös suorana verkossa osoitteessa www.jyvaskylanseurakunta.fi. Seppeltenlaskutilaisuus on vanhan hautausmaan sankarihaudalla klo 11.30 (Puistokatu). Itsenäisyyspäivän juhla Paviljongissa klo 13.00 Juhlan tervehdyspuheenvuoron pitää Ilmasotakoulun johtaja eversti Vill…",
-  "categories": [
-   "Muut tapahtumat"
-  ]
- },
- {
-  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/sami-hedberg-lupa-nauraa-k18/",
   "title": "Sami Hedberg – Lupa nauraa K18",
   "start": "2026-12-11T18:00:00+02:00",
