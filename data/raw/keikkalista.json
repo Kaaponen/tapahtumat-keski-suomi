@@ -1,21 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/maanantaijamit-ravintola-poppari-2026-12-07",
-  "title": "Maanantaijamit",
-  "start": "2026-12-07T19:00:00+03:00",
-  "allDay": false,
-  "venue": "Poppari",
-  "address": "Puistokatu 2-4",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/maanantaijamit-ravintola-poppari-2026-12-07",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/timetiistai-freetime-freetime-2026-12-08",
   "title": "TimeTiistai @Freetime",
   "start": "2026-12-08",
@@ -446,6 +431,21 @@
   "url": "https://www.keikkalista.fi/keikat/j-s-bach-jouluoratorio-bwv-248-kantaatit-i-iii-kam-taulumaen-kirkko-2026-12-16",
   "ticketUrl": "https://www.tiketti.fi/j-s-bach-jouluoratorio-bwv-248-kantaatit-i-iii-taulumaen-lippuja/122291",
   "image": "https://www.tiketti.fi/kuvat/EV122291_7_768x470_JSBACH_Jouluoratoriooikeakoko.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/keskiviikkojamit-ravintola-poppari-2026-12-16",
+  "title": "Keskiviikkojamit",
+  "start": "2026-12-16T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Poppari",
+  "address": "Puistokatu 2-4",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/keskiviikkojamit-ravintola-poppari-2026-12-16",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
   "categories": [
    "keikat"
   ]

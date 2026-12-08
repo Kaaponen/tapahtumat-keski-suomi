@@ -555,6 +555,25 @@
  },
  {
   "source": "paviljonki",
+  "sourceId": "https://www.paviljonki.fi/tapahtuma/jussi-hakulisen-laulut-k18/",
+  "title": "Jussi Hakulisen laulut K18",
+  "start": "2027-03-05T19:00:00+02:00",
+  "end": "2027-03-05T19:00:00.000Z",
+  "allDay": false,
+  "venue": "Paviljonki – Paviljonki Klubi",
+  "address": "Lutakonaukio 12",
+  "city": "Jyväskylä",
+  "url": "https://www.paviljonki.fi/tapahtuma/jussi-hakulisen-laulut-k18/",
+  "ticketUrl": "https://www.lippu.fi/event/jussi-hakulisen-laulut-jyvaeskylaen-paviljonki-paviljonki-klubi-22508274/ ",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/kuva1-4-640x640.jpg",
+  "description": "Jussi Hakulisen laulut Jussi Hakulinen oli yksi suomalaisen lauluntekijäperinteen tunnistettavimmista ja koskettavimmista äänistä. Hänen kynästään syntyivät monet Yö-yhtyeen rakastetuimmista lauluista, muun muassa “Joutsenlaulu” ja “Rakkaus on lumivalkoinen” – kappaleet, jotka ovat jääneet pysyvästi osaksi suomalaisten yhteistä muistia. Kevättalvella 2027 toteutettava Jussi Hakulisen laulut -kiertue nostaa esiin Hakulisen ainutlaatuista lauluntekijyyttä. Konserteissa hänen laulujaan kuullaan pianon ja kitaran säestyksellä. Akustinen sointi antaa tilaa melodioille, sanoille ja tarinoille kappa…",
+  "categories": [
+   "Konsertit",
+   "Paviljonki Klubi"
+  ]
+ },
+ {
+  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/the-69-eyes-tour-acustica-2027/",
   "title": "The 69 Eyes – Tour Acustica 2027",
   "start": "2027-03-06T19:00:00+02:00",
@@ -638,8 +657,8 @@
   "city": "Jyväskylä",
   "url": "https://www.paviljonki.fi/tapahtuma/laura-voutilainen-kerran-kevaalla-2-k18/",
   "ticketUrl": "https://www.lippu.fi/event/laura-voutilainen-kerran-kevaeaellae-2-jyvaeskylaen-paviljonki-paviljonki-klubi-22426234/ ",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/promokuva-1080x1080px-paviljonki-640x640.jpg",
-  "description": "Laura Voutilainen – Kerran keväällä 2 UUSI KEVÄT. UUSI KIERTUE. UUSI LUKU. Yksi kevät ei riittänyt! Laura Voutilainen ja Pete Nikkinen palaavat keväällä 2027 konserttilavoille Kerran Keväällä 2 -kiertueen merkeissä. Edellinen kiertue hurmasi yleisön ympäri Suomen, ja lukuisat konsertit myytiin loppuun. Lämmin vastaanotto ja yleisön innostus saivat kaksikon palaamaan jälleen yhteiselle kiertueelle. Luvassa on tuttuun tapaan rakastettuja lauluja, uusia musiikillisia yllätyksiä ja ennen kaikkea Lauran ainutlaatuista läsnäoloa. Kaksiosaisessa konsertissa kuljetaan herkistä hetkistä hersyvään iloo…",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/promokuva-1080x1080px-paviljonki-1-640x640.jpg",
+  "description": "Laura Voutilainen – Kerran keväällä 2 K18 UUSI KEVÄT. UUSI KIERTUE. UUSI LUKU. Yksi kevät ei riittänyt! Laura Voutilainen ja Pete Nikkinen palaavat keväällä 2027 konserttilavoille Kerran Keväällä 2 -kiertueen merkeissä. Edellinen kiertue hurmasi yleisön ympäri Suomen, ja lukuisat konsertit myytiin loppuun. Lämmin vastaanotto ja yleisön innostus saivat kaksikon palaamaan jälleen yhteiselle kiertueelle. Luvassa on tuttuun tapaan rakastettuja lauluja, uusia musiikillisia yllätyksiä ja ennen kaikkea Lauran ainutlaatuista läsnäoloa. Kaksiosaisessa konsertissa kuljetaan herkistä hetkistä hersyvään…",
   "categories": [
    "Konsertit",
    "Paviljonki Klubi"
