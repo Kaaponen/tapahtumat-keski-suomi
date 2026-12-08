@@ -50,55 +50,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "23431",
-  "title": "Sauna + talvipulahdus",
-  "start": "2026-12-09T17:00:00+02:00",
-  "end": "2026-12-09T20:15:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Rantasauna",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/sauna-talvipulahdus-5/",
-  "ticketUrl": "https://shop.peurunka.fi/courses/category/1654/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/12/Peurunka-talvimaisemat9.jpg",
-  "description": "Sauna & Talvipulahdus – Tervetuloa rentoutumaan! Koe virkistävä sauna- ja avantoelämys ympäri talven. Talviuinnilla on monia hyvinvointivaikutuksia: kylmä vesi aktivoi hermostoa ja immuunijärjestelmää, edistää verenkiertoa ja voi auttaa kehoa sietämään kylmää paremmin. Sauna + talvipulahdus Sisältää rantasaunan käytön & mahdollisuuden pulahtaa järveen virkistäytymään. Varaa vuoro 🕔 keskiviikkoisin ja valittuina lauantaina klo 17–20.15 💶 8 € / kerta (1,5h) – jäsenille -20 % 🧖 Sekasauna, yhteiset pesutilat 💧 Avannon kohdalla matala veden syvyys ⚠️ Turvallisuus ennen kaikkea – avantoon ei yk…",
-  "categories": [
-   "Liikunta"
-  ]
- },
- {
-  "source": "peurunka",
-  "sourceId": "22877",
-  "title": "Tanssit: Helena & Duo Sami Soininen",
-  "start": "2026-12-09T20:00:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Ravintola",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/tanssit-helena-duo-sami-soininen/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Helena-vaaka.jpg",
-  "description": "Tanssit ravintolassa klo 20.00 alkaen Pääsolistina Helena Lerkkanen säestäjänään duo Sami Soininen. Vapaa pääsy! Tanssimme tuttujen sävelmien tahtiin: valssia, humppaa, tangoa ja muita suosikkirytmejä. Tanssittamassa meillä on Helena, jonka lämmin ääni ja välitön esiintyminen saavat yleisössä tanssijalat vipattamaan. Helena on nouseva tanssi-iskelmän tulkitsija, joka on hurmannut yleisönsä ympäri Suomen iloisella otteellaan. Helena esittää aitoa perinteistä suomalaista tanssimusiikkia, joka takaa viihtymisen tanssilattialla.",
-  "categories": [
-   "Tanssit"
-  ]
- },
- {
-  "source": "peurunka",
-  "sourceId": "22683",
-  "title": "Karaokeillat",
-  "start": "2026-12-09",
-  "end": "2026-12-12",
-  "allDay": true,
-  "venue": "Peurunka – Pub",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/karaokeillat-91/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/04/Apollo-karaoke-e1714463310796.jpg",
-  "description": "Karaokeillat Pubissa keskiviikosta lauantaihin, tervetuloa! Karaokea ke-la klo 20.00 alkaen. Pidätämme oikeudet muutoksiin.",
-  "categories": []
- },
- {
-  "source": "peurunka",
   "sourceId": "22168",
   "title": "Päiväkaraoke",
   "start": "2026-12-09T15:00:00+02:00",
@@ -132,6 +83,55 @@
    "Työhyvinvointi",
    "Työkyky",
    "Yrityksille"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "22683",
+  "title": "Karaokeillat",
+  "start": "2026-12-09",
+  "end": "2026-12-12",
+  "allDay": true,
+  "venue": "Peurunka – Pub",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/karaokeillat-91/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/04/Apollo-karaoke-e1714463310796.jpg",
+  "description": "Karaokeillat Pubissa keskiviikosta lauantaihin, tervetuloa! Karaokea ke-la klo 20.00 alkaen. Pidätämme oikeudet muutoksiin.",
+  "categories": []
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "22877",
+  "title": "Tanssit: Helena & Duo Sami Soininen",
+  "start": "2026-12-09T20:00:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Ravintola",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/tanssit-helena-duo-sami-soininen/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Helena-vaaka.jpg",
+  "description": "Tanssit ravintolassa klo 20.00 alkaen Pääsolistina Helena Lerkkanen säestäjänään duo Sami Soininen. Vapaa pääsy! Tanssimme tuttujen sävelmien tahtiin: valssia, humppaa, tangoa ja muita suosikkirytmejä. Tanssittamassa meillä on Helena, jonka lämmin ääni ja välitön esiintyminen saavat yleisössä tanssijalat vipattamaan. Helena on nouseva tanssi-iskelmän tulkitsija, joka on hurmannut yleisönsä ympäri Suomen iloisella otteellaan. Helena esittää aitoa perinteistä suomalaista tanssimusiikkia, joka takaa viihtymisen tanssilattialla.",
+  "categories": [
+   "Tanssit"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "23431",
+  "title": "Sauna + talvipulahdus",
+  "start": "2026-12-09T17:00:00+02:00",
+  "end": "2026-12-09T20:15:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Rantasauna",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/sauna-talvipulahdus-5/",
+  "ticketUrl": "https://shop.peurunka.fi/courses/category/1654/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/12/Peurunka-talvimaisemat9.jpg",
+  "description": "Sauna & Talvipulahdus – Tervetuloa rentoutumaan! Koe virkistävä sauna- ja avantoelämys ympäri talven. Talviuinnilla on monia hyvinvointivaikutuksia: kylmä vesi aktivoi hermostoa ja immuunijärjestelmää, edistää verenkiertoa ja voi auttaa kehoa sietämään kylmää paremmin. Sauna + talvipulahdus Sisältää rantasaunan käytön & mahdollisuuden pulahtaa järveen virkistäytymään. Varaa vuoro 🕔 keskiviikkoisin ja valittuina lauantaina klo 17–20.15 💶 8 € / kerta (1,5h) – jäsenille -20 % 🧖 Sekasauna, yhteiset pesutilat 💧 Avannon kohdalla matala veden syvyys ⚠️ Turvallisuus ennen kaikkea – avantoon ei yk…",
+  "categories": [
+   "Liikunta"
   ]
  },
  {
@@ -240,23 +240,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "17308",
-  "title": "Touhu & Temmellys",
-  "start": "2026-12-26",
-  "end": "2027-01-06",
-  "allDay": true,
-  "venue": "Peurunka – Peurunka Areena",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/touhu-temmellys-2/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/01/Lapst-Touhu-ja-temmellys.png",
-  "description": "Suuri leikkitila perheen pienimmille. Perheen pienimmille suunnattu Touhu ja Temmellys avoinna välipäivinä! Avoinna: Touhu&Temmellys avoinna hotellissa majoittuville 26.12.2026-6.1.2027 klo 12.00-18.00. Paikka: Peurunka Areena Pomppulinna Tasapainorata Värityskuvia Heittopiste Keppihevoset Lapset ovat vanhempien vastuulla, emme vastaa tapaturmista! Huomioithan myös pienet touhuajat: isompi väistää pienempää! Lapsia ei saa jättää yksin.",
-  "categories": [
-   "Perheille"
-  ]
- },
- {
-  "source": "peurunka",
   "sourceId": "23458",
   "title": "Savusauna, rantasauna & talvipulahdus",
   "start": "2026-12-26T16:00:00+02:00",
@@ -287,6 +270,23 @@
   "image": "https://peurunka.fi/wp-content/uploads/2026/07/Lasten-karaoke-peurunka.jpg",
   "description": "Tervetuloa laulamaan suosikkilaulujasi! Lasten Happy hour klo 18.00-19.00.",
   "categories": []
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "17308",
+  "title": "Touhu & Temmellys",
+  "start": "2026-12-26",
+  "end": "2027-01-06",
+  "allDay": true,
+  "venue": "Peurunka – Peurunka Areena",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/touhu-temmellys-2/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/01/Lapst-Touhu-ja-temmellys.png",
+  "description": "Suuri leikkitila perheen pienimmille. Perheen pienimmille suunnattu Touhu ja Temmellys avoinna välipäivinä! Avoinna: Touhu&Temmellys avoinna hotellissa majoittuville 26.12.2026-6.1.2027 klo 12.00-18.00. Paikka: Peurunka Areena Pomppulinna Tasapainorata Värityskuvia Heittopiste Keppihevoset Lapset ovat vanhempien vastuulla, emme vastaa tapaturmista! Huomioithan myös pienet touhuajat: isompi väistää pienempää! Lapsia ei saa jättää yksin.",
+  "categories": [
+   "Perheille"
+  ]
  },
  {
   "source": "peurunka",
@@ -335,20 +335,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "17601",
-  "title": "Joogaloma – Wellness&Weekend",
-  "start": "2027-01-22",
-  "end": "2027-01-24",
-  "allDay": true,
-  "venue": "Peurunka",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/joogaloma-wellnessweekend/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Joogaviikonloppu-Peurunka.jpg",
-  "categories": []
- },
- {
-  "source": "peurunka",
   "sourceId": "23981",
   "title": "Niina Laitisen Neuleretriitti",
   "start": "2027-01-22",
@@ -360,6 +346,20 @@
   "url": "https://peurunka.fi/kaikki-tapahtumat/niina-laitisen-neuleretriitti/",
   "image": "https://peurunka.fi/wp-content/uploads/2026/11/Neuleretriitti-NiinaLaitinen-Peurunka4.jpg",
   "description": "Tapahtumasivuille tästä",
+  "categories": []
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "17601",
+  "title": "Joogaloma – Wellness&Weekend",
+  "start": "2027-01-22",
+  "end": "2027-01-24",
+  "allDay": true,
+  "venue": "Peurunka",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/joogaloma-wellnessweekend/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Joogaviikonloppu-Peurunka.jpg",
   "categories": []
  },
  {
@@ -390,6 +390,40 @@
   "city": "Laukaa",
   "url": "https://peurunka.fi/kaikki-tapahtumat/peurunka-dance-tanssileiri/",
   "image": "https://peurunka.fi/wp-content/uploads/2026/11/PD27__1080x1920_vaaka.jpg",
+  "categories": [
+   "Tanssit"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "24147",
+  "title": "Kanava",
+  "start": "2027-02-12T20:00:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Peurunka Areena",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/kanava/",
+  "ticketUrl": "https://events.liveto.io/events/kanava-pe-1222027",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/12/1_2027-tanssit-kanava4.jpg",
+  "description": "TANSSIT PEURUNKA AREENALLA Kanava Tanssit Peurunka Areenalla pe 12.2.2027 Ovet auki klo 19.30 Tanssit alkaa klo 20.00 Tanssit K18 Liput 15 € – osta liput täältä! Katso myös! Peurunka Dance -tanssileiri 12.-14.2.",
+  "categories": [
+   "Tanssit"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "24152",
+  "title": "Taikakuu + Energia",
+  "start": "2027-02-13T20:00:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Peurunka Areena",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/taikakuu-energia/",
+  "ticketUrl": "https://events.liveto.io/events/taikakuu-energia-la-1322027",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/12/1_2027-tanssit-taikakuu-energia4.jpg",
+  "description": "TANSSIT PEURUNKA AREENALLA Taikakuu + Energia Tanssit Peurunka Areenalla la 13.2.2027 Ovet auki klo 19.30 Tanssit alkaa klo 20.00 Tanssit K18 Liput 25 € – osta liput täältä! Katso myös! Peurunka Dance -tanssileiri 12.-14.2.",
   "categories": [
    "Tanssit"
   ]
@@ -506,6 +540,23 @@
   "description": "Tanssit ravintolassa klo 20.00 alkaen Pääsolistina Helena Lerkkanen säestäjänään duo Sami Soininen. Vapaa pääsy! Tanssimme tuttujen sävelmien tahtiin: valssia, humppaa, tangoa ja muita suosikkirytmejä. Tanssittamassa meillä on Helena, jonka lämmin ääni ja välitön esiintyminen saavat yleisössä tanssijalat vipattamaan. Helena on nouseva tanssi-iskelmän tulkitsija, joka on hurmannut yleisönsä ympäri Suomen iloisella otteellaan. Helena esittää aitoa perinteistä suomalaista tanssimusiikkia, joka takaa viihtymisen tanssilattialla.",
   "categories": [
    "Tanssit"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "24144",
+  "title": "Vesala",
+  "start": "2027-04-17T21:00:00+03:00",
+  "allDay": false,
+  "venue": "Peurunka – Peurunka Areena",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/vesala/",
+  "ticketUrl": "https://events.liveto.io/events/vesala-1742027",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/12/Vesala4.jpg",
+  "description": "VESALA PEURUNKA AREENALLA LA 17.4.2027! ”Vesala on 2000-luvun renessanssinero, joka kuuluu Suomen arvostetuimpiin taiteilijoihin. Hänen musiikissaan yhdistyvät vahva taiteellinen näkemys ja sukupolvia puhuttelevat kappaleet, jotka ovat jättäneet pysyvän jäljen kotimaiseen musiikkikenttään.” LIPUT MYYNNISSÄ NYT! Liput 28 € Livetosta Osta liput täältä! Keikka on K18! BILEET JA KYLPYLÄYÖ! Jää yöksi! Etkoile ja jatkoile rauhassa, poreile kylpylässä ja rentoudu! Varaa majoitus, ja lisää kätevästi keikkaliput varaukselle lisäpalveluna. Huone- ja hintatyypistä riippuen myös kylpylän ja kuntosalien k…",
+  "categories": [
+   "Keikat"
   ]
  },
  {

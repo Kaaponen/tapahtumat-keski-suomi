@@ -409,6 +409,23 @@
  },
  {
   "source": "paviljonki",
+  "sourceId": "https://www.paviljonki.fi/tapahtuma/viherpaivat-2027/",
+  "title": "Viherpäivät 2027",
+  "start": "2027-02-10",
+  "allDay": true,
+  "venue": "Paviljonki",
+  "address": "Lutakonaukio 12",
+  "city": "Jyväskylä",
+  "url": "https://www.paviljonki.fi/tapahtuma/viherpaivat-2027/",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/viherpaivat-2024-kuva-tero-takalo-eskola-web-2-640x640.jpg",
+  "description": "Vuodesta 1980 lähtien järjestetty Viherpäivät-tapahtuma kokoaa yhteen noin 1700 viheralan ammattilaista ja se on vakiinnuttanut paikkansa viheralan tärkeimpänä koulutus-, näyttely- ja verkostoitumistapahtumana. Seuraavat Viherpäivät järjestetään 10.-11.2.2027 Paviljongissa. Seuraavan tapahtuman teema on: ”Elämän mittainen kaupunkivihreä – jokaiselle” Viherpäivien näyttely on avoinna: ke 10.2.2027 klo 8.30-17.00 to 11.2.2027 klo 9.00-15.00",
+  "categories": [
+   "Messut",
+   "Muut tapahtumat"
+  ]
+ },
+ {
+  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/joutsenlampi-2/",
   "title": "Joutsenlampi",
   "start": "2027-02-12T20:00:00+02:00",
@@ -894,6 +911,25 @@
  },
  {
   "source": "paviljonki",
+  "sourceId": "https://www.paviljonki.fi/tapahtuma/miesflunssa-k18/",
+  "title": "Miesflunssa K18",
+  "start": "2027-04-17T19:00:00+03:00",
+  "end": "2027-04-17T18:10:00.000Z",
+  "allDay": false,
+  "venue": "Paviljonki – Paviljonki Klubi",
+  "address": "Lutakonaukio 12",
+  "city": "Jyväskylä",
+  "url": "https://www.paviljonki.fi/tapahtuma/miesflunssa-k18/",
+  "ticketUrl": "https://www.lippu.fi/event/miesflunssa-jyvaeskylaen-paviljonki-paviljonki-klubi-22512989/ ",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/miesflunssa-somenelio-1-640x640.jpg",
+  "description": "Miesflunssa – komedia vakavista aiheista K18 Miesflunssa on kamala tauti. Se sisältää paljon draamaa, tragediaa ja komiikkaa. Eli koko elämän kirjon. Useita ”mitä?” -kysymyksiä, useampia ”mitä hittoa?” -kysymyksiä ja eniten ”miten tässä nyt näin kävi?” -kysymyksiä. Onko miesflunssa myytti vai fakta? Mitä keski-ikäisen miehen päässä tapahtuu, kun hän huomaa olevansa Motonetin sijaan jättimarketin Bona-hyllyllä? Mitä tapahtuu, kun kontrolli katoaa ja elämänhallinta valuu käsistä? Miten hahmottaa omaa identiteettiään, kun joskus pelkkä kalsarien pesu tuntuu ylivoimaiselta? Näyttelijät Ilari Joha…",
+  "categories": [
+   "Konsertit",
+   "Paviljonki Klubi"
+  ]
+ },
+ {
+  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/mnozil-brass-strau/",
   "title": "MNOZIL BRASS: STRAU$$",
   "start": "2027-04-22T19:00:00+03:00",
@@ -962,6 +998,21 @@
   "description": "FROZEN 1 & 2 – MUSIIKKISHOW JÄÄLLÄ Näyttävä jääshow, jossa koetaan kohokohtia Frozen 1 & 2 -elokuvista Front Row Show esittelee ylpeänä näyttävän jääshown, jossa upea luistelu, akrobatia, livelaulu ja vaikuttavat visuaaliset tehosteet yhdistyvät Frozen 1 & 2 -elokuvien taianomaisessa musiikkimaailmassa. Suuri joukko luistelijoita, akrobaatteja ja musikaalisolisteja vie yleisön unohtumattomalle matkalle kahden rakastetun elokuvan ikimuistoisimpiin kohokohtiin. Kyseessä on ennen kaikkea näyttävä live-jääshow, jossa taitoluistelu, huikea akrobatia, musiikki, valot ja liike yhdistyvät vaikuttavak…",
   "categories": [
    "Muu viihde"
+  ]
+ },
+ {
+  "source": "paviljonki",
+  "sourceId": "https://www.paviljonki.fi/tapahtuma/arctic-performance-2027/",
+  "title": "Arctic Performance 2027",
+  "start": "2027-04-29",
+  "allDay": true,
+  "venue": "Paviljonki",
+  "address": "Lutakonaukio 12",
+  "city": "Jyväskylä",
+  "url": "https://www.paviljonki.fi/tapahtuma/arctic-performance-2027/",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/arctic_performance_logo_rgb_vaaka_vihrea-640x640.png",
+  "categories": [
+   "Messut"
   ]
  },
  {
@@ -1089,6 +1140,23 @@
  },
  {
   "source": "paviljonki",
+  "sourceId": "https://www.paviljonki.fi/tapahtuma/the-music-of-fleetwood-mac-by-candlelight/",
+  "title": "THE MUSIC OF FLEETWOOD MAC BY CANDLELIGHT",
+  "start": "2027-05-28T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Paviljonki – Encore-sali",
+  "address": "Lutakonaukio 12",
+  "city": "Jyväskylä",
+  "url": "https://www.paviljonki.fi/tapahtuma/the-music-of-fleetwood-mac-by-candlelight/",
+  "ticketUrl": "https://www.lippu.fi/event/the-music-of-fleetwood-mac-by-candlelight-paviljonki-22508412/",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/fleetwood-mac-comp_feed-1080x1080_jkl-640x640.png",
+  "description": "THE MUSIC OF FLEETWOOD MAC BY CANDLELIGHT The Music of Fleetwood Mac by Candlelight tuo Fleetwood Macin ajattoman musiikin suomalaisyleisön koettavaksi ainutlaatuisessa, kynttilänvalojen valaisemassa ympäristössä. Tribuuttituotanto nähdään Suomessa toukokuussa 2027, kun Lontoon West Endiltä tutusta laulajakaartista ja livebändistä koostuva kokoonpano esiintyy Helsingissä, Jyväskylässä ja Tampereella. Loppuunmyydyillä esityksillä ympäri maailmaa yleisöjä hurmannut konserttikonsepti yhdistää näyttävät esiintymislavat, satojen kynttilöiden luoman tunnelman sekä Fleetwood Macin rakastetuimmat hit…",
+  "categories": [
+   "Konsertit"
+  ]
+ },
+ {
+  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/jyvaskylan-kesan-avajaiskonsertti-ilta-jyvaskyla-sinfonia/",
   "title": "Jyväskylän Kesän avajaiskonsertti – Ilta & Jyväskylä Sinfonia",
   "start": "2027-07-07T18:00:00+03:00",
@@ -1136,6 +1204,24 @@
   "categories": [
    "Messut",
    "Muut tapahtumat"
+  ]
+ },
+ {
+  "source": "paviljonki",
+  "sourceId": "https://www.paviljonki.fi/tapahtuma/suvi-terasniska-rikki-mutta-riittava-juhlakiertue-2027/",
+  "title": "Suvi Teräsniska – Rikki mutta riittävä -juhlakiertue 2027",
+  "start": "2027-10-02T19:00:00+03:00",
+  "end": "2027-10-02T18:30:00.000Z",
+  "allDay": false,
+  "venue": "Paviljonki – Encore-sali",
+  "address": "Lutakonaukio 12",
+  "city": "Jyväskylä",
+  "url": "https://www.paviljonki.fi/tapahtuma/suvi-terasniska-rikki-mutta-riittava-juhlakiertue-2027/",
+  "ticketUrl": "https://www.lippu.fi/event/suvi-teraesniska-rikki-mutta-riittaevae-juhlakiertue-2027-paviljonki-22508131/ ",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/jkl_suviterasniska_juhlakiertue2027_1080x1080px_preview-640x640.jpg",
+  "description": "Suvi Teräsniska – Rikki mutta riittävä -juhlakiertue 2027 Suvi Teräsniska juhlistaa 20-vuotista uraansa näyttävällä konserttisalikiertueella syksyllä 2027. Maamme rakastetuimpiin ja valovoimaisimpiin tulkitsijoihin lukeutuva Suvi Teräsniska viettää ensi vuonna 20-vuotistaiteilijajuhlaansa. Sen kunniaksi hän tekee syksyllä 2027 näyttävän Rikki mutta riittävä -juhlakiertueen, joka vierailee konserttisaleissa 24 paikkakunnalla. Rikki mutta riittävä -juhlakiertue alkaa 23. syyskuuta Hämeenlinnasta ja huipentuu artistin kotipaikkakunnalle Ouluun perjantaina 12. marraskuuta. Konserteissa tullaan ku…",
+  "categories": [
+   "Konsertit"
   ]
  },
  {
