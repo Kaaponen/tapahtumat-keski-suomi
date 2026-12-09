@@ -1,36 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/timetiistai-freetime-freetime-2026-12-08",
-  "title": "TimeTiistai @Freetime",
-  "start": "2026-12-08",
-  "allDay": true,
-  "venue": "Freetime",
-  "address": "Kauppakatu 30, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/timetiistai-freetime-freetime-2026-12-08",
-  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/6TCM6AwBKdCAwNGpb94z87?clientId=5574",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/varattu-jamk-ravintola-poppari-2026-12-08",
-  "title": "Varattu JAMK",
-  "start": "2026-12-08T19:00:00+03:00",
-  "allDay": false,
-  "venue": "Poppari",
-  "address": "Puistokatu 2-4",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/varattu-jamk-ravintola-poppari-2026-12-08",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/jesse-kenjakka-rockneck-jyvaskyla-2026-12-09",
   "title": "Jesse Kenjakka",
   "start": "2026-12-09",
@@ -446,6 +416,36 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/keskiviikkojamit-ravintola-poppari-2026-12-16",
   "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/cledos-dw-lutakko-2026-12-17",
+  "title": "Cledos + Dw",
+  "start": "2026-12-17T18:00:00+03:00",
+  "allDay": false,
+  "venue": "Tanssisali Lutakko",
+  "address": "Lutakonaukio 3",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/cledos-dw-lutakko-2026-12-17",
+  "image": "https://www.jelmu.net/media/promo-still-2-2_preview-300x300.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/revolution-iholla-left-18-12-2026-revolution-2026-12-18",
+  "title": "Revolution Iholla: LEFT 18.12.2026",
+  "start": "2026-12-18",
+  "allDay": true,
+  "venue": "Revolution",
+  "address": "Kauppakatu 30, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/revolution-iholla-left-18-12-2026-revolution-2026-12-18",
+  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/44FpgAHxKHOAmMxJmPX4Zj?clientId=5574",
   "categories": [
    "keikat"
   ]

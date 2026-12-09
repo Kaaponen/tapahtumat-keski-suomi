@@ -494,6 +494,23 @@
  },
  {
   "source": "peurunka",
+  "sourceId": "24171",
+  "title": "Portion Boys",
+  "start": "2027-03-25T21:00:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Peurunka Areena",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/portion-boys/",
+  "ticketUrl": "https://events.liveto.io/events/portion-boys-2532027",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/12/Portion-Boys4.png",
+  "description": "PORTION BOYS PEURUNKA AREENALLA 25.3.2027! Maaliskuussa laitetaan bileet pystyyn, kun Portion Boys saapuu Peurunkaan! LIPUT MYYNNISSÄ NYT! Liput Livetosta 32 € 29 € S-Etukortilla Lippuhinta on S-ryhmän asiakasomistajille. Varauduthan näyttämään S-Etukorttisi lipuntarkastuksessa. Ei kerrytä bonusta. Osta liput täältä! Keikka on K18! BILEET JA KYLPYLÄYÖ! Jää yöksi! Etkoile ja jatkoile rauhassa, poreile kylpylässä ja rentoudu! Varaa majoitus, ja lisää kätevästi keikkaliput varaukselle lisäpalveluna. Huone- ja hintatyypistä riippuen myös kylpylän ja kuntosalien käyttö sekä aamiainen sisältyvät hi…",
+  "categories": [
+   "Keikat"
+  ]
+ },
+ {
+  "source": "peurunka",
   "sourceId": "23978",
   "title": "Kuumaa",
   "start": "2027-04-02",

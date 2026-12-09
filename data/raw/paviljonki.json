@@ -418,7 +418,7 @@
   "city": "Jyväskylä",
   "url": "https://www.paviljonki.fi/tapahtuma/viherpaivat-2027/",
   "image": "https://www.paviljonki.fi/wp-content/uploads/viherpaivat-2024-kuva-tero-takalo-eskola-web-2-640x640.jpg",
-  "description": "Vuodesta 1980 lähtien järjestetty Viherpäivät-tapahtuma kokoaa yhteen noin 1700 viheralan ammattilaista ja se on vakiinnuttanut paikkansa viheralan tärkeimpänä koulutus-, näyttely- ja verkostoitumistapahtumana. Seuraavat Viherpäivät järjestetään 10.-11.2.2027 Paviljongissa. Seuraavan tapahtuman teema on: ”Elämän mittainen kaupunkivihreä – jokaiselle” Viherpäivien näyttely on avoinna: ke 10.2.2027 klo 8.30-17.00 to 11.2.2027 klo 9.00-15.00",
+  "description": "Huom! Näyttely on loppuunmyyty Vuodesta 1980 lähtien järjestetty Viherpäivät-tapahtuma kokoaa yhteen noin 1700 viheralan ammattilaista ja se on vakiinnuttanut paikkansa viheralan tärkeimpänä koulutus-, näyttely- ja verkostoitumistapahtumana. Seuraavat Viherpäivät järjestetään 10.-11.2.2027 Paviljongissa. Seuraavan tapahtuman teema on: ”Elämän mittainen kaupunkivihreä – jokaiselle” Viherpäivien näyttely on avoinna: ke 10.2.2027 klo 8.30-17.00 to 11.2.2027 klo 9.00-15.00",
   "categories": [
    "Messut",
    "Muut tapahtumat"
@@ -1002,15 +1002,16 @@
  },
  {
   "source": "paviljonki",
-  "sourceId": "https://www.paviljonki.fi/tapahtuma/arctic-performance-2027/",
+  "sourceId": "https://www.paviljonki.fi/messut/arctic-performance/",
   "title": "Arctic Performance 2027",
   "start": "2027-04-29",
   "allDay": true,
   "venue": "Paviljonki",
   "address": "Lutakonaukio 12",
   "city": "Jyväskylä",
-  "url": "https://www.paviljonki.fi/tapahtuma/arctic-performance-2027/",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/arctic_performance_logo_rgb_vaaka_vihrea-640x640.png",
+  "url": "https://www.paviljonki.fi/messut/arctic-performance/",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/arctic-performance-2027-640x640-1.png",
+  "description": "Teknologiaa, osaamista ja yhteistyötä yhteiskunnan toimintakyvyn vahvistamiseksi Arctic Performance on uusi ammattilaistapahtuma, joka keskittyy yhteiskunnan kriisinkestävyyden, turvallisuuden ja toimintakyvyn vahvistamiseen teknologian, osaamisen ja yhteistyön avulla. Tapahtuma tarkastelee, miten yhteiskunnan keskeiset toiminnot, kriittinen infrastruktuuri ja huoltovarmuus turvataan muuttuvassa toimintaympäristössä. Kokonaisuus kattaa koko ketjun ennakoivasta varautumisesta kriittisen infrastruktuurin ylläpitoon ja teknologian toimintakyvyn varmistamiseen. Tapahtuma tarjoaa kohtaamispaikan t…",
   "categories": [
    "Messut"
   ]
