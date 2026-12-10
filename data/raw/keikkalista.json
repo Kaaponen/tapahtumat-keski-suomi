@@ -1,51 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/jesse-kenjakka-rockneck-jyvaskyla-2026-12-09",
-  "title": "Jesse Kenjakka",
-  "start": "2026-12-09",
-  "allDay": true,
-  "venue": "RockNeck Jyväskylä",
-  "address": "Asemakatu 7 (Forum), 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/jesse-kenjakka-rockneck-jyvaskyla-2026-12-09",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/hyva-jouluboogie-konsertti-taulumaen-kirkko-2026-12-09",
-  "title": "Hyvä jouluboogie! -konsertti",
-  "start": "2026-12-09T18:15:00+03:00",
-  "allDay": false,
-  "venue": "Taulumäen kirkko",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/hyva-jouluboogie-konsertti-taulumaen-kirkko-2026-12-09",
-  "ticketUrl": "https://www.tiketti.fi/hyva-jouluboogie-konsertti-taulumaen-kirkko-jyvaskyla-lippuja/122591",
-  "image": "https://www.tiketti.fi/kuvat/EV122591_7_768x470_jouluboogie_vedokset768x470px.jpg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/varattu-jamk-ravintola-poppari-2026-12-09",
-  "title": "Varattu JAMK",
-  "start": "2026-12-09T19:00:00+03:00",
-  "allDay": false,
-  "venue": "Poppari",
-  "address": "Puistokatu 2-4",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/varattu-jamk-ravintola-poppari-2026-12-09",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/disco-poppins-freetime-freetime-2026-12-10",
   "title": "Disco Poppins @ Freetime",
   "start": "2026-12-10",
@@ -446,6 +401,51 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/revolution-iholla-left-18-12-2026-revolution-2026-12-18",
   "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/44FpgAHxKHOAmMxJmPX4Zj?clientId=5574",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/left-revolution-2026-12-18",
+  "title": "LEFT",
+  "start": "2026-12-18",
+  "allDay": true,
+  "venue": "Revolution",
+  "address": "Kauppakatu 30, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/left-revolution-2026-12-18",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa29XIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--fb1d21bbf86ea1e1b0b517bf2357ecc7a884d090/logo-jyvaskyla-revolution.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/tikka-swamp-rockneck-jyvaskyla-2026-12-18",
+  "title": "Tikka Swamp",
+  "start": "2026-12-18",
+  "allDay": true,
+  "venue": "RockNeck Jyväskylä",
+  "address": "Asemakatu 7 (Forum), 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/tikka-swamp-rockneck-jyvaskyla-2026-12-18",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/stam1na-unborn-generation-lutakko-2026-12-18",
+  "title": "Stam1na + Unborn Generation",
+  "start": "2026-12-18T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Tanssisali Lutakko",
+  "address": "Lutakonaukio 3",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/stam1na-unborn-generation-lutakko-2026-12-18",
+  "image": "https://www.jelmu.net/media/stam1na_dirtyyears_igfeed-1-300x300.jpg",
   "categories": [
    "keikat"
   ]
