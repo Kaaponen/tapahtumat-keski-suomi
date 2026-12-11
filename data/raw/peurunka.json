@@ -169,19 +169,20 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "17308",
-  "title": "Touhu & Temmellys",
-  "start": "2026-12-26",
-  "end": "2027-01-06",
-  "allDay": true,
-  "venue": "Peurunka – Peurunka Areena",
+  "sourceId": "23458",
+  "title": "Savusauna, rantasauna & talvipulahdus",
+  "start": "2026-12-26T16:00:00+02:00",
+  "end": "2026-12-26T20:15:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Rantasauna ja savusauna",
   "address": "Peurungantie 85",
   "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/touhu-temmellys-2/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/01/Lapst-Touhu-ja-temmellys.png",
-  "description": "Suuri leikkitila perheen pienimmille. Perheen pienimmille suunnattu Touhu ja Temmellys avoinna välipäivinä! Avoinna: Touhu&Temmellys avoinna hotellissa majoittuville 26.12.2026-6.1.2027 klo 12.00-18.00. Paikka: Peurunka Areena Pomppulinna Tasapainorata Värityskuvia Heittopiste Keppihevoset Lapset ovat vanhempien vastuulla, emme vastaa tapaturmista! Huomioithan myös pienet touhuajat: isompi väistää pienempää! Lapsia ei saa jättää yksin.",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/savusauna-rantasauna-talvipulahdus-2/",
+  "ticketUrl": "https://shop.peurunka.fi/courses/category/1654/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/12/Peurunka-talvimaisemat9.jpg",
+  "description": "Savusauna, rantasauna & talvipulahdus Koe virkistävä, perinteinen sauna- ja avantoelämys — talviuinnilla on monia hyvinvointivaikutuksia: kylmä vesi aktivoi hermostoa ja immuunijärjestelmää, edistää verenkiertoa ja voi auttaa kehoa sietämään kylmää paremmin. Sisältää ranta- ja savusaunan käytön sekä mahdollisuuden käydä avannossa. 🕔 valittuina lauantaina klo 16–20.15 💶 15 € / 2 h, jäsenille –20 % 🧖 Sekasauna, yhteiset pesutilat, omat pukeutumistilat miehille ja naisille 💧 Avannon kohdalla matala veden syvyys ⚠️ Turvallisuus ennen kaikkea – avantoon ei yksin! Varaa vuoro! Huom! Keskiviikko…",
   "categories": [
-   "Perheille"
+   "Liikunta"
   ]
  },
  {
@@ -201,20 +202,19 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "23458",
-  "title": "Savusauna, rantasauna & talvipulahdus",
-  "start": "2026-12-26T16:00:00+02:00",
-  "end": "2026-12-26T20:15:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Rantasauna ja savusauna",
+  "sourceId": "17308",
+  "title": "Touhu & Temmellys",
+  "start": "2026-12-26",
+  "end": "2027-01-06",
+  "allDay": true,
+  "venue": "Peurunka – Peurunka Areena",
   "address": "Peurungantie 85",
   "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/savusauna-rantasauna-talvipulahdus-2/",
-  "ticketUrl": "https://shop.peurunka.fi/courses/category/1654/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/12/Peurunka-talvimaisemat9.jpg",
-  "description": "Savusauna, rantasauna & talvipulahdus Koe virkistävä, perinteinen sauna- ja avantoelämys — talviuinnilla on monia hyvinvointivaikutuksia: kylmä vesi aktivoi hermostoa ja immuunijärjestelmää, edistää verenkiertoa ja voi auttaa kehoa sietämään kylmää paremmin. Sisältää ranta- ja savusaunan käytön sekä mahdollisuuden käydä avannossa. 🕔 valittuina lauantaina klo 16–20.15 💶 15 € / 2 h, jäsenille –20 % 🧖 Sekasauna, yhteiset pesutilat, omat pukeutumistilat miehille ja naisille 💧 Avannon kohdalla matala veden syvyys ⚠️ Turvallisuus ennen kaikkea – avantoon ei yksin! Varaa vuoro! Huom! Keskiviikko…",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/touhu-temmellys-2/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/01/Lapst-Touhu-ja-temmellys.png",
+  "description": "Suuri leikkitila perheen pienimmille. Perheen pienimmille suunnattu Touhu ja Temmellys avoinna välipäivinä! Avoinna: Touhu&Temmellys avoinna hotellissa majoittuville 26.12.2026-6.1.2027 klo 12.00-18.00. Paikka: Peurunka Areena Pomppulinna Tasapainorata Värityskuvia Heittopiste Keppihevoset Lapset ovat vanhempien vastuulla, emme vastaa tapaturmista! Huomioithan myös pienet touhuajat: isompi väistää pienempää! Lapsia ei saa jättää yksin.",
   "categories": [
-   "Liikunta"
+   "Perheille"
   ]
  },
  {
@@ -264,6 +264,20 @@
  },
  {
   "source": "peurunka",
+  "sourceId": "17601",
+  "title": "Joogaloma – Wellness&Weekend",
+  "start": "2027-01-22",
+  "end": "2027-01-24",
+  "allDay": true,
+  "venue": "Peurunka",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/joogaloma-wellnessweekend/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Joogaviikonloppu-Peurunka.jpg",
+  "categories": []
+ },
+ {
+  "source": "peurunka",
   "sourceId": "23981",
   "title": "Niina Laitisen Neuleretriitti",
   "start": "2027-01-22",
@@ -275,20 +289,6 @@
   "url": "https://peurunka.fi/kaikki-tapahtumat/niina-laitisen-neuleretriitti/",
   "image": "https://peurunka.fi/wp-content/uploads/2026/11/Neuleretriitti-NiinaLaitinen-Peurunka4.jpg",
   "description": "Tapahtumasivuille tästä",
-  "categories": []
- },
- {
-  "source": "peurunka",
-  "sourceId": "17601",
-  "title": "Joogaloma – Wellness&Weekend",
-  "start": "2027-01-22",
-  "end": "2027-01-24",
-  "allDay": true,
-  "venue": "Peurunka",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/joogaloma-wellnessweekend/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Joogaviikonloppu-Peurunka.jpg",
   "categories": []
  },
  {
@@ -309,6 +309,22 @@
  },
  {
   "source": "peurunka",
+  "sourceId": "23591",
+  "title": "Peurunka Dance -tanssileiri",
+  "start": "2027-02-12",
+  "end": "2027-02-14",
+  "allDay": true,
+  "venue": "Peurunka",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/peurunka-dance-tanssileiri/",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/11/PD27__1080x1920_vaaka.jpg",
+  "categories": [
+   "Tanssit"
+  ]
+ },
+ {
+  "source": "peurunka",
   "sourceId": "24147",
   "title": "Kanava",
   "start": "2027-02-12T20:00:00+02:00",
@@ -320,22 +336,6 @@
   "ticketUrl": "https://events.liveto.io/events/kanava-pe-1222027",
   "image": "https://peurunka.fi/wp-content/uploads/2026/12/1_2027-tanssit-kanava4.jpg",
   "description": "TANSSIT PEURUNKA AREENALLA Kanava Tanssit Peurunka Areenalla pe 12.2.2027 Ovet auki klo 19.30 Tanssit alkaa klo 20.00 Tanssit K18 Liput 15 € – osta liput täältä! Katso myös! Peurunka Dance -tanssileiri 12.-14.2.",
-  "categories": [
-   "Tanssit"
-  ]
- },
- {
-  "source": "peurunka",
-  "sourceId": "23591",
-  "title": "Peurunka Dance -tanssileiri",
-  "start": "2027-02-12",
-  "end": "2027-02-14",
-  "allDay": true,
-  "venue": "Peurunka",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/peurunka-dance-tanssileiri/",
-  "image": "https://peurunka.fi/wp-content/uploads/2026/11/PD27__1080x1920_vaaka.jpg",
   "categories": [
    "Tanssit"
   ]

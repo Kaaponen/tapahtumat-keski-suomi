@@ -609,25 +609,6 @@
  },
  {
   "source": "paviljonki",
-  "sourceId": "https://www.paviljonki.fi/tapahtuma/asla-jo-baby-gay-tour/",
-  "title": "Asla Jo – Baby Gay Tour S/K18",
-  "start": "2027-03-06T19:00:00+02:00",
-  "end": "2027-03-06T18:50:00.000Z",
-  "allDay": false,
-  "venue": "Paviljonki – Paviljonki Klubi",
-  "address": "Lutakonaukio 12",
-  "city": "Jyväskylä",
-  "url": "https://www.paviljonki.fi/tapahtuma/asla-jo-baby-gay-tour/",
-  "ticketUrl": "https://www.lippu.fi/event/asla-jo-baby-gay-tour-jyvaskylan-paviljonki-paviljonki-klubi-22406372/",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/1080x1080px-asla-jo-baby-gay-640x640.png",
-  "description": "Asla Jo – Baby Gay Tour Asla Jon Baby Gay -konserttisalikiertue saapuu Paviljonki Klubille 6. maaliskuuta! Kulttisuosioon noussut lauluntekijä Asla Jo tekee ensimmäisen konserttisalikiertueensa maaliskuussa 2027. Baby Gay -konsertit ovat Asla Jo:n & sisarusten luoma ainutkertainen atmosfäärinen musiikkikokonaisuus, joka tuo Asla Jo:n aseista riisuvat lyriikat ja kipeän kauniin sielunmaiseman aivan lähelle kuulijaa. Konserteissa kuullaan tunteita herättävillä jousisovituksilla mm. artistin ensimmäisiä julkaisuja, Papin tytär -levyn lauluja ja ensiesityksiä tulevan levyn julkaisemattomista laul…",
-  "categories": [
-   "Konsertit",
-   "Paviljonki Klubi"
-  ]
- },
- {
-  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-nuoret-tarinankertojat/",
   "title": "Jyväskylä Sinfonia: Nuoret tarinankertojat",
   "start": "2027-03-11T18:00:00+02:00",
@@ -697,6 +678,25 @@
   "description": "emma & matilda – Akustinen Konserttisalikiertue 2027 Suomen suosituimpiin yhtyeisiin lukeutuva emma & matilda nähdään maaliskuussa 2027 viidessä upeassa konserttisalissa. Kevään akustinen konserttisalikiertue tuo duon rakastetuimmat laulut lavalle uusina, riisuttuina ja herkkinä akustisina versioina. Poikkeuksellisen intiimillä ja tunnelmallisella kiertueella duon rinnalla lavalle nousee kitaristi, sellisti ja pianisti. Akustiset sovitukset antavat tilaa kaksikon lauluharmonioille ja rehellisille, kipeitäkin aiheita kauniisti käsitteleville teksteille. Kolminkertaisesti Emma-palkittu duo nous…",
   "categories": [
    "Konsertit"
+  ]
+ },
+ {
+  "source": "paviljonki",
+  "sourceId": "https://www.paviljonki.fi/tapahtuma/asla-jo-baby-gay-tour/",
+  "title": "Asla Jo – Baby Gay Tour S/K18",
+  "start": "2027-03-20T19:00:00+02:00",
+  "end": "2027-03-20T18:50:00.000Z",
+  "allDay": false,
+  "venue": "Paviljonki – Paviljonki Klubi",
+  "address": "Lutakonaukio 12",
+  "city": "Jyväskylä",
+  "url": "https://www.paviljonki.fi/tapahtuma/asla-jo-baby-gay-tour/",
+  "ticketUrl": "https://www.lippu.fi/event/asla-jo-baby-gay-tour-jyvaskylan-paviljonki-paviljonki-klubi-22406372/",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/1080x1080px-asla-jo-baby-gay-640x640.png",
+  "description": "Asla Jo – Baby Gay Tour Asla Jon Baby Gay -konserttisalikiertue saapuu Paviljonki Klubille! HUOM! Konserttipäivä muuttunut 6.3.2027 -> 20.3.2027 Kulttisuosioon noussut lauluntekijä Asla Jo tekee ensimmäisen konserttisalikiertueensa maaliskuussa 2027. Baby Gay -konsertit ovat Asla Jo:n & sisarusten luoma ainutkertainen atmosfäärinen musiikkikokonaisuus, joka tuo Asla Jo:n aseista riisuvat lyriikat ja kipeän kauniin sielunmaiseman aivan lähelle kuulijaa. Konserteissa kuullaan tunteita herättävillä jousisovituksilla mm. artistin ensimmäisiä julkaisuja, Papin tytär -levyn lauluja ja ensiesityksiä…",
+  "categories": [
+   "Konsertit",
+   "Paviljonki Klubi"
   ]
  },
  {
