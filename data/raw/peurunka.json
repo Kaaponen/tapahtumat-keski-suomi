@@ -36,20 +36,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "22284",
-  "title": "Voidaan Hyvin 65+ -loma",
-  "start": "2026-12-08",
-  "end": "2026-12-11",
-  "allDay": true,
-  "venue": "Peurunka",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/voidaan-hyvan-65-loma-3/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/03/Kiminkinen.jpg",
-  "categories": []
- },
- {
-  "source": "peurunka",
   "sourceId": "22683",
   "title": "Karaokeillat",
   "start": "2026-12-09",
@@ -169,6 +155,21 @@
  },
  {
   "source": "peurunka",
+  "sourceId": "22036",
+  "title": "Lasten karaoke",
+  "start": "2026-12-26",
+  "end": "2027-01-09",
+  "allDay": true,
+  "venue": "Peurunka – Pub",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/lasten-karaoke-2/",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/07/Lasten-karaoke-peurunka.jpg",
+  "description": "Tervetuloa laulamaan suosikkilaulujasi! Lasten Happy hour klo 18.00-19.00.",
+  "categories": []
+ },
+ {
+  "source": "peurunka",
   "sourceId": "23458",
   "title": "Savusauna, rantasauna & talvipulahdus",
   "start": "2026-12-26T16:00:00+02:00",
@@ -184,21 +185,6 @@
   "categories": [
    "Liikunta"
   ]
- },
- {
-  "source": "peurunka",
-  "sourceId": "22036",
-  "title": "Lasten karaoke",
-  "start": "2026-12-26",
-  "end": "2027-01-09",
-  "allDay": true,
-  "venue": "Peurunka – Pub",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/lasten-karaoke-2/",
-  "image": "https://peurunka.fi/wp-content/uploads/2026/07/Lasten-karaoke-peurunka.jpg",
-  "description": "Tervetuloa laulamaan suosikkilaulujasi! Lasten Happy hour klo 18.00-19.00.",
-  "categories": []
  },
  {
   "source": "peurunka",
@@ -309,22 +295,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "23591",
-  "title": "Peurunka Dance -tanssileiri",
-  "start": "2027-02-12",
-  "end": "2027-02-14",
-  "allDay": true,
-  "venue": "Peurunka",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/peurunka-dance-tanssileiri/",
-  "image": "https://peurunka.fi/wp-content/uploads/2026/11/PD27__1080x1920_vaaka.jpg",
-  "categories": [
-   "Tanssit"
-  ]
- },
- {
-  "source": "peurunka",
   "sourceId": "24147",
   "title": "Kanava",
   "start": "2027-02-12T20:00:00+02:00",
@@ -336,6 +306,22 @@
   "ticketUrl": "https://events.liveto.io/events/kanava-pe-1222027",
   "image": "https://peurunka.fi/wp-content/uploads/2026/12/1_2027-tanssit-kanava4.jpg",
   "description": "TANSSIT PEURUNKA AREENALLA Kanava Tanssit Peurunka Areenalla pe 12.2.2027 Ovet auki klo 19.30 Tanssit alkaa klo 20.00 Tanssit K18 Liput 15 € – osta liput täältä! Katso myös! Peurunka Dance -tanssileiri 12.-14.2.",
+  "categories": [
+   "Tanssit"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "23591",
+  "title": "Peurunka Dance -tanssileiri",
+  "start": "2027-02-12",
+  "end": "2027-02-14",
+  "allDay": true,
+  "venue": "Peurunka",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/peurunka-dance-tanssileiri/",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/11/PD27__1080x1920_vaaka.jpg",
   "categories": [
    "Tanssit"
   ]

@@ -1,45 +1,6 @@
 [
  {
   "source": "paviljonki",
-  "sourceId": "https://www.paviljonki.fi/tapahtuma/sami-hedberg-lupa-nauraa-k18/",
-  "title": "Sami Hedberg – Lupa nauraa K18",
-  "start": "2026-12-11T18:00:00+02:00",
-  "end": "2026-12-11T18:00:00.000Z",
-  "allDay": false,
-  "venue": "Paviljonki – Encore-sali",
-  "address": "Lutakonaukio 12",
-  "city": "Jyväskylä",
-  "url": "https://www.paviljonki.fi/tapahtuma/sami-hedberg-lupa-nauraa-k18/",
-  "ticketUrl": "https://www.lippu.fi/event/sami-hedberg-lupa-nauraa-k18-paviljonki-21423100/",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/lupa-nauraa-1080x1080-1-640x640.jpg",
-  "description": "Sami Hedberg – Lupa nauraa K18 Suomen tunnetuimpiin koomikoihin lukeutuva Sami Hedberg nousee lavalle täysin uuden stand up -shown kanssa. Lupa nauraa on ilta, jossa mikään ei ole vanhaa (paitsi shown nimi) eikä ennalta arvattavaa. Show sisältää ainoastaan ennen näkemätöntä materiaalia – teräviä havaintoja, tuoreita tarinoita ja rohkeaa, ajankohtaista huumoria, joka elää hetkessä ja muotoutuu yleisön mukana. Tule nauttimaan live stand up -komediasta upeissa teatterisaleissa ja irtaudu arjesta reilun kahden tunnin ajaksi. Esitys tarjoaa naurua tunnistettavista hetkistä, yllättävistä käänteistä…",
-  "categories": [
-   "Pikkujoulut",
-   "Show&Dinner",
-   "Stand up"
-  ]
- },
- {
-  "source": "paviljonki",
-  "sourceId": "https://www.paviljonki.fi/tapahtuma/josen-pimea-puoli-k18/",
-  "title": "Josén Pimeä Puoli K18",
-  "start": "2026-12-11T19:00:00+02:00",
-  "end": "2026-12-11T18:15:00.000Z",
-  "allDay": false,
-  "venue": "Paviljonki – Paviljonki Klubi",
-  "address": "Lutakonaukio 12",
-  "city": "Jyväskylä",
-  "url": "https://www.paviljonki.fi/tapahtuma/josen-pimea-puoli-k18/",
-  "ticketUrl": "https://www.lippu.fi/event/josen-pimea-puoli-k18-jyvaskylan-paviljonki-paviljonki-klubi-21747127/",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/josenpimeapuoli_1080x1080-640x640.png",
-  "description": "Josén Pimeä Puoli Ilman pimeää ei ole valoa. Josén Pimeä Puoli raottaa elämän nurjaa puolta välillä nauraen, välillä itkien, välillä ironisesti. Taustalla jyskyttää vinha rytmi. Josén Pimeä Puoli -yhtyeen keikat tunnetaan ainutlaatuisina löytöretkinä kiihkeän spontaaniuden, vahvan läsnäolon ja tunteikkaiden tekstien ansiosta. Bändi palaa musiikinteon alkujuurille, jonka soitosta välittyy vilpitön ilo. Yhtyeen albumidebyytti Ihanasti kyyninen (2018) sai viime vuonna jatkoa Ohikulkija-albumista, joka on täysiverinen road movie. Sen tarinoissa matkataan sydän auki tummanpuhuvien sävelkulkujen lo…",
-  "categories": [
-   "Konsertit",
-   "Paviljonki Klubi"
-  ]
- },
- {
-  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/alice-amazing-circus-show/",
   "title": "Alice – Amazing Circus Show",
   "start": "2026-12-12T15:00:00+02:00",
