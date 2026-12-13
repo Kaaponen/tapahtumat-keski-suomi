@@ -1,41 +1,6 @@
 [
  {
   "source": "paviljonki",
-  "sourceId": "https://www.paviljonki.fi/tapahtuma/alice-amazing-circus-show/",
-  "title": "Alice – Amazing Circus Show",
-  "start": "2026-12-12T15:00:00+02:00",
-  "end": "2026-12-12T15:00:00.000Z",
-  "allDay": false,
-  "venue": "Paviljonki – Encore-sali",
-  "address": "Lutakonaukio 12",
-  "city": "Jyväskylä",
-  "url": "https://www.paviljonki.fi/tapahtuma/alice-amazing-circus-show/",
-  "ticketUrl": "https://www.lippu.fi/event/alice-amazing-circus-show-paviljonki-22025216/ ",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/alice_banner_12-12-2026_1080x1080.jpg_jyvaskyla-640x640.jpg",
-  "description": "Ainutlaatuinen Alice — Amazing Circus Show palaa joulukuussa Jyväskylään! Henkeäsalpaavaa sirkustaidetta, modernia koreografiaa, leikkisää puvustusta ja unenomaisia lavasteita – klassikkotarina Liisan seikkailuista Ihmemaassa ei ole koskaan näyttänyt näin upealta! Ukrainalaisen Eastfire-tuotannon Alice – Amazing Circus Show on saanut suuren suosion ympäri Eurooppaa ja Jyväskylässä tuotanto hurmasi yleisönsä vuonna 2025. Tämä uskomattomia sirkustaitoja, tanssia, teatteria ja huumoria yhdistävä spektaakkeli vie kaikenikäiset katsojat keskelle värikylläistä fantasiamaailmaa, jossa liike, luovuus…",
-  "categories": [
-   "Muu viihde"
-  ]
- },
- {
-  "source": "paviljonki",
-  "sourceId": "https://www.paviljonki.fi/tapahtuma/jannan-joulu/",
-  "title": "PERUTTU: Jannan Joulu",
-  "start": "2026-12-12T19:00:00+02:00",
-  "allDay": false,
-  "venue": "Paviljonki – Paviljonki Klubi",
-  "address": "Lutakonaukio 12",
-  "city": "Jyväskylä",
-  "url": "https://www.paviljonki.fi/tapahtuma/jannan-joulu/",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/jannan_joulu_2026_jyvaskyla_1080x1350px-kopio-640x640.png",
-  "description": "Jannan joulu -konsertti lauantaina 12.12.2026 Jyväskylän Paviljonki Klubilla on valitettavasti peruttu Jannan Joulu Janna julkaisee uutta joulumusiikkia ja lähtee sen myötä kiertueelle! Tunnelmallinen joulukonsertti täyttää Jyväskylän Paviljonki Klubin lauantaina 12. joulukuuta. Jannan jo perinteeksi muodostunut JANNAN JOULU -kiertue palaa uudistuneena joulukuussa 2026. Tänä vuonna elegantti kokonaisuus laajenee, kun Janna julkaisee uutta joulumusiikkia. Kiertueella Jannan rinnalla soittaa Leri Leskisen orkesteri. Kirkoissa ja konserttisaleissa kulkevan kiertueen ohjelmistossa kohtaavat rakas…",
-  "categories": [
-   "Konsertit",
-   "Paviljonki Klubi"
-  ]
- },
- {
-  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/raskasta-joulua/",
   "title": "Raskasta Joulua",
   "start": "2026-12-16T19:00:00+02:00",

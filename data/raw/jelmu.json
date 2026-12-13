@@ -1,38 +1,6 @@
 [
  {
   "source": "jelmu",
-  "sourceId": "moon-shot-stoned-statues",
-  "title": "Moon Shot, Stoned Statues",
-  "start": "2026-12-12T19:00:00+02:00",
-  "allDay": false,
-  "venue": "Lutakko",
-  "city": "Jyväskylä",
-  "url": "https://www.jelmu.net/event/moon-shot-stoned-statues",
-  "ticketUrl": "https://www.jelmu.net/event/moon-shot-stoned-statues",
-  "image": "https://www.jelmu.net/media/moon_shot_promo_2026_reaper_by_laureline_tilkin-3-300x300.jpg",
-  "description": "K18 · Ovet 19:00 · Keikka alkaa 21:00 · 23,00€ – 30,00€Hintaluokka: 23,00€ - 30,00€",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "jelmu",
-  "sourceId": "live-is-life-kivesveto-go-go-moyhy-veikot",
-  "title": "Live is Life: Kivesveto Go Go, Möyhy-Veikot",
-  "start": "2026-12-12T21:00:00+02:00",
-  "allDay": false,
-  "venue": "Musta kynnys",
-  "city": "Jyväskylä",
-  "url": "https://www.jelmu.net/event/live-is-life-kivesveto-go-go-moyhy-veikot",
-  "ticketUrl": "https://www.jelmu.net/event/live-is-life-kivesveto-go-go-moyhy-veikot",
-  "image": "https://www.jelmu.net/media/lutakko26_mustakynnys_ig_kivari-300x300.jpg",
-  "description": "K18 · Ovet 21:00 · 15,00€ – 20,00€Hintaluokka: 15,00€ - 20,00€",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "jelmu",
   "sourceId": "cledos-closed-rooms-tour-2026",
   "title": "Cledos, Dw",
   "start": "2026-12-17T18:00:00+02:00",
