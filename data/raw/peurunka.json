@@ -122,6 +122,24 @@
  },
  {
   "source": "peurunka",
+  "sourceId": "23458",
+  "title": "Savusauna, rantasauna & talvipulahdus",
+  "start": "2026-12-26T16:00:00+02:00",
+  "end": "2026-12-26T20:15:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Rantasauna ja savusauna",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/savusauna-rantasauna-talvipulahdus-2/",
+  "ticketUrl": "https://shop.peurunka.fi/courses/category/1654/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/12/Peurunka-talvimaisemat9.jpg",
+  "description": "Savusauna, rantasauna & talvipulahdus Koe virkistävä, perinteinen sauna- ja avantoelämys — talviuinnilla on monia hyvinvointivaikutuksia: kylmä vesi aktivoi hermostoa ja immuunijärjestelmää, edistää verenkiertoa ja voi auttaa kehoa sietämään kylmää paremmin. Sisältää ranta- ja savusaunan käytön sekä mahdollisuuden käydä avannossa. 🕔 valittuina lauantaina klo 16–20.15 💶 15 € / 2 h, jäsenille –20 % 🧖 Sekasauna, yhteiset pesutilat, omat pukeutumistilat miehille ja naisille 💧 Avannon kohdalla matala veden syvyys ⚠️ Turvallisuus ennen kaikkea – avantoon ei yksin! Varaa vuoro! Huom! Keskiviikko…",
+  "categories": [
+   "Liikunta"
+  ]
+ },
+ {
+  "source": "peurunka",
   "sourceId": "17308",
   "title": "Touhu & Temmellys",
   "start": "2026-12-26",
@@ -151,24 +169,6 @@
   "image": "https://peurunka.fi/wp-content/uploads/2026/07/Lasten-karaoke-peurunka.jpg",
   "description": "Tervetuloa laulamaan suosikkilaulujasi! Lasten Happy hour klo 18.00-19.00.",
   "categories": []
- },
- {
-  "source": "peurunka",
-  "sourceId": "23458",
-  "title": "Savusauna, rantasauna & talvipulahdus",
-  "start": "2026-12-26T16:00:00+02:00",
-  "end": "2026-12-26T20:15:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Rantasauna ja savusauna",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/savusauna-rantasauna-talvipulahdus-2/",
-  "ticketUrl": "https://shop.peurunka.fi/courses/category/1654/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/12/Peurunka-talvimaisemat9.jpg",
-  "description": "Savusauna, rantasauna & talvipulahdus Koe virkistävä, perinteinen sauna- ja avantoelämys — talviuinnilla on monia hyvinvointivaikutuksia: kylmä vesi aktivoi hermostoa ja immuunijärjestelmää, edistää verenkiertoa ja voi auttaa kehoa sietämään kylmää paremmin. Sisältää ranta- ja savusaunan käytön sekä mahdollisuuden käydä avannossa. 🕔 valittuina lauantaina klo 16–20.15 💶 15 € / 2 h, jäsenille –20 % 🧖 Sekasauna, yhteiset pesutilat, omat pukeutumistilat miehille ja naisille 💧 Avannon kohdalla matala veden syvyys ⚠️ Turvallisuus ennen kaikkea – avantoon ei yksin! Varaa vuoro! Huom! Keskiviikko…",
-  "categories": [
-   "Liikunta"
-  ]
  },
  {
   "source": "peurunka",
@@ -217,20 +217,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "17601",
-  "title": "Joogaloma – Wellness&Weekend",
-  "start": "2027-01-22",
-  "end": "2027-01-24",
-  "allDay": true,
-  "venue": "Peurunka",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/joogaloma-wellnessweekend/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Joogaviikonloppu-Peurunka.jpg",
-  "categories": []
- },
- {
-  "source": "peurunka",
   "sourceId": "23981",
   "title": "Niina Laitisen Neuleretriitti",
   "start": "2027-01-22",
@@ -246,6 +232,54 @@
  },
  {
   "source": "peurunka",
+  "sourceId": "17601",
+  "title": "Joogaloma – Wellness&Weekend",
+  "start": "2027-01-22",
+  "end": "2027-01-24",
+  "allDay": true,
+  "venue": "Peurunka",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/joogaloma-wellnessweekend/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Joogaviikonloppu-Peurunka.jpg",
+  "categories": []
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "24270",
+  "title": "Hans Välimäki x Peurunka: BISTRO BARDOT - Ranskalainen ilta Une soirée française",
+  "start": "2027-01-29T19:00:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Ravintola",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/hans-valimaki-x-peurunka-bistro-bardot-ranskalainen-ilta-une-soiree-francaise/",
+  "ticketUrl": "https://events.liveto.io/events/hans-valimaki-x-peurunka-kaksi-iltaa-kaksi-makumatkaa-yksi-ainutlaatuinen-elamys",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/12/bardot-final-HighRes-2-scaled-1.jpg",
+  "description": "BISTRO BARDOT – Ranskalainen ilta Une soirée française Ranskalaisen gastronomian eleganssia, klassisia makuja ja ripaus ylellisyyttä. Perjantai-iltana Peurunka muuttuu hetkeksi pariisilaiseksi ravintolaksi. Hans Välimäen suunnittelema Bistro Bardot -menu vie makumatkalle Ranskaan. Illallinen rakentuu hienostuneista makuyhdistelmistä, laadukkaista raaka-aineista ja ranskalaisen keittiön rakastetuista klassikoista. Illan aikana nautitaan muun muassa tryffelistä, ankankoivesta, merianturasta ja samppanjakastikkeesta. MENU BARDOT Gougères à la Truffe et Comté Tryffelillä ja Comté-juustolla täytet…",
+  "categories": [
+   "Ruokatapahtuma"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "24275",
+  "title": "Hans Välimäki x Peurunka: ITALIAN BISTRO GINA – Italialainen ilta Una serata italiana",
+  "start": "2027-01-30T18:00:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Ravintola",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/hans-valimaki-x-peurunka-italian-bistro-gina-italialainen-ilta-una-serata-italiana/",
+  "ticketUrl": "https://events.liveto.io/events/hans-valimaki-x-peurunka-kaksi-iltaa-kaksi-makumatkaa-yksi-ainutlaatuinen-elamys",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/12/bardot-final-HighRes-2-scaled-1.jpg",
+  "description": "Italian makuja, intohimoa ja modernia gastronomiaa. Lauantaina Peurungassa nautitaan italialaisen ruokakulttuurin parhaista puolista. Hans Välimäen Italian Bistro Gina -menu yhdistää italialaisen keittiön perinteet, laadukkaat raaka-aineet ja modernin keittotaidon. Illallinen alkaa pienillä italialaisilla herkuilla ja jatkuu hummerin, meriahvenen ja vasikanfileen kautta herkulliseen suklaiseen päätökseen. MENU GINA Arancino Cacio e Pepe Cacio e pepe -kastikkeella täytetty arancini ja tryffelimajoneesia Tartelletta Häränlihatartaria, kapriksia, piparjuurta, shisoa ja parmesaania Focaccina Paah…",
+  "categories": [
+   "Ruokatapahtuma"
+  ]
+ },
+ {
+  "source": "peurunka",
   "sourceId": "24092",
   "title": "Tanssit: Helena & Duo Sami Soininen",
   "start": "2027-02-10T20:00:00+02:00",
@@ -256,6 +290,23 @@
   "url": "https://peurunka.fi/kaikki-tapahtumat/tanssit-helena-duo-sami-soininen-2/",
   "image": "https://peurunka.fi/wp-content/uploads/2024/02/Helena-vaaka.jpg",
   "description": "Tanssit ravintolassa klo 20.00 alkaen Pääsolistina Helena Lerkkanen säestäjänään duo Sami Soininen. Vapaa pääsy! Tanssimme tuttujen sävelmien tahtiin: valssia, humppaa, tangoa ja muita suosikkirytmejä. Tanssittamassa meillä on Helena, jonka lämmin ääni ja välitön esiintyminen saavat yleisössä tanssijalat vipattamaan. Helena on nouseva tanssi-iskelmän tulkitsija, joka on hurmannut yleisönsä ympäri Suomen iloisella otteellaan. Helena esittää aitoa perinteistä suomalaista tanssimusiikkia, joka takaa viihtymisen tanssilattialla.",
+  "categories": [
+   "Tanssit"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "24147",
+  "title": "Kanava",
+  "start": "2027-02-12T20:00:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Peurunka Areena",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/kanava/",
+  "ticketUrl": "https://events.liveto.io/events/kanava-pe-1222027",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/12/1_2027-tanssit-kanava4.jpg",
+  "description": "TANSSIT PEURUNKA AREENALLA Kanava Tanssit Peurunka Areenalla pe 12.2.2027 Ovet auki klo 20.00 Tanssit alkaa klo 20.30 Tanssit K18 Liput 15 € – osta liput täältä! Katso myös! Peurunka Dance -tanssileiri 12.-14.2.",
   "categories": [
    "Tanssit"
   ]
@@ -278,23 +329,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "24147",
-  "title": "Kanava",
-  "start": "2027-02-12T20:00:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Peurunka Areena",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/kanava/",
-  "ticketUrl": "https://events.liveto.io/events/kanava-pe-1222027",
-  "image": "https://peurunka.fi/wp-content/uploads/2026/12/1_2027-tanssit-kanava4.jpg",
-  "description": "TANSSIT PEURUNKA AREENALLA Kanava Tanssit Peurunka Areenalla pe 12.2.2027 Ovet auki klo 19.30 Tanssit alkaa klo 20.00 Tanssit K18 Liput 15 € – osta liput täältä! Katso myös! Peurunka Dance -tanssileiri 12.-14.2.",
-  "categories": [
-   "Tanssit"
-  ]
- },
- {
-  "source": "peurunka",
   "sourceId": "24152",
   "title": "Taikakuu + Energia",
   "start": "2027-02-13T20:00:00+02:00",
@@ -305,7 +339,7 @@
   "url": "https://peurunka.fi/kaikki-tapahtumat/taikakuu-energia/",
   "ticketUrl": "https://events.liveto.io/events/taikakuu-energia-la-1322027",
   "image": "https://peurunka.fi/wp-content/uploads/2026/12/1_2027-tanssit-taikakuu-energia4.jpg",
-  "description": "TANSSIT PEURUNKA AREENALLA Taikakuu + Energia Tanssit Peurunka Areenalla la 13.2.2027 Ovet auki klo 19.30 Tanssit alkaa klo 20.00 Tanssit K18 Liput 25 € – osta liput täältä! Katso myös! Peurunka Dance -tanssileiri 12.-14.2.",
+  "description": "TANSSIT PEURUNKA AREENALLA Taikakuu + Energia Tanssit Peurunka Areenalla la 13.2.2027 Ovet auki klo 20.00 Tanssit alkaa klo 20.30 Tanssit K18 Liput 25 € – osta liput täältä! Katso myös! Peurunka Dance -tanssileiri 12.-14.2.",
   "categories": [
    "Tanssit"
   ]
@@ -329,7 +363,7 @@
   "source": "peurunka",
   "sourceId": "23932",
   "title": "Petri Nygård + Pasi ja Anssi",
-  "start": "2027-02-20T20:00:00+02:00",
+  "start": "2027-02-20T20:30:00+02:00",
   "allDay": false,
   "venue": "Peurunka – Peurunka Areena",
   "address": "Peurungantie 85",
@@ -337,7 +371,7 @@
   "url": "https://peurunka.fi/kaikki-tapahtumat/petri-nygard-pasi-ja-anssi/",
   "ticketUrl": "https://events.liveto.io/events/petri-nygard-pasi-anssi",
   "image": "https://peurunka.fi/wp-content/uploads/2026/11/Petri-Nygard-Pasi-ja-Anssi4.jpg",
-  "description": "PETRI NYGÅRD + PASI JA ANSSI PEURUNKA AREENALLA LA 20.2.2027! Kevään 2027 keikkakattaukseen saadaan meininkiä, kun helmikuussa lavalle nousevat Petri Nygård sekä Pasi ja Anssi – bileet on taattu! LIPUT MYYNNISSÄ NYT! Liput 35 € Livetosta Osta liput täältä! Keikka on K18! BILEET JA KYLPYLÄYÖ! Jää yöksi! Etkoile ja jatkoile rauhassa, poreile kylpylässä ja rentoudu! Varaa majoitus, ja lisää kätevästi keikkaliput varaukselle lisäpalveluna. Huone- ja hintatyypistä riippuen myös kylpylän ja kuntosalien käyttö sekä aamiainen sisältyvät hintaan. Katso lisää peurunka.fi/kampanja/kylpylayo-ja-bileet/",
+  "description": "PETRI NYGÅRD + PASI JA ANSSI PEURUNKA AREENALLA LA 20.2.2027! Kevään 2027 keikkakattaukseen saadaan meininkiä, kun helmikuussa lavalle nousevat Petri Nygård sekä Pasi ja Anssi – bileet on taattu! LIPUT MYYNNISSÄ NYT! Liput 35 € Livetosta Osta liput täältä! Keikka on K18! Ovet auki 20.30 Showtime 21.00 BILEET JA KYLPYLÄYÖ! Jää yöksi! Etkoile ja jatkoile rauhassa, poreile kylpylässä ja rentoudu! Varaa majoitus, ja lisää kätevästi keikkaliput varaukselle lisäpalveluna. Huone- ja hintatyypistä riippuen myös kylpylän ja kuntosalien käyttö sekä aamiainen sisältyvät hintaan. Katso lisää peurunka.fi/…",
   "categories": [
    "Keikat"
   ]
@@ -353,6 +387,23 @@
   "city": "Laukaa",
   "url": "https://peurunka.fi/kaikki-tapahtumat/pirttijoki/",
   "image": "https://peurunka.fi/wp-content/uploads/2026/07/humppajokelaasia_2-1536x1920-1-e1784800508552.jpeg",
+  "categories": [
+   "Tanssit"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "24363",
+  "title": "Keiski & ENO",
+  "start": "2027-03-11T19:00:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Peurunka Areena",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/keiski-eno-3/",
+  "ticketUrl": "https://events.liveto.io/events/keiski-eno-to-1132027",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/12/1_2027-tanssit-Keiski4.jpg",
+  "description": "TANSSIT PEURUNKA AREENALLA Keiski & ENO Tanssit Peurunka Areenalla to 11.3.2027 Ovet auki klo 19.00 Tanssit alkaa klo 20.00 Tanssit K18 Liput 25 € – osta liput täältä!",
   "categories": [
    "Tanssit"
   ]
@@ -386,7 +437,7 @@
   "url": "https://peurunka.fi/kaikki-tapahtumat/portion-boys/",
   "ticketUrl": "https://events.liveto.io/events/portion-boys-2532027",
   "image": "https://peurunka.fi/wp-content/uploads/2026/12/Portion-Boys4.png",
-  "description": "PORTION BOYS PEURUNKA AREENALLA 25.3.2027! Maaliskuussa laitetaan bileet pystyyn, kun Portion Boys saapuu Peurunkaan! LIPUT MYYNNISSÄ NYT! Liput Livetosta 32 € 29 € S-Etukortilla Lippuhinta on S-ryhmän asiakasomistajille. Varauduthan näyttämään S-Etukorttisi lipuntarkastuksessa. Ei kerrytä bonusta. Osta liput täältä! Keikka on K18! BILEET JA KYLPYLÄYÖ! Jää yöksi! Etkoile ja jatkoile rauhassa, poreile kylpylässä ja rentoudu! Varaa majoitus, ja lisää kätevästi keikkaliput varaukselle lisäpalveluna. Huone- ja hintatyypistä riippuen myös kylpylän ja kuntosalien käyttö sekä aamiainen sisältyvät hi…",
+  "description": "PORTION BOYS PEURUNKA AREENALLA 25.3.2027! Maaliskuussa laitetaan bileet pystyyn, kun Portion Boys saapuu Peurunkaan! LIPUT MYYNNISSÄ NYT! Liput Livetosta 32 € 29 € S-Etukortilla Lippuhinta on S-ryhmän asiakasomistajille. Varauduthan näyttämään S-Etukorttisi lipuntarkastuksessa. Ei kerrytä bonusta. Osta liput täältä! Ovet auki 21.00 Showtime 22.00 Keikka on K18! BILEET JA KYLPYLÄYÖ! Jää yöksi! Etkoile ja jatkoile rauhassa, poreile kylpylässä ja rentoudu! Varaa majoitus, ja lisää kätevästi keikkaliput varaukselle lisäpalveluna. Huone- ja hintatyypistä riippuen myös kylpylän ja kuntosalien käyt…",
   "categories": [
    "Keikat"
   ]
@@ -395,15 +446,15 @@
   "source": "peurunka",
   "sourceId": "23978",
   "title": "Kuumaa",
-  "start": "2027-04-02",
-  "allDay": true,
+  "start": "2027-04-02T20:00:00+03:00",
+  "allDay": false,
   "venue": "Peurunka – Peurunka Areena",
   "address": "Peurungantie 85",
   "city": "Laukaa",
   "url": "https://peurunka.fi/kaikki-tapahtumat/kuumaa/",
   "ticketUrl": "https://events.liveto.io/events/kuumaa-242027",
   "image": "https://peurunka.fi/wp-content/uploads/2026/12/Kuumaa4.png",
-  "description": "KUUMAA PEURUNKA AREENALLA PE 2.4.2027! Huippusuosittu bändi Kuumaa saapuu Peurunkaan huhtikuussa! LIPUT MYYNNISSÄ NYT! Liput 47 € Livetosta. Osta liput täältä! ”Vuosikymmenen mittaista uraansa vuoden 2026 ajan juhlinut KUUMAA on systemaattisesti kasvanut yhdeksi maamme suurimmista musiikillisista ilmiöistä. Lukemattomista hiteistään ja koskettavista live-esiintymisistään tunnettu yhtye huipensi juhlavuotensa loppuunmyytyyn Veikkaus Arenaan ja jatkaa keikkailua tulevana vuonna uuden kiertueen myötä. Suomen suosituimmaksi yhtyeeksi ansaitusti tituleerattu KUUMAA julkaisi alkuvuodesta 2026 neljä…",
+  "description": "KUUMAA PEURUNKA AREENALLA PE 2.4.2027! Huippusuosittu bändi Kuumaa saapuu Peurunkaan huhtikuussa! LIPUT MYYNNISSÄ NYT! Liput 47 € Livetosta. Osta liput täältä! Ovet auki 20.00 Showtime 21.00 ”Vuosikymmenen mittaista uraansa vuoden 2026 ajan juhlinut KUUMAA on systemaattisesti kasvanut yhdeksi maamme suurimmista musiikillisista ilmiöistä. Lukemattomista hiteistään ja koskettavista live-esiintymisistään tunnettu yhtye huipensi juhlavuotensa loppuunmyytyyn Veikkaus Arenaan ja jatkaa keikkailua tulevana vuonna uuden kiertueen myötä. Suomen suosituimmaksi yhtyeeksi ansaitusti tituleerattu KUUMAA j…",
   "categories": [
    "Keikat"
   ]
@@ -412,7 +463,7 @@
   "source": "peurunka",
   "sourceId": "22619",
   "title": "Turmion Kätilöt",
-  "start": "2027-04-09T20:00:00+03:00",
+  "start": "2027-04-09T20:30:00+03:00",
   "allDay": false,
   "venue": "Peurunka",
   "address": "Peurungantie 85",
@@ -420,7 +471,24 @@
   "url": "https://peurunka.fi/kaikki-tapahtumat/turmion-katilot/",
   "ticketUrl": "https://events.liveto.io/events/turmion-katilot-942027",
   "image": "https://peurunka.fi/wp-content/uploads/2026/08/TK_eventplanssi.png",
-  "description": "TURMION KÄTILÖT PEURUNKA AREENALLA PE 9.4.2027 Liput ja bilepaketit myynnissä nyt! Osta liput: Turmion Kätilöt 9.4.2027 Varaa bilepaketti tästä! KEIKKA ON K18! Ovet auki klo 20.00. Lokakuussa ilmestyvä Resodance-albumi vie Turmion Kätilöt Suomen keikkalavoille! “Konemusiikki muuttuu murskaavaksi jännitteen, kontrastien ja puhtaan painon kautta” Lauantaina 24. lokakuuta Helsingin jäähallin täyttävä Turmion Kätilöt -yhtyeen COLOSSAL DISCO aloittaa savolaisen industrial metal -yhtyeen seuraavan kiertueen. Marraskuun 7. päivänä Lahdesta starttaava rundi jatkuu ensi vuoden huhtikuulle ja saavuttaa…",
+  "description": "TURMION KÄTILÖT PEURUNKA AREENALLA PE 9.4.2027 Liput ja bilepaketit myynnissä nyt! Osta liput: Turmion Kätilöt 9.4.2027 Varaa bilepaketti tästä! KEIKKA ON K18! Ovet auki klo 20.30 Showtime 21.00 Lokakuussa ilmestyvä Resodance-albumi vie Turmion Kätilöt Suomen keikkalavoille! “Konemusiikki muuttuu murskaavaksi jännitteen, kontrastien ja puhtaan painon kautta” Lauantaina 24. lokakuuta Helsingin jäähallin täyttävä Turmion Kätilöt -yhtyeen COLOSSAL DISCO aloittaa savolaisen industrial metal -yhtyeen seuraavan kiertueen. Marraskuun 7. päivänä Lahdesta starttaava rundi jatkuu ensi vuoden huhtikuull…",
+  "categories": [
+   "Keikat"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "24278",
+  "title": "Suvi Teräsniska + Ressu Redford",
+  "start": "2027-04-10T20:30:00+03:00",
+  "allDay": false,
+  "venue": "Peurunka – Peurunka Areena",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/suvi-terasniska-ressu-redford/",
+  "ticketUrl": "https://events.liveto.io/events/suvi-terasniska-ja-ressu-redford-1042027",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/12/Suvi-Terasniska-Ressu-Redford4.jpg",
+  "description": "SUVI TERÄSNISKA + RESSU REDFORD PEURUNKA AREENALLA LA 10.4.2027! Ihana ilta tiedossa Peurunka Areenalla huhtikuussa, kun saamme esiintymään Suvi Teräsniskan sekä Ressu Redfordin! LIPUT MYYNNISSÄ NYT! Liput Livetosta 32 € Osta liput täältä! Ovet auki 20.30 Showtime 21.00 Keikka on K18! BILEET JA KYLPYLÄYÖ! Jää yöksi! Etkoile ja jatkoile rauhassa, poreile kylpylässä ja rentoudu! Varaa majoitus, ja lisää kätevästi keikkaliput varaukselle lisäpalveluna. Huone- ja hintatyypistä riippuen myös kylpylän ja kuntosalien käyttö sekä aamiainen sisältyvät hintaan. Katso lisää peurunka.fi/kampanja/kylpylay…",
   "categories": [
    "Keikat"
   ]
@@ -453,7 +521,7 @@
   "url": "https://peurunka.fi/kaikki-tapahtumat/vesala/",
   "ticketUrl": "https://events.liveto.io/events/vesala-1742027",
   "image": "https://peurunka.fi/wp-content/uploads/2026/12/Vesala4.jpg",
-  "description": "VESALA PEURUNKA AREENALLA LA 17.4.2027! ”Vesala on 2000-luvun renessanssinero, joka kuuluu Suomen arvostetuimpiin taiteilijoihin. Hänen musiikissaan yhdistyvät vahva taiteellinen näkemys ja sukupolvia puhuttelevat kappaleet, jotka ovat jättäneet pysyvän jäljen kotimaiseen musiikkikenttään.” LIPUT MYYNNISSÄ NYT! Liput 28 € Livetosta Osta liput täältä! Keikka on K18! BILEET JA KYLPYLÄYÖ! Jää yöksi! Etkoile ja jatkoile rauhassa, poreile kylpylässä ja rentoudu! Varaa majoitus, ja lisää kätevästi keikkaliput varaukselle lisäpalveluna. Huone- ja hintatyypistä riippuen myös kylpylän ja kuntosalien k…",
+  "description": "VESALA PEURUNKA AREENALLA LA 17.4.2027! ”Vesala on 2000-luvun renessanssinero, joka kuuluu Suomen arvostetuimpiin taiteilijoihin. Hänen musiikissaan yhdistyvät vahva taiteellinen näkemys ja sukupolvia puhuttelevat kappaleet, jotka ovat jättäneet pysyvän jäljen kotimaiseen musiikkikenttään.” LIPUT MYYNNISSÄ NYT! Liput 28 € Livetosta Osta liput täältä! Keikka on K18! Ovet auki 21.00 Showtime 22.00 BILEET JA KYLPYLÄYÖ! Jää yöksi! Etkoile ja jatkoile rauhassa, poreile kylpylässä ja rentoudu! Varaa majoitus, ja lisää kätevästi keikkaliput varaukselle lisäpalveluna. Huone- ja hintatyypistä riippuen…",
   "categories": [
    "Keikat"
   ]

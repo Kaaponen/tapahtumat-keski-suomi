@@ -433,6 +433,22 @@
  },
  {
   "source": "jelmu",
+  "sourceId": "korelon-momo",
+  "title": "Korelon, MOMO",
+  "start": "2027-03-04T18:00:00+02:00",
+  "allDay": false,
+  "venue": "Lutakko",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/korelon-momo",
+  "ticketUrl": "https://www.jelmu.net/event/korelon-momo",
+  "image": "https://www.jelmu.net/media/korelon_2027-300x300.png",
+  "description": "S · Ovet 18:00 · Keikka alkaa 20:00 · 22,00€ – 28,00€Hintaluokka: 22,00€ - 28,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
   "sourceId": "huora-lahiobotox",
   "title": "Huora, Lähiöbotox",
   "start": "2027-03-06T19:00:00+02:00",
@@ -699,6 +715,22 @@
   "ticketUrl": "https://www.jelmu.net/event/lytta-tohtori-getto",
   "image": "https://www.jelmu.net/media/ltg-10-300x300.jpg",
   "description": "S · Ovet 19:00 · Keikka alkaa 21:00 · 24,00€ – 30,00€Hintaluokka: 24,00€ - 30,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
+  "sourceId": "costee-kukaan-ei-oo-niinku-sa",
+  "title": "costee",
+  "start": "2027-05-08T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Lutakko",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/costee-kukaan-ei-oo-niinku-sa",
+  "ticketUrl": "https://www.jelmu.net/event/costee-kukaan-ei-oo-niinku-sa",
+  "image": "https://www.jelmu.net/media/costee-kevat27-feed-clean_preview-300x300.jpg",
+  "description": "S · Ovet 19:00 · Keikka alkaa 21:00 · 27,00€ – 35,00€Hintaluokka: 27,00€ - 35,00€",
   "categories": [
    "keikat"
   ]

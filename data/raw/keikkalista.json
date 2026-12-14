@@ -1,36 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/timen-pikkujoulut-pretty-little-ditties-plays-rhcp-freetime-2026-12-13",
-  "title": "Timen pikkujoulut: Pretty Little Ditties plays RHCP",
-  "start": "2026-12-13",
-  "allDay": true,
-  "venue": "Freetime",
-  "address": "Kauppakatu 30, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/timen-pikkujoulut-pretty-little-ditties-plays-rhcp-freetime-2026-12-13",
-  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/AdCg_42AKLT8GituPpza9I?clientId=5574",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/ali-jarvela-vakiopaine-2026-12-13",
-  "title": "Ali Järvelä",
-  "start": "2026-12-13T15:00:00+03:00",
-  "allDay": false,
-  "venue": "Vakiopaine",
-  "address": "Kauppakatu 6, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/ali-jarvela-vakiopaine-2026-12-13",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0lXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--0a773a0cd8d5dc387b8db40b2d71bb66f236e68f/logo-jyvaskyla-vakiopaine.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/maanantaijamit-ravintola-poppari-2026-12-14",
   "title": "Maanantaijamit",
   "start": "2026-12-14T19:00:00+03:00",
@@ -447,6 +417,36 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/tapsan-tanssit-freetime-freetime-2026-12-26",
   "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/7572AuQRaigBW1Dgd3m26X?clientId=5574",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/tapsan-tanssi-j-partynen-experiense-london-2026-12-26",
+  "title": "Tapsan Tanssi – J.Partynen Experiense",
+  "start": "2026-12-26",
+  "allDay": true,
+  "venue": "London",
+  "address": "Puistokatu 2, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/tapsan-tanssi-j-partynen-experiense-london-2026-12-26",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBamdXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--89320bcfc6c8c86f080c346c445c43dfcbbe7a37/logo-jyvaskyla-london.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/perinteiset-tapanin-jamit-ravintola-poppari-2026-12-26",
+  "title": "Perinteiset Tapanin Jamit",
+  "start": "2026-12-26T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Poppari",
+  "address": "Puistokatu 2-4",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/perinteiset-tapanin-jamit-ravintola-poppari-2026-12-26",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
   "categories": [
    "keikat"
   ]

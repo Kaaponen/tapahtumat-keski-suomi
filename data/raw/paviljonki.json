@@ -590,6 +590,43 @@
  },
  {
   "source": "paviljonki",
+  "sourceId": "https://www.paviljonki.fi/tapahtuma/hevisaurus-saurusvoimaa-rayh/",
+  "title": "Hevisaurus Saurusvoimaa – Räyh!",
+  "start": "2027-03-13T14:00:00+02:00",
+  "end": "2027-03-13T13:00:00.000Z",
+  "allDay": false,
+  "venue": "Paviljonki – Encore-sali",
+  "address": "Lutakonaukio 12",
+  "city": "Jyväskylä",
+  "url": "https://www.paviljonki.fi/tapahtuma/hevisaurus-saurusvoimaa-rayh/",
+  "ticketUrl": "https://www.lippu.fi/event/hevisaurus-saurusvoimaa-raeyh-paviljonki-22525735/ ",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/hs_paviljonki_1080x1080-640x640.jpg",
+  "description": "Hevisaurus Saurusvoimaa – Räyh! Jo yli 15 vuoden ajan Hevisaurus on viihdyttänyt lapsia ja lapsenmielisiä yhdistämällä raskaan rockin energian, tarttuvat melodiat, huumorin sekä näyttävän dinosaurusesiintymisen ainutlaatuiseksi konserttielämykseksi. Vuosien varrella yhtye on noussut yhdeksi Suomen rakastetuimmista lastenmusiikki-ilmiöistä, kerännyt miljoonia kuunteluita ja esiintynyt sadoilla konserttilavoilla ympäri maan. Keväällä 2027 julkaistava Saurusvoimaa on Hevisauruksen kymmenes studioalbumi. Albumin kappaleissa korostuvat ystävyys, rohkeus, yhteenkuuluvuus ja usko omiin kykyihin. Mus…",
+  "categories": [
+   "Konsertit"
+  ]
+ },
+ {
+  "source": "paviljonki",
+  "sourceId": "https://www.paviljonki.fi/tapahtuma/kolmen-komediakimppa-k18/",
+  "title": "Kolmen komediakimppa K18",
+  "start": "2027-03-13T19:00:00+02:00",
+  "end": "2027-03-13T19:00:00.000Z",
+  "allDay": false,
+  "venue": "Paviljonki – Paviljonki Klubi",
+  "address": "Lutakonaukio 12",
+  "city": "Jyväskylä",
+  "url": "https://www.paviljonki.fi/tapahtuma/kolmen-komediakimppa-k18/",
+  "ticketUrl": "https://www.lippu.fi/event/kolmen-komediakimppa-jyvaeskylaen-paviljonki-paviljonki-klubi-22527221/",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/13.3.2027-kolmen-komediakimppa-1080x1080-1-640x640.png",
+  "description": "Kolmen komediakimppa K18 Kolmen Komediakimppa – Ali Jahangiri, Roosa Maskonen ja Aatu Raitala ”Kolme koomikkoa, kolme maailmaa, yksi nauruntäyteinen ilta” Ali Jahangiri on mies, joka ei naurutaukoa anna. Terävä, nopea ja aina askeleen yleisöä edellä. Roosa Maskonen on stand up -skenen nouseva supertähti, joka on yhtä aikaa lempeä ja armoton, ja saa ihmiset nauramaan itselleenkin huomaamatta. Aatu Raitala on TV:stäkin tuttu lappeenrantalaisverinen tarinankertoja. Hänen improvisaationsa tekee jokaisesta keikasta vähän omituisen. Kun nämä kolme laitetaan samalle lavalle, tuloksena on ilta, jossa…",
+  "categories": [
+   "Paviljonki Klubi",
+   "Stand up"
+  ]
+ },
+ {
+  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/emma-matilda-akustinen-konserttisalikiertue-2027/",
   "title": "emma & matilda – Akustinen Konserttisalikiertue 2027",
   "start": "2027-03-19T19:00:00+02:00",
