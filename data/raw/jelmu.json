@@ -26,7 +26,7 @@
   "url": "https://www.jelmu.net/event/stam1na-pe-s-k18",
   "ticketUrl": "https://www.jelmu.net/event/stam1na-pe-s-k18",
   "image": "https://www.jelmu.net/media/stam1na_dirtyyears_igfeed-1-300x300.jpg",
-  "description": "S · Ovet 19:00 · Keikka alkaa 21:00 · 30,00€ – 38,00€Hintaluokka: 30,00€ - 38,00€",
+  "description": "S · Ovet 19:00 · Keikka alkaa 21:00 · 30,00€ – 38,00€Hintaluokka: 30,00€ - 38,00€ · Loppuunmyyty",
   "categories": [
    "keikat"
   ]
@@ -593,6 +593,22 @@
  },
  {
   "source": "jelmu",
+  "sourceId": "ryujin-jp-suotana-i-am-your-god",
+  "title": "Ryujin (JP), Suotana, I Am Your God",
+  "start": "2027-03-27T19:00:00+02:00",
+  "allDay": false,
+  "venue": "Lutakko",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/ryujin-jp-suotana-i-am-your-god",
+  "ticketUrl": "https://www.jelmu.net/event/ryujin-jp-suotana-i-am-your-god",
+  "image": "https://www.jelmu.net/media/ryujineu-1-300x300.jpg",
+  "description": "K18 · Ovet 19:00 · 20,00€ – 30,00€Hintaluokka: 20,00€ - 30,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
   "sourceId": "vesala",
   "title": "Vesala",
   "start": "2027-04-01T18:00:00+03:00",
@@ -683,6 +699,22 @@
   "ticketUrl": "https://www.jelmu.net/event/jarkko-martikainen-rakkaus-ja-muita-tarinoita",
   "image": "https://www.jelmu.net/media/jyvaskyla-300x300.png",
   "description": "K18 · Ovet 18:00 · 25,00€ – 33,00€Hintaluokka: 25,00€ - 33,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
+  "sourceId": "sara-siipola",
+  "title": "Sara Siipola",
+  "start": "2027-04-24T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Lutakko",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/sara-siipola",
+  "ticketUrl": "https://www.jelmu.net/event/sara-siipola",
+  "image": "https://www.jelmu.net/media/sara-siipola-evelina-rakas-rangaistus-promo-2-8-300x300.jpg",
+  "description": "S · Ovet 19:00 · Keikka alkaa 21:00 · 20,00€ – 28,00€Hintaluokka: 20,00€ - 28,00€",
   "categories": [
    "keikat"
   ]

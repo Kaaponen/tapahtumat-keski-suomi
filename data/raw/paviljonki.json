@@ -981,6 +981,22 @@
  },
  {
   "source": "paviljonki",
+  "sourceId": "https://www.paviljonki.fi/messut/digiturvallisuusmessut/",
+  "title": "Digiturvallisuus 2027",
+  "start": "2027-04-29",
+  "allDay": true,
+  "venue": "Paviljonki",
+  "address": "Lutakonaukio 12",
+  "city": "Jyväskylä",
+  "url": "https://www.paviljonki.fi/messut/digiturvallisuusmessut/",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/digiturvallisuus-2027-640x640-2.png",
+  "description": "Digiturvallisuusmessut 2027 Digiturvallisuusmessut järjestetään jälleen Jyväskylän Paviljongissa 29.4.2027. Teemana tänä vuonna on Digitaalinen resilienssi muuttuvassa turvallisuusympäristössä. Tapahtuma kokoaa yhteen digiturvallisuuden osaajia ja toimijoita. Keskiössä on tietoturvan lisäksi tekoäly (AI). Digiturvallisuusmessut tarjoavat ajankohtaisia puheenvuoroja tietoturvallisuudesta sekä verkostoitumismahdollisuuksia alan osaajien keskuudessa. Tapahtuma on loistava tilaisuus esitellä konkreettisia ratkaisuja ja palveluita yrityksille ja organisaatioille tietoturvan parantamiseen.",
+  "categories": [
+   "Messut"
+  ]
+ },
+ {
+  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-vappu-a-la-rantala-suosalo/",
   "title": "Jyväskylä Sinfonia: Vappu á la Rantala & Suosalo",
   "start": "2027-04-30T18:00:00+03:00",
@@ -1172,6 +1188,22 @@
  },
  {
   "source": "paviljonki",
+  "sourceId": "https://www.paviljonki.fi/messut/valoareena/",
+  "title": "ValoAreena 2027",
+  "start": "2027-09-23",
+  "allDay": true,
+  "venue": "Paviljonki",
+  "address": "Lutakonaukio 12",
+  "city": "Jyväskylä",
+  "url": "https://www.paviljonki.fi/messut/valoareena/",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/valoareena-2027-640x640-1.png",
+  "description": "ValoAreena kokoaa valaistusalan ammattilaiset ensimmäistä kertaa omaan tapahtumakokonaisuuteensa Jyväskylän Paviljonkiin 23.-24.9.2027. Täysin uusi ValoAreena tarjoaa valaistusalan toimijoille ympäristön, jossa alan uusimmat ratkaisut, teknologiat ja asiantuntijat kohtaavat. Tapahtuma sisältää ainutlaatuisen, pimeän 4 000 m² näyttelyhallin sekä ohjelmakokonaisuuden keskellä näyttelytilaa. C1 halliin rakennetaan myös Valokäytävä yhdessä näytteilleasettajien kanssa. ValoAreenan teemoina ovat teollisuusvalaistus, suurkiinteistöjen valaistus, kaupunkivalaistus sekä julkisten tilojen valaistus. Ta…",
+  "categories": [
+   "Messut"
+  ]
+ },
+ {
+  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/suvi-terasniska-rikki-mutta-riittava-juhlakiertue-2027/",
   "title": "Suvi Teräsniska – Rikki mutta riittävä -juhlakiertue 2027",
   "start": "2027-10-02T19:00:00+03:00",
@@ -1204,6 +1236,22 @@
   "description": "JOUTSENLAMPI BRITISH FESTIVAL BALLET esittää: ”JOUTSENLAMPI”: Suurenmoinen ja unohtumaton versio tästä legendaarisesta baletista. British Festival Balletin Joutsenlampi on paljon muutakin kuin tanssiesitys; se on näyttävä ja häikäisevä versio, joka ilahduttaa niin klassisen baletin puristeja kuin aloittelevia katsojia. Tanssijoiden esityksen rikkeettömän laadun ja erinomaisen taiteellisen ohjauksen ansiosta tämä mestariteos herää henkiin häkellyttävän kauniissa muodossa. Tämä on ennennäkemätön tilaisuus löytää tai nähdä uudelleen tämä legendaarinen baletti moitteettoman laadukkaassa esitykses…",
   "categories": [
    "Muu viihde"
+  ]
+ },
+ {
+  "source": "paviljonki",
+  "sourceId": "https://www.paviljonki.fi/messut/kuljetusareena/",
+  "title": "KuljetusAreena 2027",
+  "start": "2027-11-12",
+  "allDay": true,
+  "venue": "Paviljonki",
+  "address": "Lutakonaukio 12",
+  "city": "Jyväskylä",
+  "url": "https://www.paviljonki.fi/messut/kuljetusareena/",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/kuljetusareena-2027-640x640-1.png",
+  "description": "KuljetusAreena järjestetään Jyväskylässä, Paviljongissa kolmannen kerran 12.11.2027. Marraskuun uuden ajankohdan taustalla on tavoite tehdä entistä vaikuttavampi kokonaisuus koko kuljetusalalle – SKAL Forum ja KuljetusAreena yhdistävät voimansa! Lue lisää täältä. KuljetusAreena on koko kuljetusalan verkostoitumistapahtuma, johon on ilmainen sisäänpääsy rekisteröitymällä. Tapahtumassa kuullaan mielenkiintoisia puheenvuoroja alan ajankohtaisista aiheista. KuljetusAreena yhdistää tehokkaasti kuljetusyritysten päätöksentekijät ja kuljetusalan tuotteiden ja palveluiden tarjoajat. Vuoden 2027 tapah…",
+  "categories": [
+   "Messut"
   ]
  },
  {

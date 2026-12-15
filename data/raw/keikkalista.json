@@ -1,21 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/maanantaijamit-ravintola-poppari-2026-12-14",
-  "title": "Maanantaijamit",
-  "start": "2026-12-14T19:00:00+03:00",
-  "allDay": false,
-  "venue": "Poppari",
-  "address": "Puistokatu 2-4",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/maanantaijamit-ravintola-poppari-2026-12-14",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/timetiistai-freetime-freetime-2026-12-15",
   "title": "TimeTiistai @Freetime",
   "start": "2026-12-15",
@@ -447,6 +432,21 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/perinteiset-tapanin-jamit-ravintola-poppari-2026-12-26",
   "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/jyrmyn-valipaivaproget-3-kota-audio-incognito-art--alakulttuuritalo-kramsu-2026-12-27",
+  "title": "Jyrmyn Välipäiväproget 3 – Kota, Audio Incognito & Art Deco",
+  "start": "2026-12-27",
+  "allDay": true,
+  "venue": "Alakulttuuritalo Kramsu",
+  "address": "Kramsunkatu 5, päärakennus, 40600 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/jyrmyn-valipaivaproget-3-kota-audio-incognito-art--alakulttuuritalo-kramsu-2026-12-27",
+  "image": "https://www.ylakulttuuri.fi/wp-content/uploads/2026/12/2026-12-27-tapahtuma-768x432.jpg",
   "categories": [
    "keikat"
   ]

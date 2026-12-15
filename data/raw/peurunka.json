@@ -122,24 +122,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "23458",
-  "title": "Savusauna, rantasauna & talvipulahdus",
-  "start": "2026-12-26T16:00:00+02:00",
-  "end": "2026-12-26T20:15:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Rantasauna ja savusauna",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/savusauna-rantasauna-talvipulahdus-2/",
-  "ticketUrl": "https://shop.peurunka.fi/courses/category/1654/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/12/Peurunka-talvimaisemat9.jpg",
-  "description": "Savusauna, rantasauna & talvipulahdus Koe virkistävä, perinteinen sauna- ja avantoelämys — talviuinnilla on monia hyvinvointivaikutuksia: kylmä vesi aktivoi hermostoa ja immuunijärjestelmää, edistää verenkiertoa ja voi auttaa kehoa sietämään kylmää paremmin. Sisältää ranta- ja savusaunan käytön sekä mahdollisuuden käydä avannossa. 🕔 valittuina lauantaina klo 16–20.15 💶 15 € / 2 h, jäsenille –20 % 🧖 Sekasauna, yhteiset pesutilat, omat pukeutumistilat miehille ja naisille 💧 Avannon kohdalla matala veden syvyys ⚠️ Turvallisuus ennen kaikkea – avantoon ei yksin! Varaa vuoro! Huom! Keskiviikko…",
-  "categories": [
-   "Liikunta"
-  ]
- },
- {
-  "source": "peurunka",
   "sourceId": "17308",
   "title": "Touhu & Temmellys",
   "start": "2026-12-26",
@@ -169,6 +151,24 @@
   "image": "https://peurunka.fi/wp-content/uploads/2026/07/Lasten-karaoke-peurunka.jpg",
   "description": "Tervetuloa laulamaan suosikkilaulujasi! Lasten Happy hour klo 18.00-19.00.",
   "categories": []
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "23458",
+  "title": "Savusauna, rantasauna & talvipulahdus",
+  "start": "2026-12-26T16:00:00+02:00",
+  "end": "2026-12-26T20:15:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Rantasauna ja savusauna",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/savusauna-rantasauna-talvipulahdus-2/",
+  "ticketUrl": "https://shop.peurunka.fi/courses/category/1654/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/12/Peurunka-talvimaisemat9.jpg",
+  "description": "Savusauna, rantasauna & talvipulahdus Koe virkistävä, perinteinen sauna- ja avantoelämys — talviuinnilla on monia hyvinvointivaikutuksia: kylmä vesi aktivoi hermostoa ja immuunijärjestelmää, edistää verenkiertoa ja voi auttaa kehoa sietämään kylmää paremmin. Sisältää ranta- ja savusaunan käytön sekä mahdollisuuden käydä avannossa. 🕔 valittuina lauantaina klo 16–20.15 💶 15 € / 2 h, jäsenille –20 % 🧖 Sekasauna, yhteiset pesutilat, omat pukeutumistilat miehille ja naisille 💧 Avannon kohdalla matala veden syvyys ⚠️ Turvallisuus ennen kaikkea – avantoon ei yksin! Varaa vuoro! Huom! Keskiviikko…",
+  "categories": [
+   "Liikunta"
+  ]
  },
  {
   "source": "peurunka",
@@ -386,7 +386,9 @@
   "address": "Peurungantie 85",
   "city": "Laukaa",
   "url": "https://peurunka.fi/kaikki-tapahtumat/pirttijoki/",
-  "image": "https://peurunka.fi/wp-content/uploads/2026/07/humppajokelaasia_2-1536x1920-1-e1784800508552.jpeg",
+  "ticketUrl": "https://events.liveto.io/events/pirttijoki-la-632027",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/07/1_2027-tanssit-pirttijoki4.jpg",
+  "description": "Tanssit ravintolassa: Pirttijoki La 6.3.2027 Tanssit alkaa klo 21.00 K18 Liput 20 €, majoittujille 15 €. Osta liput!",
   "categories": [
    "Tanssit"
   ]
