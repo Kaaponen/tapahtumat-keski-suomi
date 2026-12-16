@@ -497,6 +497,38 @@
  },
  {
   "source": "jelmu",
+  "sourceId": "suvi-terasniska-2",
+  "title": "Suvi Teräsniska",
+  "start": "2027-03-13T19:00:00+02:00",
+  "allDay": false,
+  "venue": "Lutakko",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/suvi-terasniska-2",
+  "ticketUrl": "https://www.jelmu.net/event/suvi-terasniska-2",
+  "image": "https://www.jelmu.net/media/suvi-terasniska7350-edit_preview-300x300.jpg",
+  "description": "K18 · Ovet 19:00 · Keikka alkaa 21:00 · 29,00€ – 35,00€Hintaluokka: 29,00€ - 35,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
+  "sourceId": "live-is-life-ikina-in-thorns",
+  "title": "Live is Life: IKINÄ, In Thorns",
+  "start": "2027-03-13T21:00:00+02:00",
+  "allDay": false,
+  "venue": "Musta kynnys",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/live-is-life-ikina-in-thorns",
+  "ticketUrl": "https://www.jelmu.net/event/live-is-life-ikina-in-thorns",
+  "image": "https://www.jelmu.net/media/lutakko27_mustakynnys_ig_ikina-300x300.jpg",
+  "description": "K18 · Ovet 21:00 · 15,00€ – 20,00€Hintaluokka: 15,00€ - 20,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
   "sourceId": "vesterinen-yhtyeineen-paluu-lutakkoon-to",
   "title": "Vesterinen Yhtyeineen",
   "start": "2027-03-18T18:00:00+02:00",
@@ -609,6 +641,22 @@
  },
  {
   "source": "jelmu",
+  "sourceId": "live-is-life-keiju",
+  "title": "Live is Life: keiju",
+  "start": "2027-03-27T21:00:00+02:00",
+  "allDay": false,
+  "venue": "Musta kynnys",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/live-is-life-keiju",
+  "ticketUrl": "https://www.jelmu.net/event/live-is-life-keiju",
+  "image": "https://www.jelmu.net/media/lutakko27_mustakynnys_ig_keiju-300x300.jpg",
+  "description": "K18 · Ovet 21:00 · 15,00€ – 20,00€Hintaluokka: 15,00€ - 20,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
   "sourceId": "vesala",
   "title": "Vesala",
   "start": "2027-04-01T18:00:00+03:00",
@@ -619,6 +667,22 @@
   "ticketUrl": "https://www.jelmu.net/event/vesala",
   "image": "https://www.jelmu.net/media/vesala_promo_aaronsirainenfelixbardy_oct26_001_preview-300x300.jpg",
   "description": "K18 · Ovet 18:00 · Keikka alkaa 20:00 · 39,00€ – 49,00€Hintaluokka: 39,00€ - 49,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
+  "sourceId": "ursus-factory-555",
+  "title": "Ursus Factory 555",
+  "start": "2027-04-02T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Lutakko",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/ursus-factory-555",
+  "ticketUrl": "https://www.jelmu.net/event/ursus-factory-555",
+  "image": "https://www.jelmu.net/media/uf_3011269827-1_srgb-300x300.jpg",
+  "description": "K18 · Ovet 19:00 · Keikka alkaa 21:00 · 27,00€ – 35,00€Hintaluokka: 27,00€ - 35,00€",
   "categories": [
    "keikat"
   ]
