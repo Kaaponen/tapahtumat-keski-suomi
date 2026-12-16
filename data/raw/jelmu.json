@@ -369,6 +369,22 @@
  },
  {
   "source": "jelmu",
+  "sourceId": "live-is-life-antony-parviainen-trio-2",
+  "title": "Live is Life: Antony Parviainen Trio",
+  "start": "2027-02-20T21:00:00+02:00",
+  "allDay": false,
+  "venue": "Musta kynnys",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/live-is-life-antony-parviainen-trio-2",
+  "ticketUrl": "https://www.jelmu.net/event/live-is-life-antony-parviainen-trio-2",
+  "image": "https://www.jelmu.net/media/lutakko27_mustakynnys_ig_apt-300x300.jpg",
+  "description": "K18 · Ovet 21:00 · 15,00€ – 20,00€Hintaluokka: 15,00€ - 20,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
   "sourceId": "dynazty-se",
   "title": "Dynazty (SE)",
   "start": "2027-02-26T19:00:00+02:00",
