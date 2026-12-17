@@ -36,23 +36,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "23019",
-  "title": "Joululounas 2026",
-  "start": "2026-12-10",
-  "end": "2026-12-16",
-  "allDay": true,
-  "venue": "Peurunka – Ravintola",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/joululounas-2026/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/11/kansikuva-joulu.jpg",
-  "description": "Peurungan joululounas 2026 Peurungassa tarjoillaan tänäkin vuonna perinteistä joululounasta. Peurungan joululounas on ollut hyvin rakastettu, ja tarjoilemmekin sen useampana eri ajankohtana. Joululounaalla runsas alkupalapöytä, perinteiset itsetehdyt laatikot, meillä paistettu kinkku sekä tietysti jälkiruokavalikoima. Tarkempi menu alla. Hinta 29 € / hlö, lapset 4-12v. 12,50 € Joululounas tarjolla klo 11-14: TO 10.12. ja PE 11.12. MA 14.12., TI 15.12 ja KE 16.12. JOULULOUNAAN MENU Viher-versosalaattia ja karpalovinaigretteä MG Rosollia MG – punajuurikermaa LG Metsäsieni-vuolukermasalaattia LG…",
-  "categories": [
-   "Ruokatapahtuma"
-  ]
- },
- {
-  "source": "peurunka",
   "sourceId": "22685",
   "title": "Karaokeillat",
   "start": "2026-12-16",
@@ -65,24 +48,6 @@
   "image": "https://peurunka.fi/wp-content/uploads/2024/04/Apollo-karaoke-e1714463310796.jpg",
   "description": "Karaokeillat Pubissa keskiviikosta lauantaihin, tervetuloa! Karaokea ke-la klo 20.00 alkaen. Pidätämme oikeudet muutoksiin.",
   "categories": []
- },
- {
-  "source": "peurunka",
-  "sourceId": "23433",
-  "title": "Sauna + talvipulahdus",
-  "start": "2026-12-16T17:00:00+02:00",
-  "end": "2026-12-16T20:15:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Rantasauna",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/sauna-talvipulahdus-6/",
-  "ticketUrl": "https://shop.peurunka.fi/courses/category/1654/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/12/Peurunka-talvimaisemat9.jpg",
-  "description": "Sauna & Talvipulahdus – Tervetuloa rentoutumaan! Koe virkistävä sauna- ja avantoelämys ympäri talven. Talviuinnilla on monia hyvinvointivaikutuksia: kylmä vesi aktivoi hermostoa ja immuunijärjestelmää, edistää verenkiertoa ja voi auttaa kehoa sietämään kylmää paremmin. Sauna + talvipulahdus Sisältää rantasaunan käytön & mahdollisuuden pulahtaa järveen virkistäytymään. Varaa vuoro 🕔 keskiviikkoisin ja valittuina lauantaina klo 17–20.15 💶 8 € / kerta (1,5h) – jäsenille -20 % 🧖 Sekasauna, yhteiset pesutilat 💧 Avannon kohdalla matala veden syvyys ⚠️ Turvallisuus ennen kaikkea – avantoon ei yk…",
-  "categories": [
-   "Liikunta"
-  ]
  },
  {
   "source": "peurunka",
@@ -122,23 +87,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "17308",
-  "title": "Touhu & Temmellys",
-  "start": "2026-12-26",
-  "end": "2027-01-06",
-  "allDay": true,
-  "venue": "Peurunka – Peurunka Areena",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/touhu-temmellys-2/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/01/Lapst-Touhu-ja-temmellys.png",
-  "description": "Suuri leikkitila perheen pienimmille. Perheen pienimmille suunnattu Touhu ja Temmellys avoinna välipäivinä! Avoinna: Touhu&Temmellys avoinna hotellissa majoittuville 26.12.2026-6.1.2027 klo 12.00-18.00. Paikka: Peurunka Areena Pomppulinna Tasapainorata Värityskuvia Heittopiste Keppihevoset Lapset ovat vanhempien vastuulla, emme vastaa tapaturmista! Huomioithan myös pienet touhuajat: isompi väistää pienempää! Lapsia ei saa jättää yksin.",
-  "categories": [
-   "Perheille"
-  ]
- },
- {
-  "source": "peurunka",
   "sourceId": "22036",
   "title": "Lasten karaoke",
   "start": "2026-12-26",
@@ -168,6 +116,23 @@
   "description": "Savusauna, rantasauna & talvipulahdus Koe virkistävä, perinteinen sauna- ja avantoelämys — talviuinnilla on monia hyvinvointivaikutuksia: kylmä vesi aktivoi hermostoa ja immuunijärjestelmää, edistää verenkiertoa ja voi auttaa kehoa sietämään kylmää paremmin. Sisältää ranta- ja savusaunan käytön sekä mahdollisuuden käydä avannossa. 🕔 valittuina lauantaina klo 16–20.15 💶 15 € / 2 h, jäsenille –20 % 🧖 Sekasauna, yhteiset pesutilat, omat pukeutumistilat miehille ja naisille 💧 Avannon kohdalla matala veden syvyys ⚠️ Turvallisuus ennen kaikkea – avantoon ei yksin! Varaa vuoro! Huom! Keskiviikko…",
   "categories": [
    "Liikunta"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "17308",
+  "title": "Touhu & Temmellys",
+  "start": "2026-12-26",
+  "end": "2027-01-06",
+  "allDay": true,
+  "venue": "Peurunka – Peurunka Areena",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/touhu-temmellys-2/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/01/Lapst-Touhu-ja-temmellys.png",
+  "description": "Suuri leikkitila perheen pienimmille. Perheen pienimmille suunnattu Touhu ja Temmellys avoinna välipäivinä! Avoinna: Touhu&Temmellys avoinna hotellissa majoittuville 26.12.2026-6.1.2027 klo 12.00-18.00. Paikka: Peurunka Areena Pomppulinna Tasapainorata Värityskuvia Heittopiste Keppihevoset Lapset ovat vanhempien vastuulla, emme vastaa tapaturmista! Huomioithan myös pienet touhuajat: isompi väistää pienempää! Lapsia ei saa jättää yksin.",
+  "categories": [
+   "Perheille"
   ]
  },
  {
@@ -408,6 +373,23 @@
   "description": "TANSSIT PEURUNKA AREENALLA Keiski & ENO Tanssit Peurunka Areenalla to 11.3.2027 Ovet auki klo 19.00 Tanssit alkaa klo 20.00 Tanssit K18 Liput 25 € – osta liput täältä! Liput majoittuville 20 €.",
   "categories": [
    "Tanssit"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "24430",
+  "title": "Eini + XL5",
+  "start": "2027-03-13T20:30:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Peurunka Areena",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/eini-xl5/",
+  "ticketUrl": "https://events.liveto.io/events/eini-ja-xl5-1332027",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/12/Eini-XL54.jpg",
+  "description": "EINI + XL5 PEURUNKA AREENALLA LA 13.3.2027! Energiaa taloon! Peurunka Areenan valloittaa maaliskuun puolivälissä Eini ja XL5! LIPUT MYYNNISSÄ NYT! Liput Livetosta 32 € Osta liput täältä! Ovet auki 20.30 Showtime 21.00 Keikka on K18! BILEET JA KYLPYLÄYÖ! Jää yöksi! Etkoile ja jatkoile rauhassa, poreile kylpylässä ja rentoudu! Varaa majoitus, ja lisää kätevästi keikkaliput varaukselle lisäpalveluna. Huone- ja hintatyypistä riippuen myös kylpylän ja kuntosalien käyttö sekä aamiainen sisältyvät hintaan. Katso lisää peurunka.fi/kampanja/kylpylayo-ja-bileet/",
+  "categories": [
+   "Keikat"
   ]
  },
  {

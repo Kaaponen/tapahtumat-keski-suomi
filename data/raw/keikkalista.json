@@ -1,51 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/enja-kaari-ensisoitto-mika-leivo-trio-alakulttuuritalo-kramsu-2026-12-16",
-  "title": "Enja – Kaari (Ensisoitto) + Mika Leivo Trio",
-  "start": "2026-12-16",
-  "allDay": true,
-  "venue": "Alakulttuuritalo Kramsu",
-  "address": "Kramsunkatu 5, päärakennus, 40600 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/enja-kaari-ensisoitto-mika-leivo-trio-alakulttuuritalo-kramsu-2026-12-16",
-  "image": "https://www.ylakulttuuri.fi/wp-content/uploads/2026/11/2026-12-16-tapahtuma-2-768x512.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/j-s-bach-jouluoratorio-bwv-248-kantaatit-i-iii-kam-taulumaen-kirkko-2026-12-16",
-  "title": "J.S.BACH Jouluoratorio BWV 248, kantaatit I-III - Kamarikuoro Valo & solistit & Oratorio-orkesteri, kapellimestari Erle Kont-Vilson",
-  "start": "2026-12-16T18:00:00+03:00",
-  "allDay": false,
-  "venue": "Taulumäen kirkko",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/j-s-bach-jouluoratorio-bwv-248-kantaatit-i-iii-kam-taulumaen-kirkko-2026-12-16",
-  "ticketUrl": "https://www.tiketti.fi/j-s-bach-jouluoratorio-bwv-248-kantaatit-i-iii-taulumaen-lippuja/122291",
-  "image": "https://www.tiketti.fi/kuvat/EV122291_7_768x470_JSBACH_Jouluoratoriooikeakoko.jpg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/keskiviikkojamit-ravintola-poppari-2026-12-16",
-  "title": "Keskiviikkojamit",
-  "start": "2026-12-16T19:00:00+03:00",
-  "allDay": false,
-  "venue": "Poppari",
-  "address": "Puistokatu 2-4",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/keskiviikkojamit-ravintola-poppari-2026-12-16",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/cledos-dw-lutakko-2026-12-17",
   "title": "Cledos + Dw",
   "start": "2026-12-17T18:00:00+03:00",
@@ -447,6 +402,51 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/timetiistai-freetime-freetime-2026-12-29",
   "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/1_0XQfjW46J8e2tZjwPSVa?clientId=5574",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/viitasaurus-65v-taistelevat-viitasaaret-illu-band-ravintola-poppari-2026-12-30",
+  "title": "Viitasaurus 65v: Taistelevat Viitasaaret + ILLU-Band",
+  "start": "2026-12-30T21:00:00+03:00",
+  "allDay": false,
+  "venue": "Poppari",
+  "address": "Puistokatu 2-4",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/viitasaurus-65v-taistelevat-viitasaaret-illu-band-ravintola-poppari-2026-12-30",
+  "image": "http://ravintolapoppari.fi/wp-content/uploads/Illu-Band-Jukka-Viitasaari-kuva-Juha-Kuutti.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/highlights-london-2026-12-31",
+  "title": "Highlights",
+  "start": "2026-12-31",
+  "allDay": true,
+  "venue": "London",
+  "address": "Puistokatu 2, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/highlights-london-2026-12-31",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBamdXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--89320bcfc6c8c86f080c346c445c43dfcbbe7a37/logo-jyvaskyla-london.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/let-s-eppelin-70-s-show-ravintola-poppari-2026-12-31",
+  "title": "Let´s Eppelin/70´s Show",
+  "start": "2026-12-31T21:30:00+03:00",
+  "allDay": false,
+  "venue": "Poppari",
+  "address": "Puistokatu 2-4",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/let-s-eppelin-70-s-show-ravintola-poppari-2026-12-31",
+  "image": "http://ravintolapoppari.fi/wp-content/uploads/Eppelin-kooste-kuva-Ninni-Vuorkoski.jpg",
   "categories": [
    "keikat"
   ]

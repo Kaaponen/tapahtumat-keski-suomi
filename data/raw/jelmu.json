@@ -705,6 +705,22 @@
  },
  {
   "source": "jelmu",
+  "sourceId": "dj-ibusal-levyjulkkarirundi",
+  "title": "Live is Life: DJ Ibusal",
+  "start": "2027-04-03T21:00:00+03:00",
+  "allDay": false,
+  "venue": "Musta kynnys",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/dj-ibusal-levyjulkkarirundi",
+  "ticketUrl": "https://www.jelmu.net/event/dj-ibusal-levyjulkkarirundi",
+  "image": "https://www.jelmu.net/media/lutakko27_mustakynnys_ig_djibusal-300x300.jpg",
+  "description": "K18 · Ovet 21:00 · 18,00€ – 25,00€Hintaluokka: 18,00€ - 25,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
   "sourceId": "miljoonasade-sateentekijat-klubikiertue",
   "title": "Miljoonasade",
   "start": "2027-04-09T19:00:00+03:00",
