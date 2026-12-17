@@ -66,7 +66,7 @@
  {
   "source": "jelmu",
   "sourceId": "wasted-30v",
-  "title": "Wasted, Abduktio, Kaikki Turhat Haaveet, Nykypost",
+  "title": "Wasted, Abduktio, Nykypost, Kaikki Turhat Haaveet",
   "start": "2027-01-08T19:00:00+02:00",
   "allDay": false,
   "venue": "Lutakko",
@@ -74,7 +74,7 @@
   "url": "https://www.jelmu.net/event/wasted-30v",
   "ticketUrl": "https://www.jelmu.net/event/wasted-30v",
   "image": "https://www.jelmu.net/media/wasted_lutakko2027_juliste_ig-300x300.jpeg",
-  "description": "K18 · Ovet 19:00 · 18,00€ – 25,00€Hintaluokka: 18,00€ - 25,00€",
+  "description": "K18 · Ovet 19:00 · Keikka alkaa 22:30 · 18,00€ – 25,00€Hintaluokka: 18,00€ - 25,00€",
   "categories": [
    "keikat"
   ]
@@ -769,6 +769,22 @@
  },
  {
   "source": "jelmu",
+  "sourceId": "havukruunu-surujen-suomi-tour-2027",
+  "title": "Havukruunu, Cryptic Hatred",
+  "start": "2027-04-16T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Lutakko",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/havukruunu-surujen-suomi-tour-2027",
+  "ticketUrl": "https://www.jelmu.net/event/havukruunu-surujen-suomi-tour-2027",
+  "image": "https://www.jelmu.net/media/jkl-havukruunu-surujen-suomi-2027-300x300.jpg",
+  "description": "K18 · Ovet 19:00 · Keikka alkaa 21:00 · 19,00€ – 27,00€Hintaluokka: 19,00€ - 27,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
   "sourceId": "sliki",
   "title": "Sliki",
   "start": "2027-04-17T19:00:00+03:00",
@@ -843,6 +859,22 @@
   "ticketUrl": "https://www.jelmu.net/event/lytta-tohtori-getto",
   "image": "https://www.jelmu.net/media/ltg-10-300x300.jpg",
   "description": "S · Ovet 19:00 · Keikka alkaa 21:00 · 24,00€ – 30,00€Hintaluokka: 24,00€ - 30,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
+  "sourceId": "business-city-10-v-special-yks-yo-jykylas",
+  "title": "BUSINESS CITY 10 V SPECIAL: YKS YÖ JYKYLÄS",
+  "start": "2027-05-07T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Lutakko",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/business-city-10-v-special-yks-yo-jykylas",
+  "ticketUrl": "https://www.jelmu.net/event/business-city-10-v-special-yks-yo-jykylas",
+  "image": "https://www.jelmu.net/media/pidatys-event-300x300.jpg",
+  "description": "K18 · Ovet 19:00 · Keikka alkaa 19:00 · 20,00€ – 27,00€Hintaluokka: 20,00€ - 27,00€",
   "categories": [
    "keikat"
   ]
