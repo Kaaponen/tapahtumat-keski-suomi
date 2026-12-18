@@ -1,21 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/cledos-dw-lutakko-2026-12-17",
-  "title": "Cledos + Dw",
-  "start": "2026-12-17T18:00:00+03:00",
-  "allDay": false,
-  "venue": "Tanssisali Lutakko",
-  "address": "Lutakonaukio 3",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/cledos-dw-lutakko-2026-12-17",
-  "image": "https://www.jelmu.net/media/promo-still-2-2_preview-300x300.jpg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/revolution-iholla-left-18-12-2026-revolution-2026-12-18",
   "title": "Revolution Iholla: LEFT 18.12.2026",
   "start": "2026-12-18",
@@ -447,6 +432,21 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/let-s-eppelin-70-s-show-ravintola-poppari-2026-12-31",
   "image": "http://ravintolapoppari.fi/wp-content/uploads/Eppelin-kooste-kuva-Ninni-Vuorkoski.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/musaklubi-ravintola-poppari-2027-01-01",
+  "title": "Musaklubi",
+  "start": "2027-01-01T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Poppari",
+  "address": "Puistokatu 2-4",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/musaklubi-ravintola-poppari-2027-01-01",
+  "image": "http://ravintolapoppari.fi/wp-content/uploads/popparielvis-3.jpg",
   "categories": [
    "keikat"
   ]
