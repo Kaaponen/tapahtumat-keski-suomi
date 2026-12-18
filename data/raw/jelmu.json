@@ -369,6 +369,22 @@
  },
  {
   "source": "jelmu",
+  "sourceId": "risto-muuan-mies",
+  "title": "Risto, Muuan Mies",
+  "start": "2027-02-24T18:00:00+02:00",
+  "allDay": false,
+  "venue": "Lutakko",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/risto-muuan-mies",
+  "ticketUrl": "https://www.jelmu.net/event/risto-muuan-mies",
+  "image": "https://www.jelmu.net/media/lutakko27_ristomuuanmies_ig-300x300.jpg",
+  "description": "K18 · Ovet 18:00 · 10,00€ – 20,00€Hintaluokka: 10,00€ - 20,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
   "sourceId": "dynazty-se",
   "title": "Dynazty (SE)",
   "start": "2027-02-26T19:00:00+02:00",
@@ -699,6 +715,22 @@
   "ticketUrl": "https://www.jelmu.net/event/dj-ibusal-levyjulkkarirundi",
   "image": "https://www.jelmu.net/media/lutakko27_mustakynnys_ig_djibusal-300x300.jpg",
   "description": "K18 · Ovet 21:00 · 18,00€ – 25,00€Hintaluokka: 18,00€ - 25,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
+  "sourceId": "king-king",
+  "title": "King King (Sco)",
+  "start": "2027-04-08T18:00:00+03:00",
+  "allDay": false,
+  "venue": "Lutakko",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/king-king",
+  "ticketUrl": "https://www.jelmu.net/event/king-king",
+  "image": "https://www.jelmu.net/media/king_king_2-300x300.jpg",
+  "description": "K18 · Ovet 18:00 · Keikka alkaa 20:00 · 27,00€ – 35,00€Hintaluokka: 27,00€ - 35,00€",
   "categories": [
    "keikat"
   ]
