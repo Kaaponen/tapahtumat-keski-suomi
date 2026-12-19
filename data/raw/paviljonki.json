@@ -1,23 +1,6 @@
 [
  {
   "source": "paviljonki",
-  "sourceId": "https://www.paviljonki.fi/tapahtuma/paviljongin-joululounas/",
-  "title": "Paviljongin joululounas",
-  "start": "2026-12-18T11:00:00+02:00",
-  "allDay": false,
-  "venue": "Paviljonki – Ravintola 3",
-  "address": "Lutakonaukio 12",
-  "city": "Jyväskylä",
-  "url": "https://www.paviljonki.fi/tapahtuma/paviljongin-joululounas/",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/paviljongin-joululounas-vaaka-640x640.jpg",
-  "description": "Tervetuloa Paviljongin tunnelmalliselle joululounaalle! Joululounas on katettu Paviljongin pääravintolaan, tunnelmalliseen Ravintola 3:en perjantaina 18.12.2026. Paviljongin joululounaan kattaus on täynnä joulun parhaita makuja. Tule nauttimaan yhdessä ystävien kanssa tai vaikka viettämään yrityksesi joululounasta viihtyisään ravintolaamme! Joululounas 42,50 € / hlö. Ryhmien varaukset: myyntipalvelu.paviljonki@restel.fi tai 020 799 4084 (ma-pe klo 9-15 välisenä aikana). Tervetuloa! Menu Talon leipävalikoima L Talon levite L, G Vihersalaattia ja karpalovinegrette L, G Paviljongin rosolli L Paa…",
-  "categories": [
-   "Muut tapahtumat",
-   "Pikkujoulut"
-  ]
- },
- {
-  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/hyvaa-joulua-iltan-joulukiertue/",
   "title": "Hyvää joulua – Iltan joulukiertue",
   "start": "2026-12-19T18:00:00+02:00",
