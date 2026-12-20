@@ -1,128 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/surukivi-kollektiivi-esittaa-spectres-over-kramsu--alakulttuuritalo-kramsu-2026-12-19",
-  "title": "Surukivi Kollektiivi esittää: Spectres Over Kramsu II",
-  "start": "2026-12-19",
-  "allDay": true,
-  "venue": "Alakulttuuritalo Kramsu",
-  "address": "Kramsunkatu 5, päärakennus, 40600 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/surukivi-kollektiivi-esittaa-spectres-over-kramsu--alakulttuuritalo-kramsu-2026-12-19",
-  "image": "https://www.ylakulttuuri.fi/wp-content/uploads/2026/12/2026-12-19-tapahtuma-768x1086.jpg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/d-t-m-plays-pantera-verenkoira-rockneck-jyvaskyla-2026-12-19",
-  "title": "D.T.M. Plays Pantera / Verenkoira",
-  "start": "2026-12-19",
-  "allDay": true,
-  "venue": "RockNeck Jyväskylä",
-  "address": "Asemakatu 7 (Forum), 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/d-t-m-plays-pantera-verenkoira-rockneck-jyvaskyla-2026-12-19",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/hyvaa-joulua-iltan-joulukiertue-paviljonki-jyvaskyla-2026-12-19",
-  "title": "Hyvää joulua – Iltan joulukiertue",
-  "start": "2026-12-19T18:00:00+03:00",
-  "allDay": false,
-  "venue": "Paviljonki Jyväskylä",
-  "address": "Lutakonaukio 12, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/hyvaa-joulua-iltan-joulukiertue-paviljonki-jyvaskyla-2026-12-19",
-  "ticketUrl": "https://www.lippu.fi/event/hyvaeae-joulua-iltan-joulukiertue-paviljonki-22153143/",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/ilta-1080x1080px.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/kohti-tahtea-kuokkalan-kirkko-2026-12-19",
-  "title": "Kohti tähteä",
-  "start": "2026-12-19T19:00:00+03:00",
-  "allDay": false,
-  "venue": "Kuokkalan kirkko",
-  "address": "Syöttäjänkatu 4, 40520 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/kohti-tahtea-kuokkalan-kirkko-2026-12-19",
-  "ticketUrl": "https://www.netticket.fi/kohti-tahtea",
-  "image": "https://www.netticket.fi/images/webkuvat/musica-26.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/stam1na-it-s-about-us-lutakko-2026-12-19",
-  "title": "Stam1na + It's About Us",
-  "start": "2026-12-19T19:00:00+03:00",
-  "allDay": false,
-  "venue": "Tanssisali Lutakko",
-  "address": "Lutakonaukio 3",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/stam1na-it-s-about-us-lutakko-2026-12-19",
-  "image": "https://www.jelmu.net/media/stam1na_dirtyyears_igfeed-2-300x300.jpg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/lauantain-jazzklubi-jazz-jkl-collective-feat-teemu-ravintola-poppari-2026-12-19",
-  "title": "Lauantain jazzklubi: Jazz Jkl Collective feat. Teemu Viinikainen",
-  "start": "2026-12-19T19:00:00+03:00",
-  "allDay": false,
-  "venue": "Poppari",
-  "address": "Puistokatu 2-4",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/lauantain-jazzklubi-jazz-jkl-collective-feat-teemu-ravintola-poppari-2026-12-19",
-  "image": "http://ravintolapoppari.fi/wp-content/uploads/viinikainen-jazz.png.jpeg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/anis-kiitu-vakiopaine-2026-12-19",
-  "title": "Anis Kiitu",
-  "start": "2026-12-19T19:00:00+03:00",
-  "allDay": false,
-  "venue": "Vakiopaine",
-  "address": "Kauppakatu 6, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/anis-kiitu-vakiopaine-2026-12-19",
-  "image": "https://i.scdn.co/image/ab6761610000e5ebfa466ce343bc266b4bc0410c",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/lentavat-kitarat-harry-s-jyvaskyla-2026-12-19",
-  "title": "Lentävät kitarat",
-  "start": "2026-12-19T23:00:00+03:00",
-  "allDay": false,
-  "venue": "Harry's Jyväskylä",
-  "address": "Kauppakatu 41, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/lentavat-kitarat-harry-s-jyvaskyla-2026-12-19",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa1FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--2b151ee1368eadbdc35bd1fa02a795102840f150/logo-jyvaskyla-harrys.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/jouluviikko-freetime-freetime-2026-12-21",
   "title": "Jouluviikko @ Freetime",
   "start": "2026-12-21",
@@ -443,6 +321,127 @@
   "url": "https://www.keikkalista.fi/keikat/suuri-soitinesittelykonsertti-villa-rana-2027-01-06",
   "ticketUrl": "https://events.liveto.io/events/suuri-soitinesittelykonsertti-2",
   "image": "https://storage.googleapis.com/liveto-api/uploads/event_images/07240564cb21064b505e8cc0569a82990187f0d5a166ea5fabb28e4ebd62757c.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/jyvaskyla-sinfonia-jazzinfonia-paviljonki-jyvaskyla-2027-01-06",
+  "title": "Jyväskylä Sinfonia: JAZZinfonia",
+  "start": "2027-01-06T15:00:00+03:00",
+  "allDay": false,
+  "venue": "Paviljonki Jyväskylä",
+  "address": "Lutakonaukio 12, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/jyvaskyla-sinfonia-jazzinfonia-paviljonki-jyvaskyla-2027-01-06",
+  "ticketUrl": "https://www.lippu.fi/event/jyvaskyla-sinfonia-jazzinfonia-paviljonki-22413110/",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/6.1.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/piehingin-prkl-audio-incognito-presidenttikuningas-rockneck-jyvaskyla-2027-01-08",
+  "title": "Piehingin PRKL / Audio Incognito / Presidenttikuningas",
+  "start": "2027-01-08",
+  "allDay": true,
+  "venue": "RockNeck Jyväskylä",
+  "address": "Asemakatu 7 (Forum), 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/piehingin-prkl-audio-incognito-presidenttikuningas-rockneck-jyvaskyla-2027-01-08",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/wasted-abduktio-kaikki-turhat-haaveet-nykypost-lutakko-2027-01-08",
+  "title": "Wasted Abduktio Kaikki Turhat Haaveet Nykypost",
+  "start": "2027-01-08T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Tanssisali Lutakko",
+  "address": "Lutakonaukio 3",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/wasted-abduktio-kaikki-turhat-haaveet-nykypost-lutakko-2027-01-08",
+  "image": "https://www.jelmu.net/media/wasted_lutakko2027_juliste_ig-300x300.jpeg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/vajav-teresia-von-storm-art-deco-rockneck-jyvaskyla-2027-01-09",
+  "title": "VAJAV / Teresia von Storm / Art Deco",
+  "start": "2027-01-09",
+  "allDay": true,
+  "venue": "RockNeck Jyväskylä",
+  "address": "Asemakatu 7 (Forum), 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/vajav-teresia-von-storm-art-deco-rockneck-jyvaskyla-2027-01-09",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/erja-lyytinen-lutakko-2027-01-09",
+  "title": "Erja Lyytinen",
+  "start": "2027-01-09T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Tanssisali Lutakko",
+  "address": "Lutakonaukio 3",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/erja-lyytinen-lutakko-2027-01-09",
+  "image": "https://www.jelmu.net/media/tayskoko-1-of-1-300x300.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/dark-side-of-time-pink-floyd-tribuutti-ravintola-poppari-2027-01-09",
+  "title": "Dark Side of Time – Pink Floyd -tribuutti",
+  "start": "2027-01-09T21:00:00+03:00",
+  "allDay": false,
+  "venue": "Poppari",
+  "address": "Puistokatu 2-4",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/dark-side-of-time-pink-floyd-tribuutti-ravintola-poppari-2027-01-09",
+  "image": "http://ravintolapoppari.fi/wp-content/uploads/DSOT-WEB-mainos1.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/unnamed-feeling-virvatuli-rockneck-jyvaskyla-2027-01-10",
+  "title": "Unnamed Feeling / Virvatuli",
+  "start": "2027-01-10",
+  "allDay": true,
+  "venue": "RockNeck Jyväskylä",
+  "address": "Asemakatu 7 (Forum), 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/unnamed-feeling-virvatuli-rockneck-jyvaskyla-2027-01-10",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/the-throwing-rocks-frey-xen-t-negaatio-rockneck-jyvaskyla-2027-01-14",
+  "title": "The Throwing Rocks / Frey Xenét / Negaatio",
+  "start": "2027-01-14",
+  "allDay": true,
+  "venue": "RockNeck Jyväskylä",
+  "address": "Asemakatu 7 (Forum), 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/the-throwing-rocks-frey-xen-t-negaatio-rockneck-jyvaskyla-2027-01-14",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
   "categories": [
    "keikat"
   ]

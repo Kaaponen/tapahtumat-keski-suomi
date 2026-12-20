@@ -1,24 +1,6 @@
 [
  {
   "source": "paviljonki",
-  "sourceId": "https://www.paviljonki.fi/tapahtuma/hyvaa-joulua-iltan-joulukiertue/",
-  "title": "Hyvää joulua – Iltan joulukiertue",
-  "start": "2026-12-19T18:00:00+02:00",
-  "end": "2026-12-19T17:15:00.000Z",
-  "allDay": false,
-  "venue": "Paviljonki – Encore-sali",
-  "address": "Lutakonaukio 12",
-  "city": "Jyväskylä",
-  "url": "https://www.paviljonki.fi/tapahtuma/hyvaa-joulua-iltan-joulukiertue/",
-  "ticketUrl": "https://www.lippu.fi/event/hyvaeae-joulua-iltan-joulukiertue-paviljonki-22153143/",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/ilta-1080x1080px-640x640.png",
-  "description": "Hyvää joulua – Iltan joulukiertue Iltan rakastettu joulukonserttikiertue tulee jälleen! Maamme eturivin artisteihin kuuluva valovoimainen Ilta lähtee kattavalle joulukiertueelle. Vuosi toisensa jälkeen konserttisaleja ja kirkkoja loppuunmyyvä Ilta esittää joulukonsertit upean jousitrion kanssa kolmessatoista kaupungissa. Kohta on taas se aika jättää arkihuolet taakse ja astua ihmeelliseen aikaan. “Sä oot sydämellisesti tervetullut mun joulukonserttiin, tuu mukaan laskeutumaan jouluun yhdessä <3” Luvassa on versioita perinteisistä ja uudemmista joululauluista esitettynä jousitrion kanssa.” Ilt…",
-  "categories": [
-   "Konsertit"
-  ]
- },
- {
-  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/pahkinansarkija-by-the-british-festival-ballet/",
   "title": "Pähkinänsärkijä by the British Festival Ballet",
   "start": "2026-12-20T19:00:00+02:00",
