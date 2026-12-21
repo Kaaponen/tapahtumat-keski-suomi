@@ -1,24 +1,6 @@
 [
  {
   "source": "paviljonki",
-  "sourceId": "https://www.paviljonki.fi/tapahtuma/pahkinansarkija-by-the-british-festival-ballet/",
-  "title": "Pähkinänsärkijä by the British Festival Ballet",
-  "start": "2026-12-20T19:00:00+02:00",
-  "end": "2026-12-20T19:00:00.000Z",
-  "allDay": false,
-  "venue": "Paviljonki – Encore-sali",
-  "address": "Lutakonaukio 12",
-  "city": "Jyväskylä",
-  "url": "https://www.paviljonki.fi/tapahtuma/pahkinansarkija-by-the-british-festival-ballet/",
-  "ticketUrl": "https://www.lippu.fi/event/name-21581135",
-  "image": "https://www.paviljonki.fi/wp-content/uploads/nc-fi-bfb-ticketing-all-sizes_nc-fi-1080-x-1080-640x640.jpg",
-  "description": "Pähkinänsärkijä by the British Festival Ballet Astukaa Pähkinänsärkijän taianomaiseen maailmaan, jonka esittää British Festival Ballet. Tämä rakastettu klassikko palaa hienostuneena ja visuaalisesti näyttävänä tuotantona. Kansainvälinen tanssijakaarti tunnetaan teknisestä huippuosaamisestaan ja ilmeikkäästä esiintymisestään. Jouluaattona nuori Clara saa pähkinänsärkijänuken. Yön laskeutuessa lelu herää eloon ja vie hänet ihmeiden maailmaan: eeppinen taistelu Hiirikuningasta vastaan, lumisade ja matka lumottuun valtakuntaan, jossa Kukkien valssi ja muut kuuluisat tanssit heräävät eloon. Tšaiko…",
-  "categories": [
-   "Muu viihde"
-  ]
- },
- {
-  "source": "paviljonki",
   "sourceId": "https://www.paviljonki.fi/tapahtuma/club-for-five-jouluna-2026/",
   "title": "CLUB FOR FIVE: JOULUNA 2026",
   "start": "2026-12-21T19:00:00+02:00",
@@ -1181,6 +1163,24 @@
   "description": "JOUTSENLAMPI BRITISH FESTIVAL BALLET esittää: ”JOUTSENLAMPI”: Suurenmoinen ja unohtumaton versio tästä legendaarisesta baletista. British Festival Balletin Joutsenlampi on paljon muutakin kuin tanssiesitys; se on näyttävä ja häikäisevä versio, joka ilahduttaa niin klassisen baletin puristeja kuin aloittelevia katsojia. Tanssijoiden esityksen rikkeettömän laadun ja erinomaisen taiteellisen ohjauksen ansiosta tämä mestariteos herää henkiin häkellyttävän kauniissa muodossa. Tämä on ennennäkemätön tilaisuus löytää tai nähdä uudelleen tämä legendaarinen baletti moitteettoman laadukkaassa esitykses…",
   "categories": [
    "Muu viihde"
+  ]
+ },
+ {
+  "source": "paviljonki",
+  "sourceId": "https://www.paviljonki.fi/tapahtuma/eini-mun-vuodet-50v-juhlakonsertti/",
+  "title": "EINI MUN VUODET 50V JUHLAKONSERTTI",
+  "start": "2027-10-22T19:00:00+03:00",
+  "end": "2027-10-22T18:00:00.000Z",
+  "allDay": false,
+  "venue": "Paviljonki – Encore-sali",
+  "address": "Lutakonaukio 12",
+  "city": "Jyväskylä",
+  "url": "https://www.paviljonki.fi/tapahtuma/eini-mun-vuodet-50v-juhlakonsertti/",
+  "ticketUrl": "https://www.lippu.fi/event/eini-mun-vuodet-juhlakonsertti-paviljonki-22549785/ ",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/eini_munvuodet_lippu.fi-1080x1080-1-640x640.jpg",
+  "description": "EINI MUN VUODET 50V JUHLAKONSERTTI Jo kuudella vuosikymmenellä suomalaisia viihdyttänyt discokuningatar Eini viettää ensi vuonna 50-vuotistaiteilijajuhlaansa. Tätä upeaa ja Suomessa harvinaista merkkipaalua juhlistava Mun Vuodet-konserttikiertue saapuu Paviljonkiin lokakuussa. Mun vuodet -juhlakiertueella on luvassa suuria tunteita, säihkettä ja vastustamatonta energiaa, kun Eini valloittaa Suomen konserttisalit upean vahvistetun juhlabändinsä kanssa. Kiertue kokoaa yhteen Einin rakastetuimmat kappaleet, tuoreimmat hitit sekä huikeat tarinat ja vuosikymmenten varrelta. ”Siitä on tosiaankin 50…",
+  "categories": [
+   "Konsertit"
   ]
  },
  {
