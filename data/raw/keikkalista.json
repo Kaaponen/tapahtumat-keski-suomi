@@ -1,51 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/jouluviikko-freetime-freetime-2026-12-21",
-  "title": "Jouluviikko @ Freetime",
-  "start": "2026-12-21",
-  "allDay": true,
-  "venue": "Freetime",
-  "address": "Kauppakatu 30, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/jouluviikko-freetime-freetime-2026-12-21",
-  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/BCHyOd7-K1A8GrJBd1YvC5?clientId=5574",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/waltteri-torikan-joulu-taulumaen-kirkko-2026-12-21",
-  "title": "Waltteri Torikan Joulu",
-  "start": "2026-12-21T18:00:00+03:00",
-  "allDay": false,
-  "venue": "Taulumäen kirkko",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/waltteri-torikan-joulu-taulumaen-kirkko-2026-12-21",
-  "ticketUrl": "https://www.tiketti.fi/waltteri-torikan-joulu-taulumaen-kirkko-jyvaskyla-lippuja/117874",
-  "image": "https://www.tiketti.fi/kuvat/EV117874_7_768x470_Waltteri_Torikanjoulu768x470px.jpg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/freedom-street-all-stars-ravintola-poppari-2026-12-21",
-  "title": "Freedom Street All Stars",
-  "start": "2026-12-21T19:00:00+03:00",
-  "allDay": false,
-  "venue": "Poppari",
-  "address": "Puistokatu 2-4",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/freedom-street-all-stars-ravintola-poppari-2026-12-21",
-  "image": "http://ravintolapoppari.fi/wp-content/uploads/Big-Swinging-Christmas-w.-Freedom-Street-All-Stars.jpg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/timetiistai-freetime-freetime-2026-12-22",
   "title": "TimeTiistai @Freetime",
   "start": "2026-12-22",
@@ -442,6 +397,52 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/the-throwing-rocks-frey-xen-t-negaatio-rockneck-jyvaskyla-2027-01-14",
   "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/jyvaskyla-sinfonia-buoasera-ilta-italiassa-paviljonki-jyvaskyla-2027-01-14",
+  "title": "Jyväskylä Sinfonia: Buoasera – Ilta italiassa",
+  "start": "2027-01-14T18:00:00+03:00",
+  "allDay": false,
+  "venue": "Paviljonki Jyväskylä",
+  "address": "Lutakonaukio 12, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/jyvaskyla-sinfonia-buoasera-ilta-italiassa-paviljonki-jyvaskyla-2027-01-14",
+  "ticketUrl": "https://www.lippu.fi/event/jyvaskyla-sinfonia-buonasera-ilta-italiassa-paviljonki-22413111/",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/14.1.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/never-obey-again-it-balance-breach-silence-the-ech-lutakko-2027-01-15",
+  "title": "Never Obey Again (IT) Balance Breach Silence The Echo",
+  "start": "2027-01-15T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Tanssisali Lutakko",
+  "address": "Lutakonaukio 3",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/never-obey-again-it-balance-breach-silence-the-ech-lutakko-2027-01-15",
+  "image": "https://www.jelmu.net/media/afterlight-lutakko_igpost-300x300.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/hamara-mma-x-paviljonki-viralliset-jatkot-london-2027-01-16",
+  "title": "Hamara MMA x Paviljonki viralliset jatkot",
+  "start": "2027-01-16",
+  "allDay": true,
+  "venue": "London",
+  "address": "Puistokatu 2, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/hamara-mma-x-paviljonki-viralliset-jatkot-london-2027-01-16",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBamdXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--89320bcfc6c8c86f080c346c445c43dfcbbe7a37/logo-jyvaskyla-london.png",
   "categories": [
    "keikat"
   ]
