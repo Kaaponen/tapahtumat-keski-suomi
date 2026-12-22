@@ -209,6 +209,22 @@
  },
  {
   "source": "jelmu",
+  "sourceId": "live-is-life-rotten-sound-tunkio-vanguardian",
+  "title": "Live is Life: Rotten Sound, Tunkio, Vanguardian",
+  "start": "2027-02-06T21:00:00+02:00",
+  "allDay": false,
+  "venue": "Musta kynnys",
+  "city": "Jyväskylä",
+  "url": "https://www.jelmu.net/event/live-is-life-rotten-sound-tunkio-vanguardian",
+  "ticketUrl": "https://www.jelmu.net/event/live-is-life-rotten-sound-tunkio-vanguardian",
+  "image": "https://www.jelmu.net/media/lutakko27_mustakynnys_ig_rottensound-300x300.jpg",
+  "description": "K18 · Ovet 21:00 · 15,00€ – 20,00€Hintaluokka: 15,00€ - 20,00€",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "jelmu",
   "sourceId": "drink-floyd-plays-pink-floyd",
   "title": "Drink Floyd plays Pink Floyd",
   "start": "2027-02-11T18:00:00+02:00",
