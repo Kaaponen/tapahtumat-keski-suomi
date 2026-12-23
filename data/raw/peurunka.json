@@ -54,18 +54,20 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "22036",
-  "title": "Lasten karaoke",
+  "sourceId": "17308",
+  "title": "Touhu & Temmellys",
   "start": "2026-12-26",
-  "end": "2027-01-09",
+  "end": "2027-01-06",
   "allDay": true,
-  "venue": "Peurunka – Pub",
+  "venue": "Peurunka – Peurunka Areena",
   "address": "Peurungantie 85",
   "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/lasten-karaoke-2/",
-  "image": "https://peurunka.fi/wp-content/uploads/2026/07/Lasten-karaoke-peurunka.jpg",
-  "description": "Tervetuloa laulamaan suosikkilaulujasi! Lasten Happy hour klo 18.00-19.00.",
-  "categories": []
+  "url": "https://peurunka.fi/kaikki-tapahtumat/touhu-temmellys-2/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/01/Lapst-Touhu-ja-temmellys.png",
+  "description": "Suuri leikkitila perheen pienimmille. Perheen pienimmille suunnattu Touhu ja Temmellys avoinna välipäivinä! Avoinna: Touhu&Temmellys avoinna hotellissa majoittuville 26.12.2026-6.1.2027 klo 12.00-18.00. Paikka: Peurunka Areena Pomppulinna Tasapainorata Värityskuvia Heittopiste Keppihevoset Lapset ovat vanhempien vastuulla, emme vastaa tapaturmista! Huomioithan myös pienet touhuajat: isompi väistää pienempää! Lapsia ei saa jättää yksin.",
+  "categories": [
+   "Perheille"
+  ]
  },
  {
   "source": "peurunka",
@@ -87,20 +89,18 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "17308",
-  "title": "Touhu & Temmellys",
+  "sourceId": "22036",
+  "title": "Lasten karaoke",
   "start": "2026-12-26",
-  "end": "2027-01-06",
+  "end": "2027-01-09",
   "allDay": true,
-  "venue": "Peurunka – Peurunka Areena",
+  "venue": "Peurunka – Pub",
   "address": "Peurungantie 85",
   "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/touhu-temmellys-2/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/01/Lapst-Touhu-ja-temmellys.png",
-  "description": "Suuri leikkitila perheen pienimmille. Perheen pienimmille suunnattu Touhu ja Temmellys avoinna välipäivinä! Avoinna: Touhu&Temmellys avoinna hotellissa majoittuville 26.12.2026-6.1.2027 klo 12.00-18.00. Paikka: Peurunka Areena Pomppulinna Tasapainorata Värityskuvia Heittopiste Keppihevoset Lapset ovat vanhempien vastuulla, emme vastaa tapaturmista! Huomioithan myös pienet touhuajat: isompi väistää pienempää! Lapsia ei saa jättää yksin.",
-  "categories": [
-   "Perheille"
-  ]
+  "url": "https://peurunka.fi/kaikki-tapahtumat/lasten-karaoke-2/",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/07/Lasten-karaoke-peurunka.jpg",
+  "description": "Tervetuloa laulamaan suosikkilaulujasi! Lasten Happy hour klo 18.00-19.00.",
+  "categories": []
  },
  {
   "source": "peurunka",
@@ -149,20 +149,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "17601",
-  "title": "Joogaloma – Wellness&Weekend",
-  "start": "2027-01-22",
-  "end": "2027-01-24",
-  "allDay": true,
-  "venue": "Peurunka",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/joogaloma-wellnessweekend/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Joogaviikonloppu-Peurunka.jpg",
-  "categories": []
- },
- {
-  "source": "peurunka",
   "sourceId": "23981",
   "title": "Niina Laitisen Neuleretriitti",
   "start": "2027-01-22",
@@ -174,6 +160,20 @@
   "url": "https://peurunka.fi/kaikki-tapahtumat/niina-laitisen-neuleretriitti/",
   "image": "https://peurunka.fi/wp-content/uploads/2026/11/Neuleretriitti-NiinaLaitinen-Peurunka4.jpg",
   "description": "Tapahtumasivuille tästä",
+  "categories": []
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "17601",
+  "title": "Joogaloma – Wellness&Weekend",
+  "start": "2027-01-22",
+  "end": "2027-01-24",
+  "allDay": true,
+  "venue": "Peurunka",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/joogaloma-wellnessweekend/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Joogaviikonloppu-Peurunka.jpg",
   "categories": []
  },
  {
@@ -310,6 +310,57 @@
  },
  {
   "source": "peurunka",
+  "sourceId": "22033",
+  "title": "Lasten karaoke ja happy hour",
+  "start": "2027-02-22",
+  "end": "2027-03-12",
+  "allDay": true,
+  "venue": "Peurunka – Pub",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/lasten-karaoke/",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/07/Lasten-karaoke-peurunka.jpg",
+  "description": "Tervetuloa laulamaan suosikkilaulujasi! Pubissa, hotellin aulassa suosittu lasten karaoke ja Happy hour -tarjoukset aina maanantaisin, keskiviikkoisin ja perjantaisin! Viikko 8: Ma 22.2., Ke 24.2. ja Pe 26.2. Viikko 9: Ma 1.3., Ke 3.3. ja Pe 5.3. Viikko 10: Ma 8.3., ke 10.3. ja Pe 12.3.",
+  "categories": [
+   "Perheille"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "24702",
+  "title": "Koko perheen Bingo",
+  "start": "2027-02-23",
+  "end": "2027-03-11",
+  "allDay": true,
+  "venue": "Peurunka – Pub",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/koko-perheen-bingo/",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/12/BIngo.jpg",
+  "description": "Suosittu koko perheen bingo hotellin aulan Pubissa. Tule pelaamaan ja voita pieniä palkintoja! Viikko 8: Ti 23.2., To 25.2. ja La 27.2. Viikko 9: Ti 2.3., To 4.3. ja La 6.3. Viikko 10: Ti 9.3., To 11.3.",
+  "categories": [
+   "Perheille"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "11235",
+  "title": "Touhu & Temmellys talvilomaviikoilla",
+  "start": "2027-02-23",
+  "end": "2027-03-12",
+  "allDay": true,
+  "venue": "Peurunka – Voimistelusali",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/touhu-temmellys/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/01/Lapst-Touhu-ja-temmellys.png",
+  "description": "Suuri leikkitila perheen pienimmille. Perheen pienimmille suunnattu Touhu ja Temmellys avoinna talvilomaviikoilla! Pomppulinna Aktiviteetteja Pallopelejä Keppihevos-areena Lapset touhuavat aina vanhempien vastuulla. Jätäthän tilan siistiin kuntoon! Huomioithan myös pienet touhuajat: isompi väistää pienempää! Muutokset mahdollisia.",
+  "categories": [
+   "Perheille"
+  ]
+ },
+ {
+  "source": "peurunka",
   "sourceId": "22019",
   "title": "Pirttijoki",
   "start": "2027-03-06T21:00:00+02:00",
@@ -391,6 +442,23 @@
   "description": "PORTION BOYS PEURUNKA AREENALLA 25.3.2027! Maaliskuussa laitetaan bileet pystyyn, kun Portion Boys saapuu Peurunkaan! LIPUT MYYNNISSÄ NYT! Liput Livetosta 32 € 29 € S-Etukortilla Lippuhinta on S-ryhmän asiakasomistajille. Varauduthan näyttämään S-Etukorttisi lipuntarkastuksessa. Ei kerrytä bonusta. Osta liput täältä! Ovet auki 21.00 Showtime 22.00 Keikka on K18! BILEET JA KYLPYLÄYÖ! Jää yöksi! Etkoile ja jatkoile rauhassa, poreile kylpylässä ja rentoudu! Varaa majoitus, ja lisää kätevästi keikkaliput varaukselle lisäpalveluna. Huone- ja hintatyypistä riippuen myös kylpylän ja kuntosalien käyt…",
   "categories": [
    "Keikat"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "24697",
+  "title": "Touhu & Temmellys Pääsiäisenä",
+  "start": "2027-03-26",
+  "end": "2027-03-29",
+  "allDay": true,
+  "venue": "Peurunka – Voimistelusali",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/touhu-temmellys-paasiaisena/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/01/Lapst-Touhu-ja-temmellys.png",
+  "description": "Suuri leikkitila perheen pienimmille. Perheen pienimmille suunnattu Touhu ja Temmellys avoinna pääsiäisenä! Hotellissa majoittuville sisältyy majoituksen hintaan. Paikka: Peurunka Areena Pomppulinna Tasapainorata Keppihevosia Aktiviteetteja Lapset ovat vanhempien vastuulla, emme vastaa tapaturmista! Huomioithan myös pienet touhuajat: isompi väistää pienempää! Lapsia ei saa jättää yksin. Jätäthän tilan siistiin kuntoon.",
+  "categories": [
+   "Perheille"
   ]
  },
  {

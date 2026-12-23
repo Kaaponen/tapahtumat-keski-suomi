@@ -1,21 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/timetiistai-freetime-freetime-2026-12-22",
-  "title": "TimeTiistai @Freetime",
-  "start": "2026-12-22",
-  "allDay": true,
-  "venue": "Freetime",
-  "address": "Kauppakatu 30, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/timetiistai-freetime-freetime-2026-12-22",
-  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/6TCM6AwBKdCAwNGpb94z87?clientId=5574",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/joulupaiva-club-escape-2026-12-25",
   "title": "Joulupäivä",
   "start": "2026-12-25",
@@ -443,6 +428,21 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/hamara-mma-x-paviljonki-viralliset-jatkot-london-2027-01-16",
   "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBamdXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--89320bcfc6c8c86f080c346c445c43dfcbbe7a37/logo-jyvaskyla-london.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/pyhiinvaeltajat-plays-cmx-rockneck-jyvaskyla-2027-01-16",
+  "title": "Pyhiinvaeltajat plays CMX",
+  "start": "2027-01-16",
+  "allDay": true,
+  "venue": "RockNeck Jyväskylä",
+  "address": "Asemakatu 7 (Forum), 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/pyhiinvaeltajat-plays-cmx-rockneck-jyvaskyla-2027-01-16",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
   "categories": [
    "keikat"
   ]
