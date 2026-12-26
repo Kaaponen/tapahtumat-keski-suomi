@@ -1,50 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/joulupaiva-club-escape-2026-12-25",
-  "title": "Joulupäivä",
-  "start": "2026-12-25",
-  "allDay": true,
-  "venue": "Club Escape",
-  "address": "Kauppakatu 32, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/joulupaiva-club-escape-2026-12-25",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/joulupaivan-disco-karaoke-london-2026-12-25",
-  "title": "Joulupäivän disco & karaoke",
-  "start": "2026-12-25",
-  "allDay": true,
-  "venue": "London",
-  "address": "Puistokatu 2, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/joulupaivan-disco-karaoke-london-2026-12-25",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBamdXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--89320bcfc6c8c86f080c346c445c43dfcbbe7a37/logo-jyvaskyla-london.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/duo-tornado-rockneck-jyvaskyla-2026-12-25",
-  "title": "Duo Tornado",
-  "start": "2026-12-25",
-  "allDay": true,
-  "venue": "RockNeck Jyväskylä",
-  "address": "Asemakatu 7 (Forum), 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/duo-tornado-rockneck-jyvaskyla-2026-12-25",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/tapsan-tanssit-freetime-freetime-2026-12-26",
   "title": "Tapsan tanssit @ Freetime",
   "start": "2026-12-26",
@@ -442,6 +398,51 @@
   "address": "Asemakatu 7 (Forum), 40100 Jyväskylä",
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/pyhiinvaeltajat-plays-cmx-rockneck-jyvaskyla-2027-01-16",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/are-kriso-eevil-stoo-stepa-lutakko-2027-01-16",
+  "title": "Are & Kriso Eevil Stöö Stepa",
+  "start": "2027-01-16T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Tanssisali Lutakko",
+  "address": "Lutakonaukio 3",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/are-kriso-eevil-stoo-stepa-lutakko-2027-01-16",
+  "image": "https://www.jelmu.net/media/lutakko27_arekrisostoostepa_ig-300x300.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/jazz-jkl-live-ravintola-poppari-2027-01-16",
+  "title": "Jazz Jkl Live",
+  "start": "2027-01-16T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Poppari",
+  "address": "Puistokatu 2-4",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/jazz-jkl-live-ravintola-poppari-2027-01-16",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/bad-apples-plays-guns-n-roses-rockneck-jyvaskyla-2027-01-22",
+  "title": "Bad Apples plays Guns N’ Roses",
+  "start": "2027-01-22",
+  "allDay": true,
+  "venue": "RockNeck Jyväskylä",
+  "address": "Asemakatu 7 (Forum), 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/bad-apples-plays-guns-n-roses-rockneck-jyvaskyla-2027-01-22",
   "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
   "categories": [
    "keikat"
