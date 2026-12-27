@@ -1,65 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/tapsan-tanssit-freetime-freetime-2026-12-26",
-  "title": "Tapsan tanssit @ Freetime",
-  "start": "2026-12-26",
-  "allDay": true,
-  "venue": "Freetime",
-  "address": "Kauppakatu 30, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/tapsan-tanssit-freetime-freetime-2026-12-26",
-  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/7572AuQRaigBW1Dgd3m26X?clientId=5574",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/tapaninpaivan-bileet-club-escape-2026-12-26",
-  "title": "Tapaninpäivän bileet",
-  "start": "2026-12-26",
-  "allDay": true,
-  "venue": "Club Escape",
-  "address": "Kauppakatu 32, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/tapaninpaivan-bileet-club-escape-2026-12-26",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/tapsan-tanssi-j-partynen-experiense-london-2026-12-26",
-  "title": "Tapsan Tanssi – J.Partynen Experiense",
-  "start": "2026-12-26",
-  "allDay": true,
-  "venue": "London",
-  "address": "Puistokatu 2, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/tapsan-tanssi-j-partynen-experiense-london-2026-12-26",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBamdXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--89320bcfc6c8c86f080c346c445c43dfcbbe7a37/logo-jyvaskyla-london.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/perinteiset-tapanin-jamit-ravintola-poppari-2026-12-26",
-  "title": "Perinteiset Tapanin Jamit",
-  "start": "2026-12-26T19:00:00+03:00",
-  "allDay": false,
-  "venue": "Poppari",
-  "address": "Puistokatu 2-4",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/perinteiset-tapanin-jamit-ravintola-poppari-2026-12-26",
-  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/jyrmyn-valipaivaproget-3-kota-audio-incognito-art--alakulttuuritalo-kramsu-2026-12-27",
   "title": "Jyrmyn Välipäiväproget 3 – Kota, Audio Incognito & Art Deco",
   "start": "2026-12-27",
@@ -444,6 +385,67 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/bad-apples-plays-guns-n-roses-rockneck-jyvaskyla-2027-01-22",
   "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/sanat-vesala-feat-umo-helsinki-jazz-orchestra-paviljonki-jyvaskyla-2027-01-22",
+  "title": "Sanat – Vesala feat. UMO Helsinki Jazz Orchestra",
+  "start": "2027-01-22T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Paviljonki Jyväskylä",
+  "address": "Lutakonaukio 12, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/sanat-vesala-feat-umo-helsinki-jazz-orchestra-paviljonki-jyvaskyla-2027-01-22",
+  "ticketUrl": "https://www.lippu.fi/event/sanat-vesala-feat-umo-helsinki-jazz-orchestra-paviljonki-22105840/",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/nelio_umo_vesala_lippupiste_some1080x1080px.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/ruoska-king-satan-lutakko-2027-01-22",
+  "title": "Ruoska + King Satan",
+  "start": "2027-01-22T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Tanssisali Lutakko",
+  "address": "Lutakonaukio 3",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/ruoska-king-satan-lutakko-2027-01-22",
+  "image": "https://www.jelmu.net/media/ruoska_2025_promo4-1-300x300.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/perjantain-jazzklubi-ravintola-poppari-2027-01-22",
+  "title": "Perjantain jazzklubi",
+  "start": "2027-01-22T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Poppari",
+  "address": "Puistokatu 2-4",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/perjantain-jazzklubi-ravintola-poppari-2027-01-22",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0FXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--70246d531d05fcc10c30c2795376e05c7bc6ddeb/logo-jyvaskyla-poppari.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/keski-suomen-yrittajagaalan-jatkot-london-2027-01-23",
+  "title": "Keski-Suomen Yrittäjägaalan jatkot",
+  "start": "2027-01-23",
+  "allDay": true,
+  "venue": "London",
+  "address": "Puistokatu 2, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/keski-suomen-yrittajagaalan-jatkot-london-2027-01-23",
+  "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBamdXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--89320bcfc6c8c86f080c346c445c43dfcbbe7a37/logo-jyvaskyla-london.png",
   "categories": [
    "keikat"
   ]
