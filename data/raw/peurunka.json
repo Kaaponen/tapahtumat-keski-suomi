@@ -113,6 +113,20 @@
  },
  {
   "source": "peurunka",
+  "sourceId": "17601",
+  "title": "Joogaloma – Wellness&Weekend",
+  "start": "2027-01-22",
+  "end": "2027-01-24",
+  "allDay": true,
+  "venue": "Peurunka",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/joogaloma-wellnessweekend/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Joogaviikonloppu-Peurunka.jpg",
+  "categories": []
+ },
+ {
+  "source": "peurunka",
   "sourceId": "23981",
   "title": "Niina Laitisen Neuleretriitti",
   "start": "2027-01-22",
@@ -124,20 +138,6 @@
   "url": "https://peurunka.fi/kaikki-tapahtumat/niina-laitisen-neuleretriitti/",
   "image": "https://peurunka.fi/wp-content/uploads/2026/11/Neuleretriitti-NiinaLaitinen-Peurunka4.jpg",
   "description": "Tapahtumasivuille tästä",
-  "categories": []
- },
- {
-  "source": "peurunka",
-  "sourceId": "17601",
-  "title": "Joogaloma – Wellness&Weekend",
-  "start": "2027-01-22",
-  "end": "2027-01-24",
-  "allDay": true,
-  "venue": "Peurunka",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/joogaloma-wellnessweekend/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Joogaviikonloppu-Peurunka.jpg",
   "categories": []
  },
  {
@@ -192,22 +192,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "23591",
-  "title": "Peurunka Dance -tanssileiri",
-  "start": "2027-02-12",
-  "end": "2027-02-14",
-  "allDay": true,
-  "venue": "Peurunka",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/peurunka-dance-tanssileiri/",
-  "image": "https://peurunka.fi/wp-content/uploads/2026/11/PD27__1080x1920_vaaka.jpg",
-  "categories": [
-   "Tanssit"
-  ]
- },
- {
-  "source": "peurunka",
   "sourceId": "24147",
   "title": "Kanava",
   "start": "2027-02-12T20:00:00+02:00",
@@ -219,6 +203,22 @@
   "ticketUrl": "https://events.liveto.io/events/kanava-pe-1222027",
   "image": "https://peurunka.fi/wp-content/uploads/2026/12/1_2027-tanssit-kanava4.jpg",
   "description": "TANSSIT PEURUNKA AREENALLA Kanava Tanssit Peurunka Areenalla pe 12.2.2027 Ovet auki klo 20.00 Tanssit alkaa klo 20.30 Tanssit K18 Liput 15 € – osta liput täältä! Liput majoittujille 10 €. Katso myös! Peurunka Dance -tanssileiri 12.-14.2.",
+  "categories": [
+   "Tanssit"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "23591",
+  "title": "Peurunka Dance -tanssileiri",
+  "start": "2027-02-12",
+  "end": "2027-02-14",
+  "allDay": true,
+  "venue": "Peurunka",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/peurunka-dance-tanssileiri/",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/11/PD27__1080x1920_vaaka.jpg",
   "categories": [
    "Tanssit"
   ]
@@ -270,6 +270,23 @@
   "description": "PETRI NYGÅRD + PASI JA ANSSI PEURUNKA AREENALLA LA 20.2.2027! Kevään 2027 keikkakattaukseen saadaan meininkiä, kun helmikuussa lavalle nousevat Petri Nygård sekä Pasi ja Anssi – bileet on taattu! LIPUT MYYNNISSÄ NYT! Liput 35 € Livetosta Osta liput täältä! Keikka on K18! Ovet auki 20.30 Showtime 21.00 BILEET JA KYLPYLÄYÖ! Jää yöksi! Etkoile ja jatkoile rauhassa, poreile kylpylässä ja rentoudu! Varaa majoitus, ja lisää kätevästi keikkaliput varaukselle lisäpalveluna. Huone- ja hintatyypistä riippuen myös kylpylän ja kuntosalien käyttö sekä aamiainen sisältyvät hintaan. Katso lisää peurunka.fi/…",
   "categories": [
    "Keikat"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "24746",
+  "title": "Jäähallin avoimet vuorot",
+  "start": "2027-02-22",
+  "end": "2027-03-10",
+  "allDay": true,
+  "venue": "Peurunka – Peurungan jäähalli",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/jaahallin-avoimet-vuorot/",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/12/AdobeStock_413591193.jpeg",
+  "description": "Talviloman majoittuville asiakkaille ilmaisia jäävuoroja! Vuorot ovat sekavuoroja, mailalla tai ilman. Hotellin vastaanotosta saa lipukkeen, joka annetaan jäähallilla henkilökunnalle. Jäähalli sijaitsee n. 400 metrin päässä Peurungan päärakennuksesta. VIIKKO 8 Ma 22.2. klo 16.00-16.50 Ti 23.2. klo 14.00-14.50 Ke 24.2. klo 14.30-15.20 VIIKKO 9 Ma 1.3. klo 16.00-16.50 Ti 2.3. klo 14.00-14.50 Ke 3.3. klo 14.30-15.20 VIIKKO 10 Ma 8.3. klo 16.00-16.50 Ti 9.3. klo 14.00-14.50 Ke 10.3. klo 14.30-15.20 Vuorot sisältyvät majoituksen hintaan.",
+  "categories": [
+   "Perheille"
   ]
  },
  {

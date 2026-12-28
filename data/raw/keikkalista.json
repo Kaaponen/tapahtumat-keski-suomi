@@ -1,21 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/jyrmyn-valipaivaproget-3-kota-audio-incognito-art--alakulttuuritalo-kramsu-2026-12-27",
-  "title": "Jyrmyn Välipäiväproget 3 – Kota, Audio Incognito & Art Deco",
-  "start": "2026-12-27",
-  "allDay": true,
-  "venue": "Alakulttuuritalo Kramsu",
-  "address": "Kramsunkatu 5, päärakennus, 40600 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/jyrmyn-valipaivaproget-3-kota-audio-incognito-art--alakulttuuritalo-kramsu-2026-12-27",
-  "image": "https://www.ylakulttuuri.fi/wp-content/uploads/2026/12/2026-12-27-tapahtuma-768x432.jpg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/timetiistai-freetime-freetime-2026-12-29",
   "title": "TimeTiistai@ Freetime",
   "start": "2026-12-29",
@@ -446,6 +431,21 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/keski-suomen-yrittajagaalan-jatkot-london-2027-01-23",
   "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBamdXIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--89320bcfc6c8c86f080c346c445c43dfcbbe7a37/logo-jyvaskyla-london.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/aatulove-jemina-lutakko-2027-01-23",
+  "title": "Aatulove Jemina",
+  "start": "2027-01-23T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Tanssisali Lutakko",
+  "address": "Lutakonaukio 3",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/aatulove-jemina-lutakko-2027-01-23",
+  "image": "https://www.jelmu.net/media/lutakko27_aatulovejemina_ig-300x300.jpg",
   "categories": [
    "keikat"
   ]
