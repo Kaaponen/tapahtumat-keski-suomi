@@ -1,21 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/timetiistai-freetime-freetime-2026-12-29",
-  "title": "TimeTiistai@ Freetime",
-  "start": "2026-12-29",
-  "allDay": true,
-  "venue": "Freetime",
-  "address": "Kauppakatu 30, 40100 Jyväskylä",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/timetiistai-freetime-freetime-2026-12-29",
-  "image": "https://cdn.s-cloud.fi/v1/assets/dam-id/1_0XQfjW46J8e2tZjwPSVa?clientId=5574",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/viitasaurus-65v-taistelevat-viitasaaret-illu-band-ravintola-poppari-2026-12-30",
   "title": "Viitasaurus 65v: Taistelevat Viitasaaret + ILLU-Band",
   "start": "2026-12-30T21:00:00+03:00",
@@ -446,6 +431,22 @@
   "city": "Jyväskylä",
   "url": "https://www.keikkalista.fi/keikat/bad-apples-plays-guns-n-roses-rockneck-jyvaskyla-2027-01-22",
   "image": "https://www.keikkalista.fi/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjhzQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e01f862d33606db06cb93accc661921eaca4b914/logo-jyvaskyla-rockneck.png",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/sanat-vesala-feat-umo-helsinki-jazz-orchestra-paviljonki-jyvaskyla-2027-01-22",
+  "title": "Sanat – Vesala feat. UMO Helsinki Jazz Orchestra",
+  "start": "2027-01-22T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Paviljonki Jyväskylä",
+  "address": "Lutakonaukio 12, 40100 Jyväskylä",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/sanat-vesala-feat-umo-helsinki-jazz-orchestra-paviljonki-jyvaskyla-2027-01-22",
+  "ticketUrl": "https://www.lippu.fi/event/sanat-vesala-feat-umo-helsinki-jazz-orchestra-paviljonki-22105840/",
+  "image": "https://www.paviljonki.fi/wp-content/uploads/nelio_umo_vesala_lippupiste_some1080x1080px.jpg",
   "categories": [
    "keikat"
   ]
