@@ -2,7 +2,7 @@
  {
   "source": "peurunka",
   "sourceId": "23984",
-  "title": "Taidenäyttely: Todellisuuspakomatka",
+  "title": "Taidenäyttelyt",
   "start": "2026-11-30",
   "end": "2027-01-31",
   "allDay": true,
@@ -65,24 +65,6 @@
   "image": "https://peurunka.fi/wp-content/uploads/2026/07/Lasten-karaoke-peurunka.jpg",
   "description": "Tervetuloa laulamaan suosikkilaulujasi! Lasten Happy hour klo 18.00-19.00.",
   "categories": []
- },
- {
-  "source": "peurunka",
-  "sourceId": "23440",
-  "title": "Sauna + talvipulahdus",
-  "start": "2026-12-30T17:00:00+02:00",
-  "end": "2026-12-30T20:15:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Rantasauna",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/sauna-talvipulahdus-9/",
-  "ticketUrl": "https://shop.peurunka.fi/courses/category/1654/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/12/Peurunka-talvimaisemat9.jpg",
-  "description": "Sauna & Talvipulahdus – Tervetuloa rentoutumaan! Koe virkistävä sauna- ja avantoelämys ympäri talven. Talviuinnilla on monia hyvinvointivaikutuksia: kylmä vesi aktivoi hermostoa ja immuunijärjestelmää, edistää verenkiertoa ja voi auttaa kehoa sietämään kylmää paremmin. Sauna + talvipulahdus Sisältää rantasaunan käytön & mahdollisuuden pulahtaa järveen virkistäytymään. Varaa vuoro 🕔 keskiviikkoisin ja valittuina lauantaina klo 17–20.15 💶 8 € / kerta (1,5h) – jäsenille -20 % 🧖 Sekasauna, yhteiset pesutilat 💧 Avannon kohdalla matala veden syvyys ⚠️ Turvallisuus ennen kaikkea – avantoon ei yk…",
-  "categories": [
-   "Liikunta"
-  ]
  },
  {
   "source": "peurunka",
@@ -221,6 +203,20 @@
  },
  {
   "source": "peurunka",
+  "sourceId": "17601",
+  "title": "Joogaloma – Wellness&Weekend",
+  "start": "2027-01-22",
+  "end": "2027-01-24",
+  "allDay": true,
+  "venue": "Peurunka",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/joogaloma-wellnessweekend/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Joogaviikonloppu-Peurunka.jpg",
+  "categories": []
+ },
+ {
+  "source": "peurunka",
   "sourceId": "23981",
   "title": "Niina Laitisen Neuleretriitti",
   "start": "2027-01-22",
@@ -232,20 +228,6 @@
   "url": "https://peurunka.fi/kaikki-tapahtumat/niina-laitisen-neuleretriitti/",
   "image": "https://peurunka.fi/wp-content/uploads/2026/11/Neuleretriitti-NiinaLaitinen-Peurunka4.jpg",
   "description": "Tapahtumasivuille tästä",
-  "categories": []
- },
- {
-  "source": "peurunka",
-  "sourceId": "17601",
-  "title": "Joogaloma – Wellness&Weekend",
-  "start": "2027-01-22",
-  "end": "2027-01-24",
-  "allDay": true,
-  "venue": "Peurunka",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/joogaloma-wellnessweekend/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Joogaviikonloppu-Peurunka.jpg",
   "categories": []
  },
  {
@@ -303,6 +285,23 @@
  },
  {
   "source": "peurunka",
+  "sourceId": "24275",
+  "title": "Hans Välimäki x Peurunka: ITALIAN BISTRO GINA – Italialainen ilta Una serata italiana",
+  "start": "2027-01-30T18:00:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Ravintola",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/hans-valimaki-x-peurunka-italian-bistro-gina-italialainen-ilta-una-serata-italiana/",
+  "ticketUrl": "https://events.liveto.io/events/hans-valimaki-x-peurunka-kaksi-iltaa-kaksi-makumatkaa-yksi-ainutlaatuinen-elamys",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/12/bardot-final-HighRes-2-scaled-1.jpg",
+  "description": "Italian makuja, intohimoa ja modernia gastronomiaa. Lauantaina Peurungassa nautitaan italialaisen ruokakulttuurin parhaista puolista. Hans Välimäen Italian Bistro Gina -menu yhdistää italialaisen keittiön perinteet, laadukkaat raaka-aineet ja modernin keittotaidon. Illallinen alkaa pienillä italialaisilla herkuilla ja jatkuu hummerin, meriahvenen ja vasikanfileen kautta herkulliseen suklaiseen päätökseen. MENU GINA Arancino Cacio e Pepe Cacio e pepe -kastikkeella täytetty arancini ja tryffelimajoneesia Tartelletta Häränlihatartaria, kapriksia, piparjuurta, shisoa ja parmesaania Focaccina Paah…",
+  "categories": [
+   "Ruokatapahtuma"
+  ]
+ },
+ {
+  "source": "peurunka",
   "sourceId": "24776",
   "title": "Sauna + talvipulahdus",
   "start": "2027-01-30T17:00:00+02:00",
@@ -317,23 +316,6 @@
   "description": "Sauna & Talvipulahdus – Tervetuloa rentoutumaan! Koe virkistävä sauna- ja avantoelämys ympäri talven. Talviuinnilla on monia hyvinvointivaikutuksia: kylmä vesi aktivoi hermostoa ja immuunijärjestelmää, edistää verenkiertoa ja voi auttaa kehoa sietämään kylmää paremmin. Sauna + talvipulahdus Sisältää rantasaunan käytön & mahdollisuuden pulahtaa järveen virkistäytymään. Varaa vuoro 🕔 keskiviikkoisin ja valittuina lauantaina klo 17–20.15 💶 8 € / kerta (1,5h) – jäsenille -20 % 🧖 Sekasauna, yhteiset pesutilat 💧 Avannon kohdalla matala veden syvyys ⚠️ Turvallisuus ennen kaikkea – avantoon ei yk…",
   "categories": [
    "Liikunta"
-  ]
- },
- {
-  "source": "peurunka",
-  "sourceId": "24275",
-  "title": "Hans Välimäki x Peurunka: ITALIAN BISTRO GINA – Italialainen ilta Una serata italiana",
-  "start": "2027-01-30T18:00:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Ravintola",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/hans-valimaki-x-peurunka-italian-bistro-gina-italialainen-ilta-una-serata-italiana/",
-  "ticketUrl": "https://events.liveto.io/events/hans-valimaki-x-peurunka-kaksi-iltaa-kaksi-makumatkaa-yksi-ainutlaatuinen-elamys",
-  "image": "https://peurunka.fi/wp-content/uploads/2026/12/bardot-final-HighRes-2-scaled-1.jpg",
-  "description": "Italian makuja, intohimoa ja modernia gastronomiaa. Lauantaina Peurungassa nautitaan italialaisen ruokakulttuurin parhaista puolista. Hans Välimäen Italian Bistro Gina -menu yhdistää italialaisen keittiön perinteet, laadukkaat raaka-aineet ja modernin keittotaidon. Illallinen alkaa pienillä italialaisilla herkuilla ja jatkuu hummerin, meriahvenen ja vasikanfileen kautta herkulliseen suklaiseen päätökseen. MENU GINA Arancino Cacio e Pepe Cacio e pepe -kastikkeella täytetty arancini ja tryffelimajoneesia Tartelletta Häränlihatartaria, kapriksia, piparjuurta, shisoa ja parmesaania Focaccina Paah…",
-  "categories": [
-   "Ruokatapahtuma"
   ]
  },
  {
@@ -374,22 +356,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "24092",
-  "title": "Tanssit: Helena & Duo Sami Soininen",
-  "start": "2027-02-10T20:00:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Ravintola",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/tanssit-helena-duo-sami-soininen-2/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Helena-vaaka.jpg",
-  "description": "Tanssit ravintolassa klo 20.00 alkaen Pääsolistina Helena Lerkkanen säestäjänään duo Sami Soininen. Vapaa pääsy! Tanssimme tuttujen sävelmien tahtiin: valssia, humppaa, tangoa ja muita suosikkirytmejä. Tanssittamassa meillä on Helena, jonka lämmin ääni ja välitön esiintyminen saavat yleisössä tanssijalat vipattamaan. Helena on nouseva tanssi-iskelmän tulkitsija, joka on hurmannut yleisönsä ympäri Suomen iloisella otteellaan. Helena esittää aitoa perinteistä suomalaista tanssimusiikkia, joka takaa viihtymisen tanssilattialla.",
-  "categories": [
-   "Tanssit"
-  ]
- },
- {
-  "source": "peurunka",
   "sourceId": "24780",
   "title": "Sauna + talvipulahdus",
   "start": "2027-02-10T17:00:00+02:00",
@@ -404,6 +370,22 @@
   "description": "Sauna & Talvipulahdus – Tervetuloa rentoutumaan! Koe virkistävä sauna- ja avantoelämys ympäri talven. Talviuinnilla on monia hyvinvointivaikutuksia: kylmä vesi aktivoi hermostoa ja immuunijärjestelmää, edistää verenkiertoa ja voi auttaa kehoa sietämään kylmää paremmin. Sauna + talvipulahdus Sisältää rantasaunan käytön & mahdollisuuden pulahtaa järveen virkistäytymään. Varaa vuoro 🕔 keskiviikkoisin ja valittuina lauantaina klo 17–20.15 💶 8 € / kerta (1,5h) – jäsenille -20 % 🧖 Sekasauna, yhteiset pesutilat 💧 Avannon kohdalla matala veden syvyys ⚠️ Turvallisuus ennen kaikkea – avantoon ei yk…",
   "categories": [
    "Liikunta"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "24092",
+  "title": "Tanssit: Helena & Duo Sami Soininen",
+  "start": "2027-02-10T20:00:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Ravintola",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/tanssit-helena-duo-sami-soininen-2/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Helena-vaaka.jpg",
+  "description": "Tanssit ravintolassa klo 20.00 alkaen Pääsolistina Helena Lerkkanen säestäjänään duo Sami Soininen. Vapaa pääsy! Tanssimme tuttujen sävelmien tahtiin: valssia, humppaa, tangoa ja muita suosikkirytmejä. Tanssittamassa meillä on Helena, jonka lämmin ääni ja välitön esiintyminen saavat yleisössä tanssijalat vipattamaan. Helena on nouseva tanssi-iskelmän tulkitsija, joka on hurmannut yleisönsä ympäri Suomen iloisella otteellaan. Helena esittää aitoa perinteistä suomalaista tanssimusiikkia, joka takaa viihtymisen tanssilattialla.",
+  "categories": [
+   "Tanssit"
   ]
  },
  {

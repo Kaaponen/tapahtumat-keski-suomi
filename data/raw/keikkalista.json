@@ -1,21 +1,6 @@
 [
  {
   "source": "keikkalista",
-  "sourceId": "https://www.keikkalista.fi/keikat/viitasaurus-65v-taistelevat-viitasaaret-illu-band-ravintola-poppari-2026-12-30",
-  "title": "Viitasaurus 65v: Taistelevat Viitasaaret + ILLU-Band",
-  "start": "2026-12-30T21:00:00+03:00",
-  "allDay": false,
-  "venue": "Poppari",
-  "address": "Puistokatu 2-4",
-  "city": "Jyväskylä",
-  "url": "https://www.keikkalista.fi/keikat/viitasaurus-65v-taistelevat-viitasaaret-illu-band-ravintola-poppari-2026-12-30",
-  "image": "http://ravintolapoppari.fi/wp-content/uploads/Illu-Band-Jukka-Viitasaari-kuva-Juha-Kuutti.jpg",
-  "categories": [
-   "keikat"
-  ]
- },
- {
-  "source": "keikkalista",
   "sourceId": "https://www.keikkalista.fi/keikat/happy-new-year-freetime-freetime-2026-12-31",
   "title": "Happy New Year @ Freetime",
   "start": "2026-12-31",
@@ -447,6 +432,21 @@
   "url": "https://www.keikkalista.fi/keikat/sanat-vesala-feat-umo-helsinki-jazz-orchestra-paviljonki-jyvaskyla-2027-01-22",
   "ticketUrl": "https://www.lippu.fi/event/sanat-vesala-feat-umo-helsinki-jazz-orchestra-paviljonki-22105840/",
   "image": "https://www.paviljonki.fi/wp-content/uploads/nelio_umo_vesala_lippupiste_some1080x1080px.jpg",
+  "categories": [
+   "keikat"
+  ]
+ },
+ {
+  "source": "keikkalista",
+  "sourceId": "https://www.keikkalista.fi/keikat/ruoska-king-satan-lutakko-2027-01-22",
+  "title": "Ruoska + King Satan",
+  "start": "2027-01-22T19:00:00+03:00",
+  "allDay": false,
+  "venue": "Tanssisali Lutakko",
+  "address": "Lutakonaukio 3",
+  "city": "Jyväskylä",
+  "url": "https://www.keikkalista.fi/keikat/ruoska-king-satan-lutakko-2027-01-22",
+  "image": "https://www.jelmu.net/media/ruoska_2025_promo4-1-300x300.jpg",
   "categories": [
    "keikat"
   ]
