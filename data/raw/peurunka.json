@@ -68,33 +68,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "22915",
-  "title": "Gebardi",
-  "start": "2026-12-31T22:00:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Ravintola",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/gebardi/",
-  "image": "https://peurunka.fi/wp-content/uploads/2026/09/gebardi.jpg",
-  "description": "Uudenvuodenaattona ravintolassa esiintyy bilebändi Gebardi! Showtime klo 22.00 Liput 15 € / majoittujille vapaa pääsy! ”GEBARDI on eläin! Se pyydystää saaliinsa viihdyttämällä ja kiihdyttämällä tämän puolustuskyvyttömään olotilaan, tartuttaakseen tähän sitten täpläkuumeen. Tartunnan oireita ovat tanssijalan vastustamaton vipatus, herkeämätön hymy, useimmiten suoranainen hurmio. Gebardin pyydystyskeinoina ovat mm. discoklassikot, tuoreempi suomipoppirokki, finnhitit, vanha kunnon rock´n´roll-rypistys, herkät hitaat – sekä vastustamaton pilke silmäkulmassa! Gebardi Behmeällä Beellä on BileBändi…",
-  "categories": []
- },
- {
-  "source": "peurunka",
-  "sourceId": "23013",
-  "title": "Uusi vuosi kylpylässä",
-  "start": "2026-12-31",
-  "allDay": true,
-  "venue": "Peurunka",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/uusi-vuosi-kylpylassa-2/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/08/Peurunka-seniorit6.jpg",
-  "categories": []
- },
- {
-  "source": "peurunka",
   "sourceId": "24782",
   "title": "Savusauna, rantasauna & talvipulahdus",
   "start": "2027-01-02T16:00:00+02:00",
@@ -203,20 +176,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "17601",
-  "title": "Joogaloma – Wellness&Weekend",
-  "start": "2027-01-22",
-  "end": "2027-01-24",
-  "allDay": true,
-  "venue": "Peurunka",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/joogaloma-wellnessweekend/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Joogaviikonloppu-Peurunka.jpg",
-  "categories": []
- },
- {
-  "source": "peurunka",
   "sourceId": "23981",
   "title": "Niina Laitisen Neuleretriitti",
   "start": "2027-01-22",
@@ -228,6 +187,20 @@
   "url": "https://peurunka.fi/kaikki-tapahtumat/niina-laitisen-neuleretriitti/",
   "image": "https://peurunka.fi/wp-content/uploads/2026/11/Neuleretriitti-NiinaLaitinen-Peurunka4.jpg",
   "description": "Tapahtumasivuille tästä",
+  "categories": []
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "17601",
+  "title": "Joogaloma – Wellness&Weekend",
+  "start": "2027-01-22",
+  "end": "2027-01-24",
+  "allDay": true,
+  "venue": "Peurunka",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/joogaloma-wellnessweekend/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/02/Joogaviikonloppu-Peurunka.jpg",
   "categories": []
  },
  {
@@ -285,23 +258,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "24275",
-  "title": "Hans Välimäki x Peurunka: ITALIAN BISTRO GINA – Italialainen ilta Una serata italiana",
-  "start": "2027-01-30T18:00:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Ravintola",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/hans-valimaki-x-peurunka-italian-bistro-gina-italialainen-ilta-una-serata-italiana/",
-  "ticketUrl": "https://events.liveto.io/events/hans-valimaki-x-peurunka-kaksi-iltaa-kaksi-makumatkaa-yksi-ainutlaatuinen-elamys",
-  "image": "https://peurunka.fi/wp-content/uploads/2026/12/bardot-final-HighRes-2-scaled-1.jpg",
-  "description": "Italian makuja, intohimoa ja modernia gastronomiaa. Lauantaina Peurungassa nautitaan italialaisen ruokakulttuurin parhaista puolista. Hans Välimäen Italian Bistro Gina -menu yhdistää italialaisen keittiön perinteet, laadukkaat raaka-aineet ja modernin keittotaidon. Illallinen alkaa pienillä italialaisilla herkuilla ja jatkuu hummerin, meriahvenen ja vasikanfileen kautta herkulliseen suklaiseen päätökseen. MENU GINA Arancino Cacio e Pepe Cacio e pepe -kastikkeella täytetty arancini ja tryffelimajoneesia Tartelletta Häränlihatartaria, kapriksia, piparjuurta, shisoa ja parmesaania Focaccina Paah…",
-  "categories": [
-   "Ruokatapahtuma"
-  ]
- },
- {
-  "source": "peurunka",
   "sourceId": "24776",
   "title": "Sauna + talvipulahdus",
   "start": "2027-01-30T17:00:00+02:00",
@@ -316,6 +272,23 @@
   "description": "Sauna & Talvipulahdus – Tervetuloa rentoutumaan! Koe virkistävä sauna- ja avantoelämys ympäri talven. Talviuinnilla on monia hyvinvointivaikutuksia: kylmä vesi aktivoi hermostoa ja immuunijärjestelmää, edistää verenkiertoa ja voi auttaa kehoa sietämään kylmää paremmin. Sauna + talvipulahdus Sisältää rantasaunan käytön & mahdollisuuden pulahtaa järveen virkistäytymään. Varaa vuoro 🕔 keskiviikkoisin ja valittuina lauantaina klo 17–20.15 💶 8 € / kerta (1,5h) – jäsenille -20 % 🧖 Sekasauna, yhteiset pesutilat 💧 Avannon kohdalla matala veden syvyys ⚠️ Turvallisuus ennen kaikkea – avantoon ei yk…",
   "categories": [
    "Liikunta"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "24275",
+  "title": "Hans Välimäki x Peurunka: ITALIAN BISTRO GINA – Italialainen ilta Una serata italiana",
+  "start": "2027-01-30T18:00:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Ravintola",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/hans-valimaki-x-peurunka-italian-bistro-gina-italialainen-ilta-una-serata-italiana/",
+  "ticketUrl": "https://events.liveto.io/events/hans-valimaki-x-peurunka-kaksi-iltaa-kaksi-makumatkaa-yksi-ainutlaatuinen-elamys",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/12/bardot-final-HighRes-2-scaled-1.jpg",
+  "description": "Italian makuja, intohimoa ja modernia gastronomiaa. Lauantaina Peurungassa nautitaan italialaisen ruokakulttuurin parhaista puolista. Hans Välimäen Italian Bistro Gina -menu yhdistää italialaisen keittiön perinteet, laadukkaat raaka-aineet ja modernin keittotaidon. Illallinen alkaa pienillä italialaisilla herkuilla ja jatkuu hummerin, meriahvenen ja vasikanfileen kautta herkulliseen suklaiseen päätökseen. MENU GINA Arancino Cacio e Pepe Cacio e pepe -kastikkeella täytetty arancini ja tryffelimajoneesia Tartelletta Häränlihatartaria, kapriksia, piparjuurta, shisoa ja parmesaania Focaccina Paah…",
+  "categories": [
+   "Ruokatapahtuma"
   ]
  },
  {
@@ -491,6 +464,23 @@
  },
  {
   "source": "peurunka",
+  "sourceId": "23932",
+  "title": "Petri Nygård + Pasi ja Anssi",
+  "start": "2027-02-20T20:30:00+02:00",
+  "allDay": false,
+  "venue": "Peurunka – Peurunka Areena",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/petri-nygard-pasi-ja-anssi/",
+  "ticketUrl": "https://events.liveto.io/events/petri-nygard-pasi-anssi",
+  "image": "https://peurunka.fi/wp-content/uploads/2026/11/Petri-Nygard-Pasi-ja-Anssi4.jpg",
+  "description": "PETRI NYGÅRD + PASI JA ANSSI PEURUNKA AREENALLA LA 20.2.2027! Kevään 2027 keikkakattaukseen saadaan meininkiä, kun helmikuussa lavalle nousevat Petri Nygård sekä Pasi ja Anssi – bileet on taattu! LIPUT MYYNNISSÄ NYT! Liput 35 € Livetosta Osta liput täältä! Keikka on K18! Ovet auki 20.30 Showtime 21.00 BILEET JA KYLPYLÄYÖ! Jää yöksi! Etkoile ja jatkoile rauhassa, poreile kylpylässä ja rentoudu! Varaa majoitus, ja lisää kätevästi keikkaliput varaukselle lisäpalveluna. Huone- ja hintatyypistä riippuen myös kylpylän ja kuntosalien käyttö sekä aamiainen sisältyvät hintaan. Katso lisää peurunka.fi/…",
+  "categories": [
+   "Keikat"
+  ]
+ },
+ {
+  "source": "peurunka",
   "sourceId": "24790",
   "title": "Sauna + talvipulahdus",
   "start": "2027-02-20T17:00:00+02:00",
@@ -505,23 +495,6 @@
   "description": "Sauna & Talvipulahdus – Tervetuloa rentoutumaan! Koe virkistävä sauna- ja avantoelämys ympäri talven. Talviuinnilla on monia hyvinvointivaikutuksia: kylmä vesi aktivoi hermostoa ja immuunijärjestelmää, edistää verenkiertoa ja voi auttaa kehoa sietämään kylmää paremmin. Sauna + talvipulahdus Sisältää rantasaunan käytön & mahdollisuuden pulahtaa järveen virkistäytymään. Varaa vuoro 🕔 keskiviikkoisin ja valittuina lauantaina klo 17–20.15 💶 8 € / kerta (1,5h) – jäsenille -20 % 🧖 Sekasauna, yhteiset pesutilat 💧 Avannon kohdalla matala veden syvyys ⚠️ Turvallisuus ennen kaikkea – avantoon ei yk…",
   "categories": [
    "Liikunta"
-  ]
- },
- {
-  "source": "peurunka",
-  "sourceId": "23932",
-  "title": "Petri Nygård + Pasi ja Anssi",
-  "start": "2027-02-20T20:30:00+02:00",
-  "allDay": false,
-  "venue": "Peurunka – Peurunka Areena",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/petri-nygard-pasi-ja-anssi/",
-  "ticketUrl": "https://events.liveto.io/events/petri-nygard-pasi-anssi",
-  "image": "https://peurunka.fi/wp-content/uploads/2026/11/Petri-Nygard-Pasi-ja-Anssi4.jpg",
-  "description": "PETRI NYGÅRD + PASI JA ANSSI PEURUNKA AREENALLA LA 20.2.2027! Kevään 2027 keikkakattaukseen saadaan meininkiä, kun helmikuussa lavalle nousevat Petri Nygård sekä Pasi ja Anssi – bileet on taattu! LIPUT MYYNNISSÄ NYT! Liput 35 € Livetosta Osta liput täältä! Keikka on K18! Ovet auki 20.30 Showtime 21.00 BILEET JA KYLPYLÄYÖ! Jää yöksi! Etkoile ja jatkoile rauhassa, poreile kylpylässä ja rentoudu! Varaa majoitus, ja lisää kätevästi keikkaliput varaukselle lisäpalveluna. Huone- ja hintatyypistä riippuen myös kylpylän ja kuntosalien käyttö sekä aamiainen sisältyvät hintaan. Katso lisää peurunka.fi/…",
-  "categories": [
-   "Keikat"
   ]
  },
  {
@@ -560,23 +533,6 @@
  },
  {
   "source": "peurunka",
-  "sourceId": "11235",
-  "title": "Touhu & Temmellys talvilomaviikoilla",
-  "start": "2027-02-23",
-  "end": "2027-03-12",
-  "allDay": true,
-  "venue": "Peurunka – Voimistelusali",
-  "address": "Peurungantie 85",
-  "city": "Laukaa",
-  "url": "https://peurunka.fi/kaikki-tapahtumat/touhu-temmellys/",
-  "image": "https://peurunka.fi/wp-content/uploads/2024/01/Lapst-Touhu-ja-temmellys.png",
-  "description": "Suuri leikkitila perheen pienimmille. Perheen pienimmille suunnattu Touhu ja Temmellys avoinna talvilomaviikoilla! Pomppulinna Aktiviteetteja Pallopelejä Keppihevos-areena Lapset touhuavat aina vanhempien vastuulla. Jätäthän tilan siistiin kuntoon! Huomioithan myös pienet touhuajat: isompi väistää pienempää! Muutokset mahdollisia.",
-  "categories": [
-   "Perheille"
-  ]
- },
- {
-  "source": "peurunka",
   "sourceId": "24702",
   "title": "Koko perheen Bingo",
   "start": "2027-02-23",
@@ -588,6 +544,23 @@
   "url": "https://peurunka.fi/kaikki-tapahtumat/koko-perheen-bingo/",
   "image": "https://peurunka.fi/wp-content/uploads/2026/12/BIngo.jpg",
   "description": "Suosittu koko perheen bingo hotellin aulan Pubissa. Tule pelaamaan ja voita pieniä palkintoja! Viikko 8: Ti 23.2., To 25.2. ja La 27.2. Viikko 9: Ti 2.3., To 4.3. ja La 6.3. Viikko 10: Ti 9.3., To 11.3.",
+  "categories": [
+   "Perheille"
+  ]
+ },
+ {
+  "source": "peurunka",
+  "sourceId": "11235",
+  "title": "Touhu & Temmellys talvilomaviikoilla",
+  "start": "2027-02-23",
+  "end": "2027-03-12",
+  "allDay": true,
+  "venue": "Peurunka – Voimistelusali",
+  "address": "Peurungantie 85",
+  "city": "Laukaa",
+  "url": "https://peurunka.fi/kaikki-tapahtumat/touhu-temmellys/",
+  "image": "https://peurunka.fi/wp-content/uploads/2024/01/Lapst-Touhu-ja-temmellys.png",
+  "description": "Suuri leikkitila perheen pienimmille. Perheen pienimmille suunnattu Touhu ja Temmellys avoinna talvilomaviikoilla! Pomppulinna Aktiviteetteja Pallopelejä Keppihevos-areena Lapset touhuavat aina vanhempien vastuulla. Jätäthän tilan siistiin kuntoon! Huomioithan myös pienet touhuajat: isompi väistää pienempää! Muutokset mahdollisia.",
   "categories": [
    "Perheille"
   ]
